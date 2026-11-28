@@ -5638,5 +5638,39 @@ window.EVENTS_REFRESH = [
   "description": "All Things Holiday's North Pole Holiday Market returns as '12 Days of Christmas', a boutique outdoor holiday pop-up on the patio at Brooklin Pub & Grill in Brooklin (Whitby). Local vendors sell handcrafted goods and seasonal treats from alpine-style Boutique Maker Huts. The series runs Fridays 5-8 PM and Saturdays & Sundays 12-8 PM, November 27 to December 20, 2026; this entry is one market day.\nListing type: Shopper event\nHours: Sunday 12:00 PM - 8:00 PM\nAdmission: Free\nAttractions: The Crystal Capsule (Santa's Snow Globe) heated dome, photos with Santa and a 360 photo booth (a fee applies to the Santa experience), Santa's Cafe with hot chocolate and s'mores kits, cozy fire bowls, Christmas movies on the outdoor screen\nHow-to-apply: No vendor call has been published by the organizer; vendor inquiries go through the organizer's Instagram profile (linked as the source)\nOrganizer: All Things Holiday\nSource: https://www.instagram.com/p/Dfvm2dmDP6v/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Small Paws Expo",
+  "date": "2027-03-27",
+  "time": "10 a.m.–4 p.m.",
+  "location": "The Hub, McMaster University, Hamilton, ON",
+  "city": "Hamilton",
+  "region": "Hamilton",
+  "description": "Small Paws Expo is a vendor expo for the small-pet community, presented by Serenity Guinea Pig & Friends Rescue at The Hub at McMaster University in Hamilton. Makers and vendors of products for guinea pigs, rabbits, hamsters and other small pets are invited to book a booth; spaces are limited and a booth fee applies (amount not published - email the organizer for details).\nListing type: Vendor call\nHours: Saturday 10:00 AM - 4:00 PM\nVendor types wanted: Makers and sellers of products for guinea pigs, rabbits, hamsters and other small pets\nAttractions: Vendor booths, adoptions, talks and family fun\nHow-to-apply: Email the organizer (address in the source post) for booth details\nOrganizer: Serenity Guinea Pig & Friends Rescue\nSource: https://facebook.com/groups/524928052267953/permalink/1623790165715064/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "OctoZone Christmas Market",
+  "date": "2026-12-19",
+  "endDate": "2026-12-20",
+  "time": "11 a.m.–12 a.m.",
+  "location": "247 Yonge Street, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "The OctoZone Christmas Market runs for two days inside a large indoor arcade venue at Yonge & Dundas in downtown Toronto, steps from the Eaton Centre. The market is looking for artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers and small businesses; single-day and full-weekend bookings are available and spaces are limited.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 12:00 AM and Sunday 11:00 AM - 12:00 AM (Dec 19-20, 2026)\nTheme: Christmas\nVendor types wanted: Artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers, small businesses\nHow-to-apply: Apply through the organizer's online form: https://forms.gle/UiJCuNUpCxo1HJGF7\nOrganizer: OctoZone\nSource: https://facebook.com/groups/524928052267953/permalink/1623926282368119/",
+  "fees": "$70/day regular ($120 both days); $100/day corner ($180 both days); $150/day entrance ($260 both days)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Deseronto Craft Show",
+  "date": "2026-11-29",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Deseronto Community Centre Arena, 51 Mechanic St, Deseronto, ON",
+  "city": "Deseronto",
+  "region": "Kingston & Area",
+  "description": "A one-day craft show in Deseronto presented by Vendor-Family-Markets, with last-minute vendor spots still available. The show welcomes small businesses, homemade crafters and sellers of handmade home decor, jewelry and other unique products.\nListing type: Vendor call\nHours: Sunday 10:00 AM - 3:00 PM\nAdmission: Free (food bank donations accepted)\nVendor types wanted: Small businesses, homemade crafters, handmade home decor, Pampered Chef, Avon, jewelry and other unique products\nHow-to-apply: Text or email the organizer (contact details in the source post) for a spot\nOrganizer: Vendor-Family-Markets\nSource: https://facebook.com/groups/145130302589219/permalink/2683879608714263/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
