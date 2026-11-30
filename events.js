@@ -4669,5 +4669,51 @@ window.EVENTS_REFRESH = [
   "description": "A one-day craft show in Deseronto presented by Vendor-Family-Markets, with last-minute vendor spots still available. The show welcomes small businesses, homemade crafters and sellers of handmade home decor, jewelry and other unique products.\nListing type: Vendor call\nHours: Sunday 10:00 AM - 3:00 PM\nAdmission: Free (food bank donations accepted)\nVendor types wanted: Small businesses, homemade crafters, handmade home decor, Pampered Chef, Avon, jewelry and other unique products\nHow-to-apply: Text or email the organizer (contact details in the source post) for a spot\nOrganizer: Vendor-Family-Markets\nSource: https://facebook.com/groups/145130302589219/permalink/2683879608714263/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Winter Wonderland Vendor Show",
+  "date": "2027-01-23",
+  "time": "9 a.m.–2 p.m.",
+  "location": "Deseronto Community Centre, Deseronto, ON",
+  "city": "Deseronto",
+  "region": "Kingston & Area",
+  "description": "The Winter Wonderland Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto. The organizer is looking for vendors, small businesses, crafters, bakers and creators; vendor spots are booked by private message on Facebook, and no vendor fee has been published.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nVendor types wanted: Vendors, small businesses, crafters, bakers and creators\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nOrganizer: Erin Morrison\nSource: https://facebook.com/groups/145130302589219/permalink/2686128255156065/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "The Lodge on Queen Holiday Markets",
+  "date": "2026-12-05",
+  "endDate": "2026-12-06",
+  "time": "11 a.m.–12 a.m.",
+  "location": "The Lodge on Queen, 251 Queen Street West, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "The Lodge on Queen Holiday Markets run over two December weekends at The Lodge on Queen in downtown Toronto. The markets are looking for artists, makers and local businesses; single-day and full-weekend bookings are available, and the rate includes a 6-ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 5-6, 2026)\nTheme: Holiday\nVendor types wanted: Artists, makers, local businesses\nHow-to-apply: Email the organizer (address in the source post) with your business name, what you sell and your preferred dates\nOrganizer: The Lodge on Queen\nSource: https://facebook.com/groups/1775291079447920/permalink/4519168975060103/",
+  "fees": "$100/day or $175/weekend + taxes (includes 6-ft table + 2 chairs)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "The Lodge on Queen Holiday Markets",
+  "date": "2026-12-12",
+  "endDate": "2026-12-13",
+  "time": "11 a.m.–12 a.m.",
+  "location": "The Lodge on Queen, 251 Queen Street West, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "The Lodge on Queen Holiday Markets run over two December weekends at The Lodge on Queen in downtown Toronto. The markets are looking for artists, makers and local businesses; single-day and full-weekend bookings are available, and the rate includes a 6-ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 12-13, 2026)\nTheme: Holiday\nVendor types wanted: Artists, makers, local businesses\nHow-to-apply: Email the organizer (address in the source post) with your business name, what you sell and your preferred dates\nOrganizer: The Lodge on Queen\nSource: https://facebook.com/groups/1775291079447920/permalink/4519168975060103/",
+  "fees": "$100/day or $175/weekend + taxes (includes 6-ft table + 2 chairs)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Vendors Market — Little Rapids",
+  "date": "2026-12-06",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Little Rapids Community Centre, 4 Little Rapids Road, Thessalon, ON P0R 1L0",
+  "city": "Thessalon",
+  "region": "Rest of Ontario",
+  "description": "A one-day vendors market at the Little Rapids Community Centre in Thessalon. Vendor information is available from the organizer by phone or email; no vendor fee has been published.\nListing type: Vendor call\nHours: Sunday 11:00 AM - 4:00 PM\nHow-to-apply: Contact the organizer for vendor details (phone and email in the source post)\nVendor contact: Laurie Hamel\nSource: https://facebook.com/groups/609827307950034/permalink/1483195997279823/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
