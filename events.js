@@ -4715,5 +4715,16 @@ window.EVENTS_REFRESH = [
   "description": "A one-day vendors market at the Little Rapids Community Centre in Thessalon. Vendor information is available from the organizer by phone or email; no vendor fee has been published.\nListing type: Vendor call\nHours: Sunday 11:00 AM - 4:00 PM\nHow-to-apply: Contact the organizer for vendor details (phone and email in the source post)\nVendor contact: Laurie Hamel\nSource: https://facebook.com/groups/609827307950034/permalink/1483195997279823/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Yalda & Yule Winter Market",
+  "date": "2026-12-19",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spare Room, 720 Proudfoot Lane, London, ON",
+  "city": "London",
+  "region": "London & Area",
+  "description": "Fanfare Markets presents the Yalda & Yule Winter Market at The Spare Room in London — an artisans market with a curated lineup of vendors and artisans, unique gifts, free entry and free parking. No vendor fee has been published; applications were closing soon per the organizer's post.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 4:00 PM\nTheme: Yalda & Yule / winter holiday\nVendor types wanted: Artisans and vendors (curated lineup)\nHow-to-apply: Text or email Fanfare Markets for vendor space (phone and email in the source post)\nOrganizer: Fanfare Markets\nSource: https://facebook.com/groups/294630007646067/permalink/2770374580071585/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
