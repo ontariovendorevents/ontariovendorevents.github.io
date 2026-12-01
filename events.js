@@ -4271,11 +4271,11 @@ window.EVENTS_REFRESH = [
   "date": "2026-12-12",
   "endDate": "2026-12-13",
   "time": "11 a.m.–12 a.m.",
-  "location": "LunaXera, 161 Bartley Drive, Toronto, ON",
+  "location": "LunaXera, 161 Bartley Drive, Toronto, ON M4A 1E6",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "The Caribbean Christmas Village Vendor Market brings Caribbean culture and holiday cheer together in one indoor market, with festive crafts, authentic foods and unique gifts for a diverse crowd looking for one-of-a-kind holiday finds. Vendor setup runs 9:15-10:45 AM, and the vendor rate includes a 4 ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 12-13, 2026)\nTheme: Christmas / holiday season\nHow-to-apply: Register through the Eventbrite event page (see the source link); vendor payments are made by e-transfer to the organizer (address in the source post)\nOrganizer: Diva Squared\nSource: https://www.eventbrite.ca/e/caribbean-christmas-village-vendor-market-tickets-2005322791451",
-  "fees": "$80/day or $150/both days (includes 4 ft table + 2 chairs)",
+  "description": "The Caribbean Christmas Village Vendor Market brings Caribbean culture and holiday cheer together in one indoor market, with festive crafts, authentic foods and unique gifts, plus a live DJ, parang music, dancing and giveaways. Vendor setup runs 9:15-10:45 AM, and the vendor rate includes a 4 ft table and 2 chairs. Vendor spots are first-come, first-served; jewelry and skincare categories are full.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 12-13, 2026)\nTheme: Christmas / holiday season\nAdmission: Donation of a non-perishable food item, toiletries, and/or an unwrapped toy or gift for a child 17 and under\nAttractions: Live DJ, parang music, dancing, kids craft table, giveaways, free parking\nHow-to-apply: Register through the vendor registration form: https://www.jotform.com/form/262714044392051 - vendor payments are made by e-transfer to the organizer (address in the source post)\nOrganizer: Diva Squared\nSource: https://www.eventbrite.ca/e/caribbean-christmas-village-vendor-market-tickets-2005322791451",
+  "fees": "$80/day or $150/both days (includes 4 ft table + 2 chairs); youth entrepreneurs $50/day or $90/both days",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
