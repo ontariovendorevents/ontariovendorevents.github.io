@@ -4277,5 +4277,61 @@ window.EVENTS_REFRESH = [
   "description": "The Caribbean Christmas Village Vendor Market brings Caribbean culture and holiday cheer together in one indoor market, with festive crafts, authentic foods and unique gifts, plus a live DJ, parang music, dancing and giveaways. Vendor setup runs 9:15-10:45 AM, and the vendor rate includes a 4 ft table and 2 chairs. Vendor spots are first-come, first-served; jewelry and skincare categories are full.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 12-13, 2026)\nTheme: Christmas / holiday season\nAdmission: Donation of a non-perishable food item, toiletries, and/or an unwrapped toy or gift for a child 17 and under\nAttractions: Live DJ, parang music, dancing, kids craft table, giveaways, free parking\nHow-to-apply: Register through the vendor registration form: https://www.jotform.com/form/262714044392051 - vendor payments are made by e-transfer to the organizer (address in the source post)\nOrganizer: Diva Squared\nSource: https://www.eventbrite.ca/e/caribbean-christmas-village-vendor-market-tickets-2005322791451",
   "fees": "$80/day or $150/both days (includes 4 ft table + 2 chairs); youth entrepreneurs $50/day or $90/both days",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Deseronto's Hippity Hoppity Easter Vendor Show",
+  "date": "2027-03-20",
+  "time": "9 a.m.–2 p.m.",
+  "location": "Deseronto Community Centre, Deseronto, ON",
+  "city": "Deseronto",
+  "region": "Kingston & Area",
+  "description": "Deseronto's Hippity Hoppity Easter Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto, just ahead of Easter. Vendor spots are booked by private message to the organizer on Facebook, and no vendor fee has been published. The source post does not print a year for this show; 2027 is implied because the same post pairs it with the organizer's Jan 23, 2027 Winter Wonderland show and March 20, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nOrganizer: Erin Morrison\nSource: https://facebook.com/groups/145130302589219/permalink/2687599335008957/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Wienerfest Home County Festival 2027",
+  "date": "2027-06-26",
+  "endDate": "2027-06-27",
+  "time": "10 a.m.–12 a.m.",
+  "location": "Burford Fairgrounds, 6 Park Ave, Burford, ON",
+  "city": "Burford",
+  "region": "Rest of Ontario",
+  "description": "Wienerfest Home County Festival comes to the Burford Fairgrounds in Burford for two days in June 2027. Vendor applications are taken by email; no vendor fee has been published, and the festival hours have not yet been published by the organizer, so the 10:00 AM - 4:00 PM times shown are placeholders until the schedule is confirmed.\nListing type: Vendor call\nHours: Saturday and Sunday (Jun 26-27, 2027); hours not yet published by the organizer\nHow-to-apply: Email the organizer (address in the source post) for vendor details\nOrganizer: Wienerfest\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Stories and Sweets: Marketplace of Stories",
+  "date": "2027-04-04",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Shenkman Arts Centre, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Stories and Sweets: Marketplace of Stories is a one-day marketplace at the Shenkman Arts Centre in Ottawa. Vendor registration is online: vendors choose their table on an interactive floor plan, first come first served. No vendor fee has been published. The organizer's flyer shows a 10:00 AM start and the end time is not yet published, so the 4:00 PM end time shown is a placeholder.\nListing type: Vendor call\nHours: Sunday 10:00 AM start (end time not yet published)\nHow-to-apply: Register online at https://storiesandsweets.ca/vendor-registration\nOrganizer: Stories and Sweets Inc.\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/29071770645827420/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Holiday Market at The Waring House",
+  "date": "2026-12-06",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Waring Hall, 395 County Road 1, Picton, ON",
+  "city": "Picton",
+  "region": "Rest of Ontario",
+  "description": "Holiday Market at The Waring House is a one-day holiday market in Waring Hall at The Waring House in Picton, and last-minute vendor spots are still open. Single vendor tables are available; contact the organizer by email or phone to book. The hours shown are as shown on the organizer's flyer.\nListing type: Vendor call\nHours: Sunday 10:00 AM - 4:00 PM (as shown on the organizer's flyer)\nHow-to-apply: Email or call the organizer (address and phone number in the source post)\nOrganizer: The Waring House\nSource: https://facebook.com/groups/6703732679656668/permalink/30197867879816484/",
+  "fees": "$50.85 (single tables)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "PlantFest Ontario",
+  "date": "2027-01-09",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Heydenshore Pavilion, 589 Water St, Whitby, ON",
+  "city": "Whitby",
+  "region": "Durham Region",
+  "description": "PlantFest Ontario is a one-day plant festival and vendor market at Heydenshore Pavilion in Whitby. Vendor applications are taken through an online form; no vendor fee has been published. The source flyer does not print a year; 2027 is implied because the flyer lists the show on a Saturday and January 9, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 4:00 PM\nHow-to-apply: Apply through the online form at https://tally.so/r/dbNqAV\nOrganizer: PlantFest Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1625644928862921/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
