@@ -4158,5 +4158,27 @@ window.EVENTS_REFRESH = [
   "description": "Holiday vendor market by Costa Crafted Events. Venue and hours not yet published — see application form. Vendor fee not published. How to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform. Organizer: Costa Crafted Events — Canadian Choice Award 2026, Event Coordinator (Quinte West). Source: organizer vendor application form.",
   "fees": "not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "A Glow of Love Vendor Market",
+  "date": "2027-05-16",
+  "time": "10 a.m.–6 p.m.",
+  "location": "Shenkman Arts Centre, 245 Centrum Boulevard, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "A Glow of Love Vendor Market at the Shenkman Arts Centre in Orleans, Ottawa — a vendor market held alongside the Glow of Love concert in support of the CHEO Foundation. Vendor spaces are in the Lower Lobby and the Agora outdoor pad, with a 6-foot table and two chairs supplied.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM\nTheme: Fundraiser market in support of the CHEO Foundation\nVendor types wanted: Local makers, artisans and small businesses\nHow-to-apply: Email the organizer to request a vendor application (see the source post)\nSource: https://facebook.com/groups/377595892794556/permalink/2286763505211109/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "YGK Craft Beer Fest",
+  "date": "2027-06-12",
+  "time": "1 p.m.–8 p.m.",
+  "location": "Fort Henry, 1 Fort Henry Dr, Kingston, ON",
+  "city": "Kingston",
+  "region": "Kingston & Area",
+  "description": "YGK Craft Beer Fest at Fort Henry in Kingston — an outdoor summer festival of craft beverages, food, live music and an artisan market along the waterfront. Vendor and performer applications close December 6, 2026.\nListing type: Vendor call\nHours: 1:00 PM - 8:00 PM\nTheme: Craft beer festival / artisan market\nVendor types wanted: Food vendors, beverage vendors, artisans, and musicians\nHow-to-apply: Apply via the application links on the Fort Henry event page (see the source post)\nSource: https://facebook.com/groups/5890644044305426/permalink/29444739701802529/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
