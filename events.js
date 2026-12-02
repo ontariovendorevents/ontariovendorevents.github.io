@@ -4180,5 +4180,75 @@ window.EVENTS_REFRESH = [
   "description": "YGK Craft Beer Fest at Fort Henry in Kingston — an outdoor summer festival of craft beverages, food, live music and an artisan market along the waterfront. Vendor and performer applications close December 6, 2026.\nListing type: Vendor call\nHours: 1:00 PM - 8:00 PM\nTheme: Craft beer festival / artisan market\nVendor types wanted: Food vendors, beverage vendors, artisans, and musicians\nHow-to-apply: Apply via the application links on the Fort Henry event page (see the source post)\nSource: https://facebook.com/groups/5890644044305426/permalink/29444739701802529/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Made by Me Market",
+  "date": "2027-12-04",
+  "time": "9:30 a.m.–3:30 p.m.",
+  "location": "Lions Club Peterborough, 347 Burnham St, Peterborough, ON",
+  "city": "Peterborough",
+  "region": "Kawarthas and Peterborough",
+  "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
+  "fees": "$50 (includes table + 2 chairs)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Made by Me Market",
+  "date": "2027-12-18",
+  "time": "9:30 a.m.–3:30 p.m.",
+  "location": "Lions Club Peterborough, 347 Burnham St, Peterborough, ON",
+  "city": "Peterborough",
+  "region": "Kawarthas and Peterborough",
+  "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
+  "fees": "$50 (includes table + 2 chairs)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
+  "date": "2027-01-09",
+  "endDate": "2027-01-10",
+  "time": "10 a.m.–12 a.m.",
+  "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
+  "city": "Markham",
+  "region": "York Region",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 9-10, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "fees": "$65/$75/$85 booths; food trucks $100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
+  "date": "2027-01-16",
+  "endDate": "2027-01-17",
+  "time": "10 a.m.–12 a.m.",
+  "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
+  "city": "Markham",
+  "region": "York Region",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 16-17, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "fees": "$65/$75/$85 booths; food trucks $100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
+  "date": "2027-01-23",
+  "endDate": "2027-01-24",
+  "time": "10 a.m.–12 a.m.",
+  "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
+  "city": "Markham",
+  "region": "York Region",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 23-24, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "fees": "$65/$75/$85 booths; food trucks $100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
+  "date": "2027-01-30",
+  "endDate": "2027-01-31",
+  "time": "10 a.m.–12 a.m.",
+  "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
+  "city": "Markham",
+  "region": "York Region",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 30-31, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "fees": "$65/$75/$85 booths; food trucks $100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
