@@ -72,39 +72,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Centennial College Progress Campus Holiday Market",
-  "date": "2026-12-02",
-  "time": "11 a.m.–3:30 p.m.",
-  "location": "Centennial College Progress Campus, Scarborough, ON",
-  "city": "Scarborough",
-  "region": "Toronto",
-  "description": "A student-run holiday market at Centennial College's Progress Campus in Scarborough, calling for vendors. Spots are limited.\nTheme: Christmas / holiday season\nFee: not stated by organizer\nDeadline: Applications close October 21, 2026\nHow to apply: Via the Vendor Application link in the comments on the source post, or DM the organizer for more information\nSource: https://facebook.com/groups/524928052267953/permalink/1587950115965736/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holy Family French Immersion School Holiday Market",
-  "date": "2026-12-02",
-  "time": "5 p.m.–8 p.m.",
-  "location": "Holy Family French Immersion School, 177 Oxford Street, Woodstock, ON",
-  "city": "Woodstock",
-  "region": "London & Area",
-  "description": "Holiday market in the gymnasium at Holy Family French Immersion School in Woodstock — the school is looking for vendors.\nListing type: Vendor call\nTheme: Christmas\nHours: 5:00 PM - 8:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1609281570499257/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Saint Paul University Festive Market and Lighting Ceremony",
-  "date": "2026-12-02",
-  "time": "10 a.m.–4:30 p.m.",
-  "location": "Saint Paul University, 223 Main St, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Saint Paul University hosts a Festive Market in the university Atrium, showcasing local and Indigenous vendors with a variety of unique, handmade goods. To close the market, a lighting ceremony at 4:30 PM in the Inner Courtyard (beside the Atrium) will bring a 12-foot dreamcatcher to life. All are welcome.\nListing type: Event\nHours: 10:00 AM - 4:00 PM (market); lighting ceremony 4:30 PM\nTheme: Christmas / festive market\nAttractions: Lighting ceremony for a 12-foot dreamcatcher, 4:30 PM, Inner Courtyard\nVendor types wanted: Local and Indigenous vendors\nOrganizer: Saint Paul University\nSource: https://ustpaul.ca/en/event/festive-market-lighting-ceremony-2026/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Christkindl Market",
   "date": "2026-12-03",
   "endDate": "2026-12-06",
