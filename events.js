@@ -4514,5 +4514,94 @@ window.EVENTS_REFRESH = [
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Second Night Market at the Ranch",
+  "date": "2026-12-18",
+  "time": "5:30 p.m.–9 p.m.",
+  "location": "Restoration Ranch, 2130 Shirley Rd, Port Perry, ON",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Second Night Market at the Ranch is a second evening vendor market at Restoration Ranch in Port Perry, announced after the first night market drew continued shopper turnout. The market raises funds for Northern Connections Dog Rescue, and vendors donate a door prize. Vendor spaces are set for a 6 ft table in the ranch loft (stair access only, and the loft is not heated), and vendors bring their own table and chairs.\nListing type: Vendor call\nHours: Friday 5:30 PM - 9:00 PM\nHow-to-apply: Vendor application form linked in the source post\nOrganizer: Port Perry Social Co\nSource: https://facebook.com/groups/1746193395565570/permalink/3563784087139816/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Science Fantasy Con",
+  "date": "2027-05-01",
+  "time": "10:30 a.m.–3:30 p.m.",
+  "location": "Courtyard Marriott, 1224 Upper James St, Hamilton, ON",
+  "city": "Hamilton",
+  "region": "Hamilton",
+  "description": "Science Fantasy Con is a second annual science fiction and fantasy convention in Hamilton, this year celebrating 50 years of Star Wars, with vendor tables for makers and sellers. Vendor applications are now open; each space includes an 8 ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 10:30 AM - 3:30 PM\nTheme: Celebrating 50 years of Star Wars\nAttractions: Costume contest, cosplayers\nHow-to-apply: Online application on the organizer's website under Planned Events, or email the organizer for the application link\nOrganizer: Cogsworth's Corner\nSource: https://facebook.com/groups/940558806041981/permalink/29085916567746161/",
+  "fees": "$90/$180 early bird (ends Mar 31, 2027); $110/$220 from Apr 1, 2027 - 1 or 2 tables",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "New Years, New Cheers",
+  "date": "2027-01-02",
+  "time": "12 p.m.–5 p.m.",
+  "location": "Journey Centre of Grey, Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "New Years, New Cheers is a winter market in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Shoppers can browse local vendors and find a little something for themselves after all the holiday shopping.\nListing type: Vendor call\nHours: Saturday 12:00 PM - 5:00 PM\nTheme: Winter market\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/artsandcraftsvendors/permalink/29416247004709952/",
+  "fees": "$50",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Wet Your Plants",
+  "date": "2027-05-16",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Bayshore Community Centre, Rutherford Room, Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "Wet Your Plants is a spring expo in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc, held at the Bayshore Community Centre (Rutherford Room). Vendor applications are open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Spring expo\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Horror North",
+  "date": "2027-06-13",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Julie McArthur Regional Recreation Centre, West Ice Pad, Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "Horror North is a horror convention in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc, held at the Julie McArthur Regional Recreation Centre (West Ice Pad). Early vendor sign-up is open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Horror convention\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Friendsapalooza",
+  "date": "2027-07-18",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Kelso Beach, Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "Friendsapalooza is a summer festival on the waterfront at Kelso Beach in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Vendor spots start at 10x10; food vendors must complete a Public Health Special Events form, and vendors must carry insurance listing the City of Owen Sound as additional insured.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Summer festival\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Arts, Actually",
+  "date": "2027-09-18",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "Arts, Actually is a showcase for local artists in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Vendor applications are open; the venue has not been published yet.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: A showcase for local artists\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Haunt at Harrison",
+  "date": "2027-10-22",
+  "endDate": "2027-10-24",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Harrison Park, Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "Haunt at Harrison returns to Harrison Park in Owen Sound for a second year (billed as Haunt at Harrison II - Freakshow), part of the 2027 event series from Georgian Sunset Events Inc. The event runs three days, Friday October 22 to Sunday October 24, 2027. Vendor applications are coming soon.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM daily (hours not yet published by the organizer)\nHow-to-apply: Vendor applications coming soon on the organizer website (georgiansunseteventsinc.ca)\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "not published - contact organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
