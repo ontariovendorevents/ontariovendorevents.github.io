@@ -4537,5 +4537,16 @@ window.EVENTS_REFRESH = [
   "description": "Haunt at Harrison returns to Harrison Park in Owen Sound for a second year (billed as Haunt at Harrison II - Freakshow), part of the 2027 event series from Georgian Sunset Events Inc. The event runs three days, Friday October 22 to Sunday October 24, 2027. Vendor applications are coming soon.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM daily (hours not yet published by the organizer)\nHow-to-apply: Vendor applications coming soon on the organizer website (georgiansunseteventsinc.ca)\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
   "fees": "not published - contact organizer",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "FanCon Niagara",
+  "date": "2027-04-24",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Greater Fort Erie Secondary School, Fort Erie, ON",
+  "city": "Fort Erie",
+  "region": "Niagara Region",
+  "description": "FanCon Niagara is a free fan convention held every year at the Greater Fort Erie Secondary School in Fort Erie. Vendor applications for the 2027 convention are open now. Each vendor table is a 6 ft space, and vendors donate an item representative of their products, which is used as a prize in the convention games and events.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Fan convention\nAdmission: Free\nVendor types wanted: Makers and vendors\nHow-to-apply: Vendor application form at https://docs.google.com/forms/d/e/1FAIpQLSeqgKltPCZCmfBzew8ubU4NMDhqopa8AxXPqGFkNNGCHi2kZQ/viewform?usp=dialog\nOrganizer: FanCon Niagara\nSource: https://facebook.com/groups/145130302589219/permalink/2692368147865409/",
+  "fees": "$20 per table plus a donation of an item",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
