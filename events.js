@@ -132,17 +132,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Gananoque Outdoor Christmas Market",
-  "date": "2026-12-04",
-  "time": "Time not listed",
-  "location": "Gananoque, ON",
-  "city": "Gananoque",
-  "region": "Kingston & Area",
-  "description": "The Town of Gananoque is looking for vendors for an outdoor Christmas market. Time and exact location not yet published — email the BIA for details.\nListing type: Vendor call\nTheme: Christmas\nHours: Time not listed\nHow to apply: see the source post\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4474783692831965/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Holly Jolly Holiday Market",
   "date": "2026-12-04",
   "endDate": "2026-12-06",
@@ -179,17 +168,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "St. Gabriel Christmas Market",
-  "date": "2026-12-04",
-  "time": "Time not listed",
-  "location": "St. Gabriel Catholic Elementary School, 396 Spring Garden Ave, North York",
-  "city": "North York",
-  "region": "Toronto",
-  "description": "First annual Christmas market at St. Gabriel Catholic Elementary School, North York. Starts 4:30 PM; end time not published.\nListing type: Vendor call\nFee: $50 per table / $40 bring your own table\nHow to apply: via the QR/link in the event flyer (see source post)\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4463835653926769/",
-  "fees": "$50 per table / $40 bring your own",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Stone Road Mall Christmas Market",
   "date": "2026-12-04",
   "endDate": "2026-12-06",
@@ -214,50 +192,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "1st Annual Artisan Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Mount Forest Pentecostal Church, Mount Forest, ON",
-  "city": "Mount Forest",
-  "region": "Rest of Ontario",
-  "description": "First annual artisan Christmas market at Mount Forest Pentecostal Church.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 2:00 PM\nHow-to-apply: https://mfp.church\nSource: https://facebook.com/groups/971632669514677/permalink/29790369477214279/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "2nd Annual Magic of Midwinter Market",
-  "date": "2026-12-05",
-  "time": "12 p.m.–5 p.m.",
-  "location": "Courtyard Marriott Upper James, 1224 Upper James St, Hamilton, ON L9C 3B1",
-  "city": "Hamilton",
-  "region": "Hamilton",
-  "description": "Step into a season of enchantment and become part of the 2nd Annual Magic of Midwinter Market — a curated indoor winter market celebrating creativity, craftsmanship, seasonal magic, and unforgettable holiday shopping. Vendor fee: $150 + HST (Lancaster Room 7x8 space, wall with electricity & 2 chairs). Application deadline Nov 20. Theme: Winter. Tags: handmade holiday gifts, artisan goods, magical décor, winter treats, local Ontario makers. Vendor types wanted: Art & Design — Fine Art, Photography, Sculpture & Ceramics, Digital Art & Graphic Design; Handmade Crafts — Woodworking, Glasswork, Metalwork & Blacksmithing, Leather Goods, Textiles & Fiber Arts, Paper Goods & Stationery; Fashion & Apparel — Handmade Clothing, Upcycled & Vintage Clothing, Accessories, Children & Baby Apparel; Jewelry — Fine Jewelry, Artisan & Costume Jewelry, Upcycled/Vintage Jewelry; Home & Living — Candles & Home Fragrance, Home Decor, Kitchen & Dining; Health, Beauty & Wellness — Skincare & Bath, Cosmetics & Haircare, Holistic Wellness; Cottage Food & Specialty Grocery — Baked Goods, Preserves & Condiments, Confections, Beverages, Honey & Maple Products; Kids & Toys — Handmade Toys, Games & Puzzles, Educational & Sensory Play Goods; Pet Products — Pet Treats & Food, Pet Accessories, Pet Toys & Grooming Products; Seasonal & Holiday — Christmas/Holiday Ornaments & Decor; Services & Interactive Booths — Face Painting & Henna Artists, Tarot Card / Psychic Readings. How to apply: online registration at www.eventsinsynergy.ca/upcoming events. Organizer: Events In Synergy. Source: organizer form submission.\nFee: $150 + HST\nSource: https://facebook.com/groups/971632669514677/permalink/25806119038972696/",
-  "fees": "$150 + HST (Lancaster Room 7x8)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "3rd Annual Christmas Vendor & Craft Sale",
-  "date": "2026-12-05",
-  "time": "9 a.m.–3 p.m.",
-  "location": "Brebeuf Hall, 300 Killaly St E, Port Colborne, ON",
-  "city": "Port Colborne",
-  "region": "Niagara Region",
-  "description": "Third annual Christmas vendor and craft sale at Brebeuf Hall in Port Colborne. Photos with Santa, treats for the kids, and hot and cold food from the kitchen. A fundraiser for FACS Niagara — raffle and 50/50 proceeds buy toys for kids.\nTheme: Christmas\nHours: 9:00 AM - 3:00 PM\nAdmission: Not stated\nSource: https://facebook.com/groups/145130302589219/permalink/2661048877664003/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "3rd Annual Port Dalhousie Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Port Dalhousie Lions Club, 201 Main Street, St. Catharines, ON",
-  "city": "St. Catharines",
-  "region": "Niagara Region",
-  "description": "3rd Annual Port Dalhousie Christmas Market at the Port Dalhousie Lions Club in St. Catharines — a festive indoor holiday market with local vendors, unique gifts, Christmas treats and handmade finds. Free admission; family-friendly.\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nSource: https://www.facebook.com/events/1595333108804844/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "4th Annual Country Girl's Christmas Market",
   "date": "2026-12-05",
   "time": "Time not listed",
@@ -266,17 +200,6 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "4th Annual Country Girl's Christmas Market in Meaford — a festive holiday shopping market welcoming vendors of handmade goods, holiday décor, specialty foods, gifts, and unique products. Also runs Sat Nov 28. Venue and hours have not been published by the organizer — confirm both when you request an application.\nTheme: Christmas / holiday season\nFee: not stated by organizer\nHow to apply: Email the organizer to request an application — email address is in the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1584363616324386/",
   "fees": "not stated by organizer",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "A Plaid & Handmade Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Trent Port Historical Society, 55 King St, Trenton, ON",
-  "city": "Trenton",
-  "region": "Kingston & Area",
-  "description": "A Plaid & Handmade Christmas Market by the Downtown Trenton DBIA at the Trent Port Historical Society in Trenton — a juried market, and all products must be handmade or handcrafted; no commercially manufactured or resale products will be accepted. A few vendor spaces remain, plus a limited number of outdoor spaces for handcrafted holiday greenery such as wreaths, festive arrangements, and swags. Vendor fee was not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 4:00 PM\nVendor types wanted: Handmade and handcrafted vendors, local artisans (juried — handmade only)\nHow to apply: see the source post\nSource: https://facebook.com/groups/249514765440654/permalink/2985764191815684/",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -303,50 +226,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Angus Legion Christmas Market",
-  "date": "2026-12-05",
-  "time": "9:30 a.m.–2:30 p.m.",
-  "location": "Angus Legion, 15 Fraser St, Angus, ON",
-  "city": "Angus",
-  "region": "Rest of Ontario",
-  "description": "Christmas market at the Angus Legion.\nListing type: Vendor call\nTheme: Christmas\nHours: 9:30 AM - 2:30 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1608265367267544/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Banting Craft Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Banting Memorial High School, Alliston, ON",
-  "city": "Alliston",
-  "region": "Simcoe County",
-  "description": "Banting Memorial High School's History Department is looking for vendors for its indoor Craft Market, supporting the department's travel initiatives.\nTheme: Christmas / holiday season\nFee: not stated by organizer\nApply: https://forms.gle/EQdRxQW8hjTi9Bpd6\nSource: https://facebook.com/groups/584393464986784/permalink/28899023266430425/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Beaumont Acres Annual Christmas Event",
-  "date": "2026-12-05",
-  "time": "11 a.m.–3 p.m.",
-  "location": "Beaumont Acres, 9832 Elviage Dr, Middlesex Centre, ON",
-  "city": "Middlesex Centre",
-  "region": "London & Area",
-  "description": "Annual Christmas Event at Beaumont Acres, a rescued-animal sanctuary in Middlesex Centre, west of London — photos with Santa, local vendors, treats and goodies, pony rides ($10), family-friendly activities, a photo booth and warming up by the fire. Entry is by donation, with all proceeds helping support the animals at Beaumont Acres. A few vendor spots are still left; vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nHow to apply: see the source post\nHours: 11:00 AM – 3:00 PM\nSource: https://facebook.com/groups/516242832426472/permalink/2025729924811081/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Brockville Farmers' Market Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Aquatarium, 6 Broad St, Brockville, ON",
-  "city": "Brockville",
-  "region": "Kingston & Area",
-  "description": "Brockville Farmers' Market Christmas Market at the Aquatarium in Brockville — the farmers' market's indoor Christmas edition with regular vendors, local handmade gifts, holiday treats and hot food.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nAdmission: Free\nHow-to-apply: Not published\nSource: https://www.instagram.com/p/Dfe6p_Ko0B5/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Brooklin Holiday Market",
   "date": "2026-12-05",
   "endDate": "2026-12-06",
@@ -359,17 +238,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Chicopee Hills Public School Holiday Market",
-  "date": "2026-12-05",
-  "time": "11 a.m.–3 p.m.",
-  "location": "Chicopee Hills Public School, Kitchener, ON",
-  "city": "Kitchener",
-  "region": "Waterloo Region",
-  "description": "Holiday market at Chicopee Hills Public School in Kitchener, looking for vendors.\nHow to apply: see the source post\nSource: https://facebook.com/groups/145130302589219/permalink/2641084406327117/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Christmas Art Market — Call for Artists",
   "date": "2026-12-05",
   "time": "Time not listed",
@@ -377,72 +245,6 @@ window.EVENTS_REFRESH = [
   "city": "Huntsville",
   "region": "Rest of Ontario",
   "description": "Call for artists — Christmas Art Market at the art gallery at 12 Cann St in Huntsville. Hours and vendor fee were not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nVendor types wanted: Artists\nHow to apply: see the source post\nSource: https://facebook.com/groups/168481472256405/permalink/990583453379532/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas At Northgate",
-  "date": "2026-12-05",
-  "time": "9:30 a.m.–6 p.m.",
-  "location": "Northgate Shopping Centre, 1500 Fisher St, North Bay, ON",
-  "city": "North Bay",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in North Bay, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: The Makers Market.\nListing type: Shopper event\nTheme: Christmas\nHours: 9:30 AM - 6:00 PM\nAdmission: Not stated\nSource: https://facebook.com/events/s/christmas-at-northgate-decembe/1385485253538186/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas at Dean's",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Deans Home Hardware, 15 South Mary Lake Rd, Huntsville, ON",
-  "city": "Huntsville",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in Huntsville, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: Deans Home Hardware.\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nAdmission: Not stated\nSource: https://facebook.com/events/s/christmas-at-deans/2076958720361300/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas at Ken Reid",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Ken Reid Conservation Area, 277 Kenrei Rd, Lindsay, ON",
-  "city": "Lindsay",
-  "region": "Kawarthas and Peterborough",
-  "description": "Christmas festival at Ken Reid Conservation Area in Lindsay, including a Vendor's Market. Vendor applications for the market are open through Kawartha Conservation's online vendor form; no vendor fee was stated in the announcement. On-site parking is limited ($20 per car, pre-purchased); free off-site shuttle lots are available.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Christmas\nAdmission: Free\nHow-to-apply: Vendor applications are open through Kawartha Conservation's online vendor form — see the application announcement on the Kawartha Conservation website (full link in the List View Apply column)\nSource: Kawartha Conservation festivals page (organizer's website)",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas at the Lions Den",
-  "date": "2026-12-05",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Dorchester Community Centre, 2066 Dorchester Rd, Dorchester, ON",
-  "city": "Dorchester",
-  "region": "London & Area",
-  "description": "Christmas at the Lions Den — a festive holiday market at the Dorchester Community Centre, organized by MHH Events & Entertainment. Crafters, makers, bakers, artisans and small businesses are wanted; spaces are limited, so apply early. The vendor fee is not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 2:00 PM\nHow to apply: Details and application via the MHH Events group: https://www.facebook.com/groups/mhhevents\nSource: https://facebook.com/groups/524928052267953/permalink/1595957915164956/",
-  "fees": "Not published - see application",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas in Kendal",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Kendal Orange Lodge, 15 Kendal Church St, Kendal, ON",
-  "city": "Kendal",
-  "region": "Durham Region",
-  "description": "Christmas in Kendal Santa Experience & Market at Kendal Orange Lodge - Santa visits, Christmas shopping and gifts from local vendors. A couple of vendor spots left; categories already filled include art & jewelry, crochet, wood decor, sourdough, baking, bath & body, candles, skincare and books.\nVendor fee: $40 (table included)\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nHow to apply: Message the organizer via the source post with what you sell\nSource: https://facebook.com/groups/1013767978664673/permalink/39430032889944702/",
-  "fees": "$40 (table included)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Clarington Place Holiday Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Clarington Place, 65 Clarington Blvd, Clarington, ON",
-  "city": "Clarington",
-  "region": "Durham Region",
-  "description": "Clarington Place is hosting a Holiday Market and looking for local vendors. Vendor tables are $25, with all proceeds donated to a local charity.\nTheme: Christmas / holiday season\nFee: $25 per table\nHow to apply: see the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1587996215961126/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -459,17 +261,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Craft Swap and Shop",
-  "date": "2026-12-05",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Old East Village Vintage Market (lower level), 1100 Dundas St, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Craft swap and shop in London's Old East Village — a chance to destash old craft projects, pick up good deals, swap crafts and socialize. Sellers bring their own tables, or set out a blanket yard-sale style.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: Craft supply destash / swap\nVendor types wanted: Crafters destashing supplies and projects\nHow-to-apply: Message the organizer on Facebook or see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2763302970778746/",
-  "fees": "$15 per 6-foot space",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Craftadian Hamilton Holiday Market",
   "date": "2026-12-05",
   "endDate": "2026-12-06",
@@ -482,39 +273,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Dominion City Xmas Night Market (Ottawa)",
-  "date": "2026-12-05",
-  "time": "1 p.m.–8 p.m.",
-  "location": "Dominion City Brewing Co., 15-5510 Canotek Rd, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Dominion City Brewing Co.'s annual Xmas Night Market returns to the brewery in Ottawa's east end. Browse local vendors offering goods, gifts and food, with Dominion City beer and plenty of cheer. Vendor applications were taken through the brewery's online form and closed October 30, 2026; no vendor fee was published.\nListing type: Event\nHours: 1:00 PM - 8:00 PM\nTheme: Christmas night market\nHow-to-apply: https://forms.gle/Uyjsor6XuQLVHjxG7 (applications closed October 30, 2026)\nOrganizer: Dominion City Brewing Co.\nSource: https://www.instagram.com/p/Dewk2BEIGWs/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "First Annual Christmas Market (Tillsonburg)",
-  "date": "2026-12-05",
-  "time": "2 p.m.–9 p.m.",
-  "location": "Tillsonburg Community Centre, 45 Hardy Ave, Tillsonburg, ON",
-  "city": "Tillsonburg",
-  "region": "Rest of Ontario",
-  "description": "First annual Christmas market by Forkin Around at the Tillsonburg Community Centre (Senior Centre). A festive day of shopping and Christmas fun, with a food and toy drive and $1,000 worth of prizes.\nVendor types wanted: food vendors, bakers, craft makers, local businesses, clothing vendors and other unique small businesses\nHow-to-apply: message the organizer or email — address in the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1604486297645451/",
-  "fees": "$60 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "First Light",
-  "date": "2026-12-05",
-  "time": "5 p.m.–9 p.m.",
-  "location": "Sainte-Marie among the Hurons, 16164 Highway 12 East, Midland, ON",
-  "city": "Midland",
-  "region": "Rest of Ontario",
-  "description": "First Light at Sainte-Marie among the Hurons in Midland — last call for artisan vendors for the First Light evening event, running two 4-day weekends (Thu Nov 26 to Sun Nov 29 and Thu Dec 3 to Sun Dec 6). Vendors bring their own table(s); proof of insurance is required.\nListing type: Vendor call\nTheme: Christmas\nHours: 5:00 PM - 9:00 PM\nVendor types wanted: Handmade, locally-made and baked-goods vendors\nNote: Applications are accepted only through the organizer's official site or its ontario.ca email — do not send e-transfers to anyone else.\nHow-to-apply: https://saintemarieamongthehurons.on.ca/apply-as-an-artisan-form/\nQuestions: email the organizer (address in the source post)\nSource: https://facebook.com/groups/524928052267953/permalink/1612065263554221/",
-  "fees": "$185 per 4-day weekend",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Garry's Garden Gallery Christmas Market",
   "date": "2026-12-05",
   "time": "Time not listed",
@@ -523,17 +281,6 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Vendor call: Christmas market in Garry's Garden Gallery's covered, heated greenhouse.\n\nTheme: Christmas / holiday season\nTags: holiday, christmas, greenhouse, weekend\nHours: not published (Saturday & Sunday markets)\nFee: not published (TBD)\nVendor types wanted: makers, artisans & local vendors; handcrafted goods\nHow to apply: https://garrysgardengallery.com/pages/christmas-market-vendor-application (also via link in their Instagram bio)\nSource: https://facebook.com/groups/1746193395565570/permalink/3483982515119974/\nNote: Nov 13-15 kickoff weekend is full for vendors.\n\n",
   "fees": "Not published (TBD)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Glen House Resort Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Glen House Resort, 409 Thousand Islands Pkwy, Lansdowne, ON",
-  "city": "Lansdowne",
-  "region": "Kingston & Area",
-  "description": "Glen House Resort Christmas Market at Glen House Resort in Lansdowne — a Christmas market at the resort on the Thousand Islands Parkway.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Email the organizer (address in the source post)\nSource: https://www.facebook.com/GlenHouseResort/posts/pfbid0gf4CGGhy33ZUL79eW85xLKg8XBZfteAfTYdwtAovG4up946Msd9o1iZ8FcnRFtWsl",
-  "fees": "$50 per booth",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -557,83 +304,6 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Holiday bazaar at a long-term care and retirement residence in Stoney Creek. It is a smaller home, and there is no charge for a vendor table. The venue name, address and hours were not stated in the post — please reach out to the organizer for details.\nListing type: Vendor call\nTheme: Christmas / holiday\nHow-to-apply: Message the organizer via the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1616690626425018/",
   "fees": "Free",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Huntsville Christmas Art Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–5 p.m.",
-  "location": "12 Cann St, Huntsville, ON",
-  "city": "Huntsville",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in Huntsville, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: The Table Soup Kitchen Foundation.\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 5:00 PM\nAdmission: Not stated\nSource: https://teamup.com/ksrgf7718yq1ixvhem",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ivy Holiday Market",
-  "date": "2026-12-05",
-  "time": "9:30 a.m.–3:30 p.m.",
-  "location": "61 Shipman's Point Lane, Lansdowne, ON",
-  "city": "Lansdowne",
-  "region": "Kingston & Area",
-  "description": "Ivy Holiday Market in Lansdowne — a holiday market at 61 Shipman's Point Lane.\nListing type: Vendor call\nTheme: Christmas\nHours: 9:30 AM - 3:30 PM\nHow-to-apply: Text the organizer for vendor info (number in the source listing)\nSource: https://www.gananoque.ca/events",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Kingston Holiday Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Tett Centre for Creativity & Learning, 370 King Street West, Kingston, ON",
-  "city": "Kingston",
-  "region": "Kingston & Area",
-  "description": "The Tett Centre leg of the Kingston Holiday Market, from Kingston Artist Events (the team behind Artfest Kingston and the Downtown Kingston Holiday Market) — about 50–60 local vendors per weekend, a new lineup each weekend, across the Malting Tower, Rehearsal Hall and Gallery.\nHours: Sat & Sun, 10:00 AM – 4:00 PM\nAdmission: Free\nNote: vendor fee not published\nSource: https://kingstonartistevents.com/pages/kingston-holiday-market-info",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Knox United Church Christmas Market & Bake Sale",
-  "date": "2026-12-05",
-  "time": "9 a.m.–2 p.m.",
-  "location": "Knox United Church, 2976 Charleston Sideroad, Caledon Village, ON L7K 0V8",
-  "city": "",
-  "region": "Rest of Ontario",
-  "description": "5th annual Christmas market and bake sale (food vendors not accepted). Vendor fee: $55 per 6ft table, non-refundable (table and two chairs provided). How to apply: application form https://forms.gle/RGor7j99wrjrGSaM9. Organizer: Knox United Church.\nFee: $55\nHours: 9:00 AM – 2:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1562171941876887/",
-  "fees": "$55 per 6ft table (non-refundable)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Lambeth HSA Winter Extravaganza",
-  "date": "2026-12-05",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Lambeth Public School, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Lambeth HSA Winter Extravaganza at Lambeth Public School in London - vendor fair with local makers and small businesses, plus a pancake breakfast, Santa visit, games, raffle and a reading nook with therapy dogs, supporting Lambeth Public School.\nListing type: Vendor call\nHours: 10:00 AM - 2:00 PM\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSeAzWFRjzwrgTLL2Jh_rGsyIQJF1CwX59cxtw434n6gbf8z0A/viewform\nOrganizer: Lambeth HSA\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4467053550271646/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Let It Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Collège Boréal, 21 Lasalle Blvd, Sudbury, ON",
-  "city": "Sudbury",
-  "region": "Rest of Ontario",
-  "description": "Vendor call: Let It Market in Sudbury is still looking for vendors — direct-sales brands welcome (the call names Avon, Pampered Chef, Norwex and Farmasi). The market runs Saturday December 5 and Sunday December 6 at Collège Boréal. Apply via the Google Forms link below.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 4:00 PM\nApply: https://forms.gle/WsoobtETXoqFZtDR6\nSource: https://facebook.com/groups/524928052267953/permalink/1597134718380609/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Little Extras Christmas Craft Sale",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "25 Laurie St, Novar, ON",
-  "city": "Novar",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in Novar, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: Little Extras.\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 4:00 PM\nAdmission: Not stated\nSource: https://teamup.com/ksrgf7718yq1ixvhem",
-  "fees": "not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -661,17 +331,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Miracle on Main Street",
-  "date": "2026-12-05",
-  "time": "12 p.m.–5 p.m.",
-  "location": "Main Street, Downtown Milton, Ontario",
-  "city": "",
-  "region": "Rest of Ontario",
-  "description": "Vendor applications now open for Miracle on Main Street in Downtown Milton, hosted in partnership with Tiger Jeet Singh Foundation and Halton Regional Police Service. Vendor fee: not published - contact organizer. How to apply: application form at https://forms.gle/crFEBhmTFNVGbg5C8. Organizer: Tiger Jeet Singh Foundation.\nHours: 12:00 PM – 5:00 PM\nAdmission: Free — a new unwrapped toy donation is requested/encouraged\nAttractions: Free amusement rides, live entertainment/music, petting zoo, pony rides, photos with Santa, local vendors, charity toy drive\nSource: https://facebook.com/groups/524928052267953/permalink/1570896931004388/",
-  "fees": "Not published - contact organizer",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Mississauga Chargers Game Day Market",
   "date": "2026-12-05",
   "time": "Time not listed",
@@ -683,215 +342,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Moose Lodge 1142 Christmas Craft Show",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Moose Lodge 1142, 1860 Barton St E, Hamilton, ON",
-  "city": "Hamilton",
-  "region": "Hamilton",
-  "description": "Christmas Craft Show at Moose Lodge 1142 in Hamilton — homemade crafts only, no commercial vendors please. Tables are $25 each. The kitchen will be open all day, and all proceeds go to the Women of the Moose.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nVendor types wanted: Homemade crafts only (no commercial vendors)\nHow to apply: see the source post\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28633652659639223/",
-  "fees": "$25 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Naughty Xmas Market",
-  "date": "2026-12-05",
-  "time": "11 a.m.–2 p.m.",
-  "location": "41 Rosemount Avenue, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Ottawa's adults-only Naughty Xmas Market — a cheeky, grown-up Christmas market raising money for the House of Lazarus Kids Backpack Program, which provides weekend food for children facing food insecurity. Organized by Sue McGarvie and the Ducklings social community. One vendor table was still available when posted (Nov 25).\nListing type: Vendor call\nHours: Saturday 11:00 AM - 2:00 PM\nAdmission: $5 at the door (supports the backpack program)\nAttractions: Bad Santa and elves, burlesque and festive entertainment, tarot readings, thrift and costume clothing, homemade soup and treats\nVendor types wanted: Local artisans and vendors with naughty-and-nice gifts and stocking stuffers\nHow-to-apply: Message the organizer on Facebook (see the source post)\nOrganizer: Sue McGarvie and the Ducklings social community\nSource: https://facebook.com/groups/377595892794556/permalink/2280517902502336/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Niemi's Christmas Market",
-  "date": "2026-12-05",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Niemi Family Farm, 18463 Highway 48, Mount Albert, ON",
-  "city": "Mount Albert",
-  "region": "York Region",
-  "description": "Annual Scandinavian-style Christmas market at Niemi Family Farm in Mount Albert, running every Friday and Saturday from Nov 13 to Dec 19, 2026, presented by Niemi Family Farm. Local vendors, the farm's Finnish bakery, food and Christmas trees. Attractions include GnomeVille with farm animals and Santa's Workshop, the GnomeVille Express train ride, and bookable private bonfires; dogs welcome. Admission to the market is free; GnomeVille experiences are ticketed through the farm.\nListing type: Shopper event\nTheme: Christmas\nHours: 12:00 PM - 8:00 PM\nPresented by Niemi Family Farm\nSource: https://www.instagram.com/p/DfAOklakSc9/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "North Pole Holiday Market",
-  "date": "2026-12-05",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Brooklin Pub & Grill, 15 Baldwin St, Whitby, ON",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "All Things Holiday's North Pole Holiday Market returns as '12 Days of Christmas', a boutique outdoor holiday pop-up on the patio at Brooklin Pub & Grill in Brooklin (Whitby). Local vendors sell handcrafted goods and seasonal treats from alpine-style Boutique Maker Huts. The series runs Fridays 5-8 PM and Saturdays & Sundays 12-8 PM, November 27 to December 20, 2026; this entry is one market day.\nListing type: Shopper event\nHours: Saturday 12:00 PM - 8:00 PM\nAdmission: Free\nAttractions: The Crystal Capsule (Santa's Snow Globe) heated dome, photos with Santa and a 360 photo booth (a fee applies to the Santa experience), Santa's Cafe with hot chocolate and s'mores kits, cozy fire bowls, Christmas movies on the outdoor screen\nHow-to-apply: No vendor call has been published by the organizer; vendor inquiries go through the organizer's Instagram profile (linked as the source)\nOrganizer: All Things Holiday\nSource: https://www.instagram.com/p/Dfvm2dmDP6v/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Nottinghill Preschool Holiday Market",
-  "date": "2026-12-05",
-  "time": "9 a.m.–12 p.m.",
-  "location": "Glen Abbey United Church, 1469 Nottinghill Gate, Oakville, ON",
-  "city": "Oakville",
-  "region": "Halton Region",
-  "description": "Annual Holiday Market of the Nottinghill Co-operative Preschool, held at Glen Abbey United Church in Oakville and open to the public. New and past vendors are invited to showcase and sell their unique products to the school community and beyond. Tables are $35 each.\nListing type: Vendor call\nTheme: Christmas\nHours: 9:00 AM - 12:00 PM\nHow to apply: see the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1595741098519971/",
-  "fees": "$35 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Old Fashion Christmas Craft Fair",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Victory Church, 593 Alma St, Port Perry, ON",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "An old-fashioned Christmas craft fair at Victory Church in Port Perry. Free entry for shoppers. Vendor tables are available - contact the organizer via the source post to book a table.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nSource: https://facebook.com/groups/DHMM3.0/permalink/2320741205379867/",
-  "fees": "$20",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Secondary School Annual Market",
-  "date": "2026-12-05",
-  "time": "9:40 a.m.–3:30 p.m.",
-  "location": "Orillia Secondary School, Orillia",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Annual market with 30+ vendors, photos with Santa, mystery present table and more. Funds raised support the 2027 Vimy Ridge 110th Anniversary Trip.\nFee: not stated by organizer\nHours: 9:40am-3:30pm\nHow to apply: see the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1581742139919867/\n",
-  "fees": "Not published - contact organizer",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ottawa Farm Fresh Winter Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Ottawa Farm Fresh, 2811 Ramsayville Rd, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Small, intimate winter market at Ottawa Farm Fresh, an organic farm. The organizer is on the lookout for local vendors — as an organic farm, they are most interested in makers who share their love for all things natural, sustainable, and small-batch; a good fit for makers just starting out.\nTheme: TBD\nVendor types wanted: Local makers — natural, sustainable, small-batch goods\nHow to apply: see the source post\nHours: 10:00 AM – 3:00 PM\nSource: https://facebook.com/groups/721459436123036/permalink/1622746115994359/",
-  "fees": "Not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ottawa Farmers' Market Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Cohere Centre, 4899 Uplands Dr, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "The Ottawa Farmers' Market Christmas Market — the market's festive Saturday edition with 100+ local farmers, artisans and food producers offering handcrafted gifts, seasonal treats and fresh local products, at its new location for 2026, the Cohere Centre (formerly the EY Centre).\nListing type: Event\nTheme: Christmas\nHours: 10:00 AM - 4:00 PM\nAdmission: Free\nAttractions: Festive activities and fun for kids every Saturday; free parking this Saturday\nVendors expected: 100+ local farmers, artisans and food producers\nNote: vendor fee not published — the market's vendors are its regular producer roster\nSource: https://facebook.com/OttawaFarmMkt/posts/pfbid0E2WSa482wB2cZ1fXcX2b2dJqs7uvXZgXefdD1VNtEJh7hY1AC4tga8hVFmMs2cQpl/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Our Favorite Things — The Christmas Edit (The Craft Show)",
-  "date": "2026-12-05",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Meadowvale Community Church, 2630 Inlake Court, Meadowvale, Mississauga",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Juried holiday shopping event from The Craft Show (theme: \"Our Favorite Things\"). Limited spaces for selected categories, indoor event.\nTheme: Christmas\nVendor types wanted: Christmas-themed items, decorations, home decor, specialty drinks and foods, jewelry, candles, gift items and baskets, unique finds\nFee: $110 (standard vendor rate; includes one 8ft or 6ft table and 2 chairs)\nHours: 11am-4pm\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdspor9zeCDUr0KKw2aliT8VoqPkD-NrzLBbxL2MCBNomCgEQ/viewform\nSource: https://facebook.com/groups/971632669514677/permalink/29350977024486862/\nSource: https://facebook.com/groups/524928052267953/permalink/1578477493579665/",
-  "fees": "$110 (standard vendor rate; includes one 8ft or 6ft table and 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Our Favourite Things — The Christmas Edit",
-  "date": "2026-12-05",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Meadowvale Community Church, 2630 Inlake Court, Mississauga",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Christmas market in Mississauga; last call for vendors in select categories only.\nListing type: Vendor call\nHow to apply: vendor application link at thecraftshow.ca (see source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2642422489526642/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Pancreatic Cancer Fundraiser – Holiday Vendor & Craft Fair",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Midhurst United Church, 91 Doran Rd, Midhurst, ON",
-  "city": "Midhurst",
-  "region": "Rest of Ontario",
-  "description": "Pancreatic Cancer Fundraiser – Holiday Vendor & Craft Fair at Midhurst United Church — a holiday vendor and craft fair held in memory of Elaine Parnell, with 40+ vendors. A few vendors can no longer attend, and the organizers are specifically seeking a handmade soap artisan.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nAdmission: $2\nVendor types wanted: Handmade soap artisan\nHow-to-apply: https://forms.cloud.microsoft/r/6S93mTajmT\nSource: https://facebook.com/groups/524928052267953/permalink/1611143076979773/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2026-12-05",
-  "time": "11 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Indoor craft sale at the Latcham Centre by the waterfront. Saturday, December 5, 11 AM–2 PM. Table fees range from $50 to $80 depending on table — confirm with organizer. To apply: DM the organizer on Facebook.\nFee: $50–$80\nSource: Organizer's flyer via Paul",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Princess Margaret Public School Holiday Craft Fair",
-  "date": "2026-12-05",
-  "time": "9 a.m.–2 p.m.",
-  "location": "Princess Margaret Public School, Orangeville ON",
-  "city": "Orangeville",
-  "region": "Rest of Ontario",
-  "description": "30th Annual Holiday Craft Fair. Vendor applications now being accepted — see the source post link for how to apply.\nHours: 9:00 AM – 2:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1570072677753480/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Rawley Resort Christmas Market",
-  "date": "2026-12-05",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Rawley Resort, 2900 Kellys Rd, Port Severn, ON",
-  "city": "Port Severn",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in Port Severn, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: Sun Safe On The Lake.\nListing type: Shopper event\nTheme: Christmas\nHours: 11:00 AM - 4:00 PM\nAdmission: Not stated\nSource: https://facebook.com/events/s/rawley-resort-christmas-market/1127348199804397/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Richmond Hill's Merry Marketplace",
-  "date": "2026-12-05",
-  "time": "4 p.m.–8 p.m.",
-  "location": "Richmond Green Park, 1300 Elgin Mills Road East, Richmond Hill, ON",
-  "city": "Richmond Hill",
-  "region": "York Region",
-  "description": "The City of Richmond Hill's Saturday-evening holiday market at Richmond Green — local artisans and vendors with handcrafted gifts under thousands of lights.\nHours: Saturdays, 4:00 PM – 8:00 PM (lights stay lit nightly until 10:00 PM)\nAdmission: Free\nAttractions: Santa meet-and-greet every Saturday (line closes 7:30 PM), Mrs. Claus, fire pit, themed Saturdays (Nov 14 Grinchmas, Nov 21 Frosty Festivities, Nov 28 Penguin Polar Party, Dec 5 Gingerbread Lane, Dec 12 Reindeer Round Up), mini holiday parades, Artists' Co-Op Holiday Art Gallery & Shop at the Boynton House\nNote: vendor fee not published on the City page\nSource: https://www.richmondhill.ca/en/things-to-do/merry-marketplace.aspx",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Riverside Secondary Winter Market",
-  "date": "2026-12-05",
-  "time": "9 a.m.–4 p.m.",
-  "location": "Riverside Secondary School, 8465 Jerome St, Windsor, ON",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "The 5th annual Winter Market at Riverside Secondary School in Windsor. Vendor spots were still open when posted (10 left, Nov 26). Apply through the school's online form and a staff member will follow up with a secure payment link — the school stresses it will never ask for an e-transfer, so do not send payment any other way.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 4:00 PM\nTheme: Winter / Christmas\nHow-to-apply: https://forms.cloud.microsoft/pages/responsepage.aspx?id=DgHgbDo7FEai29tzsY8hnwk1qnnEPCZMqBlHml5pKq5UQkg4RThETTZHUEpDWDFEUUhNRzIzUjhLOS4u&origin=QRCode&qrcodeorigin=presentation&route=shorturl\nOrganizer: Riverside Secondary School\nSource: https://facebook.com/groups/2320917288223463/permalink/4587611731553996/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Santa's Elves Workshop Sale",
-  "date": "2026-12-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Scugog Community Centre, 1655 Reach St, Port Perry, ON",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "The Santa's Elves Workshop Sale returns to the Scugog Community Centre in Port Perry — a craft and vendor sale. Vendor fee is $50 for a 6ft table space (vendors bring their own table); payment secures the spot and refunds are not available. Setup is Saturday from 8:00 AM, teardown starts at 3:00 PM, and vendors must remain for the entire event. Accepted vendors are notified by email no later than November 15. Optional extra: businesses can be featured in the 50 free VIP Holiday Swag Bags for the first 50 attendees for $10 plus 50 small items.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nAdmission: not stated\nVendor types wanted: Craft and general vendors\nHow-to-apply: https://forms.gle/kNAteEooS3Cmte1s7\nSource: https://facebook.com/groups/524928052267953/permalink/1604422957651785/",
-  "fees": "$50",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sarnia Christmas Market",
-  "date": "2026-12-05",
-  "time": "12 p.m.–7 p.m.",
-  "location": "Village Inn, Christina St, Sarnia, ON",
-  "city": "Sarnia",
-  "region": "Rest of Ontario",
-  "description": "Sarnia Christmas Market at the Village Inn on Christina St in Sarnia — 5 vendor spots left.\nListing type: Vendor call\nTheme: Christmas\nHours: 12:00 PM - 7:00 PM\nHow-to-apply: Message the Sarnia Christmas Market page for info\nSource: https://facebook.com/groups/971632669514677/permalink/29817892784461948/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Shelburne Net Cracker Christmas Market",
   "date": "2026-12-05",
   "time": "Time not listed",
@@ -900,39 +350,6 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Second annual Net Cracker Christmas Market from the Shelburne Soccer Club. Two vendor spaces were still available in the organizer's post; the venue, hours and vendor fee were not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nHow-to-apply: Email the organizer (address in the source post)\nSource: https://facebook.com/groups/524928052267953/permalink/1615602529867161/",
   "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Something New Saturday Vendor Market",
-  "date": "2026-12-05",
-  "time": "9 a.m.–4:30 p.m.",
-  "location": "Something New, 416 Concession Street, Hamilton, ON",
-  "city": "Hamilton",
-  "region": "Hamilton",
-  "description": "Weekly Saturday vendor market inside the Something New retail store; join for all or part of the day. Vendor fee: $45 per table. How to apply: https://forms.gle/2n4QMdztaSnynduk9. Organizer: Something New, 416 Concession Street, Hamilton.\nFee: $45\nHours: 9:00 AM – 4:30 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1568365661257515/",
-  "fees": "$45/table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "St. Eugene's 8th Annual Community Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "St. Eugene Catholic School, 30 Westroyal Road, Etobicoke, ON",
-  "city": "Etobicoke",
-  "region": "Toronto",
-  "description": "St. Eugene's 8th Annual Community Christmas Market at Santa's Village, hosted by the St. Eugene Catholic School parent council (CSPC) in Etobicoke — a beloved community event with hundreds of shoppers. Vendor spots are $100; tables are available for rent, with electricity and wall spots available. Limited spots per category, filled on a first-come basis.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nVendor types wanted: Local artisans, shops and vendors\nHow-to-apply: https://forms.gle/PfPYyBDsYVbAZpMx7\nSource: https://facebook.com/groups/1457447434493878/permalink/4211865659052028/",
-  "fees": "$100",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "St. James Artisan Showcase",
-  "date": "2026-12-05",
-  "time": "11 a.m.–5 p.m.",
-  "location": "St James, 137 Melville Street, Dundas, ON",
-  "city": "Dundas",
-  "region": "Hamilton",
-  "description": "Artisan Showcase at St James in Dundas — curated handmade vendors and a bake table. Hosted by Nama's Nook.\nAdmission: Free\nSource: https://popuppathinc.com/popup/6ada0a586cd98857f063de7f",
-  "fees": "not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -958,17 +375,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "The Holiday Market",
-  "date": "2026-12-05",
-  "time": "12 p.m.–6 p.m.",
-  "location": "133 Southdale Road West, London, ON N6J 2J2",
-  "city": "London",
-  "region": "London & Area",
-  "description": "The Holiday Market is coming to London — two dates filled with Christmas cheer, unique treasures, beautiful handmade gifts, seasonal treats and unforgettable holiday moments, supporting local businesses and creators. The two dates, both at 133 Southdale Road West, are Saturday November 28, 2026 (11:00 AM - 6:00 PM) and Saturday December 5, 2026 (12:00 PM - 6:00 PM); vendor registration is $60 for one date or $100 for both dates, and a free lunch will be offered to vendors. This listing is one date in the series — each date is listed separately.\nListing type: Vendor call\nTheme: Christmas\nHours: 12:00 PM - 6:00 PM\nVendor types wanted: Local businesses and creators — handmade gifts, seasonal treats and more\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2742811789494531/",
-  "fees": "$60 for one weekend (one date), $100 for both weekends",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "The Lodge on Queen Holiday Markets",
   "date": "2026-12-05",
   "endDate": "2026-12-06",
@@ -981,83 +387,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "The Mini Market",
-  "date": "2026-12-05",
-  "time": "9 a.m.–12 p.m.",
-  "location": "250 Telson Road, Markham, ON",
-  "city": "Markham",
-  "region": "York Region",
-  "description": "The Mini Market — GreMich & Grit's outdoor holiday market at 250 Telson Road in Markham. Only 7 vendor spaces are available per market. Each vendor is assigned one parking spot (approx. 9' x 18'); bring your own table, canopy and creative display, or sell right from your vehicle trunk. Outdoor market — rain or shine. Local makers, crafters, artisans and small businesses are welcome. Apply for one market or multiple dates; no ongoing commitment required. The introductory vendor fee is $20 per market.\nListing type: Vendor call\nTheme: Christmas\nHours: 9:00 AM - 12:00 PM\nVendor types wanted: Local makers, crafters, artisans and small businesses\nHow to apply: see the source post\nSource: Organizer's poster",
-  "fees": "$20 per market",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Tindall Farm Christmas Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–5 p.m.",
-  "location": "Tindall Farm & Market, 15669 Regional Rd 1, Uxbridge, ON",
-  "city": "Uxbridge",
-  "region": "Durham Region",
-  "description": "Tindall Farm & Market's Christmas Market — hand-picked local vendors with all locally made items, plus farm fresh produce at the farm store in Uxbridge. Cash or e-transfer accepted. Vendors are hand-picked by the farm; no public application or vendor fee is posted.\nListing type: Shopper\nTheme: Christmas\nHours: 10:00 AM - 5:00 PM\nAdmission: not stated\nSource: https://facebook.com/Tindallfarm/posts/pfbid02d9wDXSGiWH2uFm9QXHWnom7GxhhccjrjQ4naQHLEUgP4YF536uLJ9CExpGsMVfyGl/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Tobermory Happy Holidays Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–1 p.m.",
-  "location": "Tobermory Community Centre, 7420 Hwy 6, Tobermory, ON",
-  "city": "Tobermory",
-  "region": "Rest of Ontario",
-  "description": "Happy Holidays Market Event by Tobermory All Seasons Market. Contact: see the source post link for how to apply.\nHours: 10:00 AM – 1:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1573006814126733/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Toronto Dark Arts Market: Northern Noir Market",
-  "date": "2026-12-05",
-  "time": "11 a.m.–5 p.m.",
-  "location": "Ground Control, 1279 Queen Street West, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Vendor call for the Toronto Dark Arts Market's Northern Noir Market – dark, weird, alternative art/crafts (art, crafts, clothing, jewellery, taxidermy & oddities, literature, decor, housewares, toys, etc.). Preference for dark/creepy holiday-themed items and gift items. Public 11 AM–5 PM, free admission. Vendor fee: $40–$200 depending on table size. How to apply: Apply ONLY via www.torontodarkartsmarket.com – the organizer never uses Jotform, Google docs, Gmail or DMs, and never communicates via Facebook. Application deadline: Oct 13, 2026, 1 PM; notifications by Oct 15. Organizer: Toronto Dark Arts Market. SCAM NOTE from organizer: any comments offering spots/tickets for this event are scams.\nFee: $40/$200\nAdmission: Free\nSource: https://facebook.com/groups/524928052267953/permalink/1570696554357759/",
-  "fees": "$40-$200 depending on table size",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Uxbridge Holiday Trail Markets",
-  "date": "2026-12-05",
-  "time": "5 p.m.–8 p.m.",
-  "location": "Downtown Uxbridge, Brock, Main and Toronto Streets, Uxbridge, ON",
-  "city": "Uxbridge",
-  "region": "Durham Region",
-  "description": "Uxbridge's Holiday Trail: downtown markets on Brock, Main and Toronto Streets with live music, a free trolley, Santa and Mrs. Claus and the Toonie Trail, Friday December 4 and Saturday December 5, 5:00 PM - 8:00 PM. Free to attend.\nListing type: Event\nTheme: Christmas\nHours: 5:00 PM - 8:00 PM\nSource: https://www.uxbridge.ca/explore-and-play/events/events-calendar",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Wheeler Farms Christmas Market & Tree Sale",
-  "date": "2026-12-05",
-  "time": "11 a.m.–3 p.m.",
-  "location": "Wheeler Farms, 70 Glen Acres Rd, Huntsville, ON",
-  "city": "Huntsville",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in Huntsville, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: Wheeler Farms.\nListing type: Shopper event\nTheme: Christmas\nHours: 11:00 AM - 3:00 PM\nAdmission: Not stated\nSource: https://teamup.com/ksrgf7718yq1ixvhem",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Winchester Glen Winter Market",
-  "date": "2026-12-05",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Winchester Glen Retirement Community, 2501 Thoroughbred St, Oshawa",
-  "city": "Oshawa",
-  "region": "Durham Region",
-  "description": "Winter vendor market at Winchester Glen Retirement Community, 35 Winchester Glen, Oshawa. Vendor fee not published — contact the organizer. Madison Thompson (per the organizer’s public flyer).\nSource: https://www.facebook.com/groups/1746193395565570/posts/3465963860255173/",
-  "fees": "not published — contact the organizer",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Winona Gardens Christmas Market",
   "date": "2026-12-05",
   "endDate": "2026-12-06",
@@ -1067,28 +396,6 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Winona Gardens Christmas Market at Winona Gardens in Winona (Hamilton). Hours: Sat Dec 5 and Sun Dec 6, 9 AM–4 PM each day. Santa on site, Christmas music, and Christmas trees for sale. Only 2 spaces were left when the organizer posted (Oct 15) — the market was filling fast. Booth options, from the application form: 6'x5' $60/day or $120 for both days; 10'x10' $100/day or $200 for both days.\nTheme: Christmas / holiday season\nFee: 6'x5' $60/day ($120 both days); 10'x10' $100/day ($200 both days)\nHow to apply: https://forms.gle/M5CiPNoUgQ95GHWS7\nSource: https://facebook.com/groups/145130302589219/permalink/2635778080191083/",
   "fees": "6'x5' $60/day ($120 both days); 10'x10' $100/day ($200 both days)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Winter Warm-Up",
-  "date": "2026-12-05",
-  "time": "1 p.m.–4 p.m.",
-  "location": "Dimashki FC, 3215 Jefferson Blvd, Windsor, ON",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "Winter Warm-Up — a free, accessible, family-friendly community event in Windsor hosted by Room to Process™ and EAZY LYFT INC, featuring interactive activities, sensory experiences, the Community Winter Warmth Showcase and the Fill the Van donation drive. Indoor event — no tents required; vendors provide their own tables and displays. Participating businesses will also be featured through the event's promotion and social media. Vendor participation is $50 plus a door prize contribution. Limited spaces available.\nListing type: Vendor call\nTheme: Winter community event\nHours: 1:00 PM - 4:00 PM\nVendor types wanted: Local artisans, handmade businesses, independent retailers and community-focused vendors\nHow to apply: see the source post\nSource: https://facebook.com/groups/708335720790767/permalink/1650352166589113/",
-  "fees": "$50 + a door prize contribution",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Winter Wonderland",
-  "date": "2026-12-05",
-  "time": "11:30 a.m.–3 p.m.",
-  "location": "Millennium Square, Pickering, ON",
-  "city": "Pickering",
-  "region": "Durham Region",
-  "description": "City of Pickering holiday market at the waterfront (Nautical Village), 1,000+ attendees/day. Vendor fee: $131.84 + HST — Premium booth, 10x10 space including tent, table, and two chairs. Vendor applications open; apply by Mon Oct 19, 2026 (selected vendors notified by Oct 28). Theme: Christmas / holiday season. Tags: holiday market, winter. How to apply: City of Pickering 2026 Vendor Application form at forms.pickering.ca/Forms/CSD2601-Vendor-Application-for-city-led-events, or mail to City of Pickering, One The Esplanade, Pickering, ON L1V 6K7, Attn: Cultural Services. Organizer: City of Pickering, Community Services,. Source: pickering.ca.\nFee: $131.84 + HST\nHours: 11:30 AM – 3:00 PM\nAttractions: Live ice carving displays, festive music and buskers, roaming characters, s'mores stations, giveaways, holiday market, photo stations, arts and crafts",
-  "fees": "$131.84 + HST (premium 10x10, tent+table+chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
