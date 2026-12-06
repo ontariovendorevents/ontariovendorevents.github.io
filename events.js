@@ -3701,5 +3701,27 @@ window.EVENTS_REFRESH = [
   "description": "FanCon Niagara is a free fan convention held every year at the Greater Fort Erie Secondary School in Fort Erie. Vendor applications for the 2027 convention are open now. Each vendor table is a 6 ft space, and vendors donate an item representative of their products, which is used as a prize in the convention games and events.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Fan convention\nAdmission: Free\nVendor types wanted: Makers and vendors\nHow-to-apply: Vendor application form at https://docs.google.com/forms/d/e/1FAIpQLSeqgKltPCZCmfBzew8ubU4NMDhqopa8AxXPqGFkNNGCHi2kZQ/viewform?usp=dialog\nOrganizer: FanCon Niagara\nSource: https://facebook.com/groups/145130302589219/permalink/2692368147865409/",
   "fees": "$20 per table plus a donation of an item",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Christmas Holiday Night Market",
+  "date": "2026-12-11",
+  "time": "5 p.m.–9 p.m.",
+  "location": "St. Catharines Museum & Welland Canals Centre, Lockview Lounge, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "A Christmas holiday night market at the St. Catharines Museum & Welland Canals Centre (Lockview Lounge) in St. Catharines. The organizer is looking for makers of quality handmade products to join a festive evening market.\nListing type: Vendor call\nHours: 5:00 PM - 9:00 PM\nTheme: Christmas holiday night market\nVendor types wanted: Makers of quality handmade products\nHow-to-apply: Email the organizer (address in the source post) for event details and the application process\nSource: https://facebook.com/groups/524928052267953/permalink/1631435121617235/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Cellar Session Market",
+  "date": "2027-05-15",
+  "time": "12 p.m.–5 p.m.",
+  "location": "Caroline Cellars, 1010 Line 2 Rd., Niagara-on-the-Lake, ON",
+  "city": "Niagara-on-the-Lake",
+  "region": "Niagara Region",
+  "description": "The Cellar Session Market at Caroline Cellars in Niagara-on-the-Lake is now accepting vendors. Vendor spaces are 8 ft, outdoors under the pavilion, non-electric.\nListing type: Vendor call\nHours: 12:00 PM - 5:00 PM\nHow-to-apply: Vendor application form at https://forms.gle/TdwHf2njnFZ1CEZdA\nSource: https://facebook.com/groups/524928052267953/permalink/1632536574840423/",
+  "fees": "$100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
