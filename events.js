@@ -3723,5 +3723,76 @@ window.EVENTS_REFRESH = [
   "description": "The Cellar Session Market at Caroline Cellars in Niagara-on-the-Lake is now accepting vendors. Vendor spaces are 8 ft, outdoors under the pavilion, non-electric.\nListing type: Vendor call\nHours: 12:00 PM - 5:00 PM\nHow-to-apply: Vendor application form at https://forms.gle/TdwHf2njnFZ1CEZdA\nSource: https://facebook.com/groups/524928052267953/permalink/1632536574840423/",
   "fees": "$100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Snowflake Market & Eats",
+  "date": "2027-01-16",
+  "endDate": "2027-01-17",
+  "time": "10 a.m.–6 p.m.",
+  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/",
+  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Snowflake Market & Eats",
+  "date": "2027-01-23",
+  "endDate": "2027-01-24",
+  "time": "10 a.m.–6 p.m.",
+  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/",
+  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Snowflake Market & Eats",
+  "date": "2027-02-06",
+  "endDate": "2027-02-07",
+  "time": "10 a.m.–6 p.m.",
+  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/",
+  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Snowflake Market & Eats",
+  "date": "2027-02-13",
+  "endDate": "2027-02-14",
+  "time": "10 a.m.–6 p.m.",
+  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/",
+  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "École secondaire Macdonald-Cartier Spring Craft Show",
+  "date": "2027-04-24",
+  "time": "10 a.m.–4 p.m.",
+  "location": "École secondaire Macdonald-Cartier, Sudbury, ON",
+  "city": "Sudbury",
+  "region": "Rest of Ontario",
+  "description": "Spring Craft Show (Foire artisanale printaniere) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday, April 24, 2027, 10:00 AM - 4:00 PM. Vendor fee not published in the post.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Spring craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Macdonald-Cartier Christmas Craft Show",
+  "date": "2027-11-20",
+  "endDate": "2027-11-21",
+  "time": "Time not listed",
+  "location": "École secondaire Macdonald-Cartier, Sudbury, ON",
+  "city": "Sudbury",
+  "region": "Rest of Ontario",
+  "description": "Christmas Craft Show (Foire artisanale de Noel) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday-Sunday, November 20-21, 2027. Hours and vendor fee not published in the post.\nListing type: Vendor call\nTheme: Christmas craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
