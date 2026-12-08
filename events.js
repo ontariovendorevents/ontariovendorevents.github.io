@@ -249,7 +249,7 @@ window.EVENTS_REFRESH = [
   "city": "St. Catharines",
   "region": "Niagara Region",
   "description": "A Christmas holiday night market at the St. Catharines Museum & Welland Canals Centre (Lockview Lounge) in St. Catharines. The organizer is looking for makers of quality handmade products to join a festive evening market.\nListing type: Vendor call\nHours: 5:00 PM - 9:00 PM\nTheme: Christmas holiday night market\nVendor types wanted: Makers of quality handmade products\nHow-to-apply: Email the organizer (address in the source post) for event details and the application process\nSource: https://facebook.com/groups/524928052267953/permalink/1631435121617235/",
-  "fees": "",
+  "fees": "$30 per 6 ft table + a donated handmade item for the raffle basket",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
