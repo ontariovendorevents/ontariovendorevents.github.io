@@ -60,40 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Holiday Craft Market (Toad Hall Niagara)",
-  "date": "2026-12-06",
-  "endDate": "2026-12-07",
-  "time": "Time not listed",
-  "location": "Toad Hall Niagara, 1413 Lakeshore Road, Niagara-on-the-Lake, ON",
-  "city": "Niagara-on-the-Lake",
-  "region": "Niagara Region",
-  "description": "Two-day holiday craft market at Toad Hall Niagara, Niagara-on-the-Lake, for handmade items, gifts, jewelry, home decor, clothing, pottery, holiday decorations and specialty foods. Hours not stated in the post.\nHow to apply: see the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1588290205931727/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Durham College Annual Holiday Market",
-  "date": "2026-12-08",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Durham College Oshawa Campus, Oshawa, ON",
-  "city": "Oshawa",
-  "region": "Durham Region",
-  "description": "Annual Holiday Market hosted by the Durham College International Education Office at the Oshawa campus. Vendors may attend one, two or all three market days (Oshawa Dec 7-8, Whitby Dec 9). No table fee; parking is $16 per day. Commercial general liability insurance is required to participate.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 2:00 PM\nAdmission: Not stated\nHow-to-apply: https://forms.cloud.microsoft/r/ttbXqNB21G\nSource: https://facebook.com/groups/1013767978664673/permalink/39931072723174047/",
-  "fees": "No table fee",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Imagine Cinemas Vendor Market",
-  "date": "2026-12-08",
-  "time": "5 p.m.–10 p.m.",
-  "location": "Imagine Cinemas, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "A Journey Through Christmas",
   "date": "2026-12-09",
   "time": "Time not listed",
@@ -1632,6 +1598,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-01-09",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "fees": "$50 per day",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Collingwood Winter Market",
   "date": "2027-01-09",
   "time": "9 a.m.–1 p.m.",
@@ -1663,6 +1640,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "PlantFest Ontario is a one-day plant festival and vendor market at Heydenshore Pavilion in Whitby. Vendor applications are taken through an online form; no vendor fee has been published. The source flyer does not print a year; 2027 is implied because the flyer lists the show on a Saturday and January 9, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 4:00 PM\nHow-to-apply: Apply through the online form at https://tally.so/r/dbNqAV\nOrganizer: PlantFest Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1625644928862921/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-01-16",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1723,6 +1711,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-01-23",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "fees": "$50 per day",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Collingwood Winter Market",
   "date": "2027-01-23",
   "time": "9 a.m.–1 p.m.",
@@ -1743,6 +1742,17 @@ window.EVENTS_REFRESH = [
   "region": "York Region",
   "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 23-24, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
   "fees": "$65/$75/$85 booths; food trucks $100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ramadan & Eid Expos 2027",
+  "date": "2027-01-23",
+  "time": "11 a.m.–9 p.m.",
+  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1799,6 +1809,17 @@ window.EVENTS_REFRESH = [
   "region": "Ottawa",
   "description": "Cancer Fundraiser Market at Metropolitan Bible Church in Ottawa - a day of shopping, raffles, games and live music raising money for the Ottawa Cancer Foundation, organized in memory of the organizer's mother.\nVendor fee: $60\nListing type: Vendor call\nHours: 11:00 AM - 3:00 PM\nHow to apply: https://forms.gle/S6SpHje46dLCszDY6\nSource: https://facebook.com/groups/524928052267953/permalink/1591784665582281/",
   "fees": "$60",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-01-30",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2058,6 +2079,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Ramadan & Eid Expos 2027",
+  "date": "2027-02-27",
+  "time": "11 a.m.–9 p.m.",
+  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-03-06",
   "time": "Time not listed",
@@ -2110,6 +2142,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ramadan & Eid Expos 2027",
+  "date": "2027-03-06",
+  "time": "11 a.m.–9 p.m.",
+  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2624,6 +2667,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-06-13",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FAF Festival (Owen Sound)",
   "date": "2027-06-18",
   "endDate": "2027-06-20",
@@ -2680,6 +2734,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Weekend Market at Watson Farms",
+  "date": "2027-06-26",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Wienerfest Home County Festival 2027",
   "date": "2027-06-26",
   "endDate": "2027-06-27",
@@ -2688,6 +2753,17 @@ window.EVENTS_REFRESH = [
   "city": "Burford",
   "region": "Rest of Ontario",
   "description": "Wienerfest Home County Festival comes to the Burford Fairgrounds in Burford for two days in June 2027. Vendor applications are taken by email; no vendor fee has been published, and the festival hours have not yet been published by the organizer, so the 10:00 AM - 4:00 PM times shown are placeholders until the schedule is confirmed.\nListing type: Vendor call\nHours: Saturday and Sunday (Jun 26-27, 2027); hours not yet published by the organizer\nHow-to-apply: Email the organizer (address in the source post) for vendor details\nOrganizer: Wienerfest\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-06-27",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2758,6 +2834,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-07-11",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FAF Festival (Shelburne)",
   "date": "2027-07-16",
   "endDate": "2027-07-18",
@@ -2814,6 +2901,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Weekend Market at Watson Farms",
+  "date": "2027-07-24",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-07-25",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FAF Festival (Minden)",
   "date": "2027-07-30",
   "endDate": "2027-08-01",
@@ -2856,6 +2965,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-08-08",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2904,6 +3024,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Weekend Market at Watson Farms",
+  "date": "2027-08-21",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-08-22",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-08-28",
   "time": "9 a.m.–3 p.m.",
@@ -2923,6 +3065,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-09-05",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2970,6 +3123,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Weekend Market at Watson Farms",
+  "date": "2027-09-18",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-09-19",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-09-25",
   "time": "9 a.m.–3 p.m.",
@@ -3000,6 +3175,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Whiskey & Walnut Fall Artisan Market at Kent Farms in Newcastle — a two-day market, Sat Oct 2 and Sun Oct 3, 2027; vendors may apply for one day or both days. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Fall / harvest\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
   "fees": "$75 one day / $130 both days; food truck $135 / $235",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Sunday Market at Watson Farms",
+  "date": "2027-10-03",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3115,6 +3301,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Holiday Market at Watson Farms",
+  "date": "2027-12-04",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThe Holiday Market runs Dec 4-5 with indoor and outdoor vendor spaces.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Made by Me Market",
   "date": "2027-12-04",
   "time": "9:30 a.m.–3:30 p.m.",
@@ -3137,6 +3334,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Holiday Market at Watson Farms",
+  "date": "2027-12-05",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThe Holiday Market runs Dec 4-5 with indoor and outdoor vendor spaces.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Costa Crafted Events: Christmas Market (Cobourg)",
   "date": "2027-12-18",
   "time": "10 a.m.–4 p.m.",
@@ -3156,248 +3364,6 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
   "fees": "$50 (includes table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-06-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-06-27",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-07-11",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-07-25",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-08-08",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-08-22",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-09-05",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-09-19",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Sunday Market at Watson Farms",
-  "date": "2027-10-03",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Weekend Market at Watson Farms",
-  "date": "2027-06-26",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Weekend Market at Watson Farms",
-  "date": "2027-07-24",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Weekend Market at Watson Farms",
-  "date": "2027-08-21",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Weekend Market at Watson Farms",
-  "date": "2027-09-18",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThis entry is the Saturday of a Weekend Market weekend (Sat & Sun) at the farm; the Sunday of each weekend market weekend is listed with the Sunday Market entries.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holiday Market at Watson Farms",
-  "date": "2027-12-04",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThe Holiday Market runs Dec 4-5 with indoor and outdoor vendor spaces.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holiday Market at Watson Farms",
-  "date": "2027-12-05",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Watson Farms, 2287 Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThe Holiday Market runs Dec 4-5 with indoor and outdoor vendor spaces.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Carnival of Curiosities Market",
-  "date": "2027-01-09",
-  "time": "11 a.m.–4 p.m.",
-  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
-  "city": "Newmarket",
-  "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
-  "fees": "$50 per day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Carnival of Curiosities Market",
-  "date": "2027-01-16",
-  "time": "11 a.m.–4 p.m.",
-  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
-  "city": "Newmarket",
-  "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
-  "fees": "$50 per day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Carnival of Curiosities Market",
-  "date": "2027-01-23",
-  "time": "11 a.m.–4 p.m.",
-  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
-  "city": "Newmarket",
-  "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
-  "fees": "$50 per day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Carnival of Curiosities Market",
-  "date": "2027-01-30",
-  "time": "11 a.m.–4 p.m.",
-  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
-  "city": "Newmarket",
-  "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
-  "fees": "$50 per day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ramadan & Eid Expos 2027",
-  "date": "2027-01-23",
-  "time": "11 a.m.–9 p.m.",
-  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
-  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ramadan & Eid Expos 2027",
-  "date": "2027-02-27",
-  "time": "11 a.m.–9 p.m.",
-  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
-  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ramadan & Eid Expos 2027",
-  "date": "2027-03-06",
-  "time": "11 a.m.–9 p.m.",
-  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
-  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
