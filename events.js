@@ -3366,5 +3366,38 @@ window.EVENTS_REFRESH = [
   "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
   "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ramadan & Eid Expos 2027",
+  "date": "2027-01-23",
+  "time": "11 a.m.–9 p.m.",
+  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ramadan & Eid Expos 2027",
+  "date": "2027-02-27",
+  "time": "11 a.m.–9 p.m.",
+  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ramadan & Eid Expos 2027",
+  "date": "2027-03-06",
+  "time": "11 a.m.–9 p.m.",
+  "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
