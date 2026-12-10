@@ -71,39 +71,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Denne Public School Holiday Market",
-  "date": "2026-12-09",
-  "time": "5 p.m.–8 p.m.",
-  "location": "Denne Public School, 330 Burford St, Newmarket, ON",
-  "city": "Newmarket",
-  "region": "York Region",
-  "description": "Denne Public School's first Holiday Market, held in the school gymnasium in Newmarket. Vendors get a 6x6 foot booth space and a floor plan will be provided. Vendor setup begins at 4:00 PM, with vendor parking on the upper area of the school yard.\nListing type: Vendor call\nTheme: Christmas\nHours: 5:00 PM - 8:00 PM\nAdmission: Not stated\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSfwrbe2uhwWkPGJNCDxGtO8_t6cMLFtdzkCvNpEnx05qRV4JQ/viewform\nSource: https://docs.google.com/forms/d/e/1FAIpQLSfwrbe2uhwWkPGJNCDxGtO8_t6cMLFtdzkCvNpEnx05qRV4JQ/viewform",
-  "fees": "$40",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Durham College Annual Holiday Market",
-  "date": "2026-12-09",
-  "time": "10 a.m.–2 p.m.",
-  "location": "Durham College Whitby Campus, Whitby, ON",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "Annual Holiday Market hosted by the Durham College International Education Office at the Whitby campus. Vendors may attend one, two or all three market days (Oshawa Dec 7-8, Whitby Dec 9). No table fee; parking is $16 per day. Commercial general liability insurance is required to participate.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 2:00 PM\nAdmission: Not stated\nHow-to-apply: https://forms.cloud.microsoft/r/ttbXqNB21G\nSource: https://facebook.com/groups/1013767978664673/permalink/39931072723174047/",
-  "fees": "No table fee",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Lakeshore Lodge's Holiday Market",
-  "date": "2026-12-09",
-  "time": "11 a.m.–7 p.m.",
-  "location": "Lakeshore Lodge, 3197 Lake Shore Blvd W, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Holiday market at Lakeshore Lodge in Toronto's west end.\nListing type: Vendor call\nTheme: Christmas\nHours: 11:00 AM - 7:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1609936033767144/",
-  "fees": "$35",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Originals Christmas Craft Sale",
   "date": "2026-12-09",
   "endDate": "2026-12-13",
@@ -822,7 +789,7 @@ window.EVENTS_REFRESH = [
   "location": "V!VA Whitby Shores Retirement Community, 51 Whitby Shores Greenway, Whitby, ON",
   "city": "Whitby",
   "region": "Durham Region",
-  "description": "Christmas Bazaar at V!VA Whitby Shores Retirement Community in Whitby — local bakers, crafters, artists, makers and small businesses, open to everyone.\nAdmission: not stated\nHow to apply: PM the organizer, Kelly-Anne Green Moss, via the source post\nSource: https://www.facebook.com/groups/durhamregioneats/permalink/2903388243373605/",
+  "description": "Christmas Bazaar at V!VA Whitby Shores Retirement Community in Whitby — local bakers, crafters, artists, makers and small businesses, open to everyone.\nAdmission: not stated\nHow to apply: PM the organizer, via the source post\nSource: https://www.facebook.com/groups/durhamregioneats/permalink/2903388243373605/",
   "fees": "$35",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
