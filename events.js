@@ -3354,5 +3354,16 @@ window.EVENTS_REFRESH = [
   "description": "An early-spring vendor market at the Grantham Optimist Club in St. Catharines. Vendor applications are open now through the organizer's Google Form. Hours have not yet been published by the organizer; the time shown is a placeholder.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (placeholder - hours not yet published by the organizer)\nHow-to-apply: https://docs.google.com/forms/d/1MkJP68jM9RhLzwQFT48fKsE7riImlHJa8L-sV1920ds/viewform\nSource: https://facebook.com/groups/145130302589219/permalink/2698603350575222/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Kreate Market Boxing Day Market — STACKT Market",
+  "date": "2026-12-26",
+  "time": "12 p.m.–8 p.m.",
+  "location": "STACKT Market, 28 Bathurst Street, Toronto, ON M5V 0C6",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26",
+  "fees": "$250 (6x4 space only, table not included; admin fees extra)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
