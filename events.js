@@ -3376,5 +3376,16 @@ window.EVENTS_REFRESH = [
   "description": "Picks and Giggles' first market of 2027, a spring market at the Audley Recreation Centre in Ajax, kicking off another year of shopping small, supporting local and celebrating Canadian makers. Vendor applications are now open.\nListing type: Vendor call\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply at https://forms.gle/9JGqyFXr9C8pPyHX6\nSource: https://www.facebook.com/story.php?story_fbid=1812508660880737&id=100063648606827",
   "fees": "$195 + HST",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Bunny Trail Market",
+  "date": "2027-03-06",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Grantham Optimist Club, 188 Linwell Road, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "An early-spring vendor market at the Grantham Optimist Club in St. Catharines. Vendor applications are open now through the organizer's Google Form. Hours have not yet been published by the organizer; the time shown is a placeholder.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (placeholder - hours not yet published by the organizer)\nHow-to-apply: https://docs.google.com/forms/d/1MkJP68jM9RhLzwQFT48fKsE7riImlHJa8L-sV1920ds/viewform\nSource: https://facebook.com/groups/145130302589219/permalink/2698603350575222/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
