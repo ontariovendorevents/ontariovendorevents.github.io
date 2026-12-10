@@ -3365,5 +3365,71 @@ window.EVENTS_REFRESH = [
   "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26",
   "fees": "$250 (6x4 space only, table not included; admin fees extra)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-11",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-12",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-13",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-18",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-19",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-20",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
