@@ -3365,5 +3365,16 @@ window.EVENTS_REFRESH = [
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
   "fees": "$50 (includes table + 2 chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Picks and Giggles Spring Into Our First Market Of 2027",
+  "date": "2027-04-25",
+  "time": "11 a.m.–3:30 p.m.",
+  "location": "Audley Recreation Centre, Ajax, ON",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Picks and Giggles' first market of 2027, a spring market at the Audley Recreation Centre in Ajax, kicking off another year of shopping small, supporting local and celebrating Canadian makers. Vendor applications are now open.\nListing type: Vendor call\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply at https://forms.gle/9JGqyFXr9C8pPyHX6\nSource: https://www.facebook.com/story.php?story_fbid=1812508660880737&id=100063648606827",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
