@@ -60,17 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "A Journey Through Christmas",
-  "date": "2026-12-09",
-  "time": "Time not listed",
-  "location": "St. Anne Catholic Elementary School, 124 Vodden St E, Brampton, ON",
-  "city": "Brampton",
-  "region": "Peel Region",
-  "description": "A Journey Through Christmas evening at St. Anne Catholic Elementary School in Brampton, hosted by the school council; vendors wanted. Vendor applications close November 27, 2026.\nListing type: Vendor call\nTheme: Christmas\nHours: Evening - exact hours not stated\nAdmission: Not stated\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSeaMi3QrsWUULRGYUXqJUbNnHraAIW5a-TNcv3UrLRLUbpFoQ/viewform\nSource: https://facebook.com/groups/524928052267953/permalink/1607561127337968/",
-  "fees": "$60",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Originals Christmas Craft Sale",
   "date": "2026-12-09",
   "endDate": "2026-12-13",
@@ -119,28 +108,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Queen Victoria Public School Annual Winter Walkthrough",
-  "date": "2026-12-10",
-  "time": "4:30 p.m.–7 p.m.",
-  "location": "Queen Victoria Public School, 1376 Victoria Avenue, Windsor, ON",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "Annual Winter Walkthrough at Queen Victoria Public School in Windsor — an evening of holiday vendors and a bake sale, with performances by the Kindergarten through Grade 5 classes and the school choir.\nListing type: Vendor call\nHours: 4:30 PM - 7:00 PM\nTheme: Christmas / school holiday event\nVendor types wanted: Holiday vendors\nHow-to-apply: Message the organizer on Facebook (see the source post)\nSource: https://facebook.com/groups/2320917288223463/permalink/4579733022341867/",
-  "fees": "$20 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Santa's Workshop Christmas Market (St. Isaac Jogues, Brampton)",
-  "date": "2026-12-10",
-  "time": "5 p.m.–8 p.m.",
-  "location": "St. Isaac Jogues Catholic Elementary School, 300 Great Lakes Dr, Brampton, ON",
-  "city": "Brampton",
-  "region": "Peel Region",
-  "description": "Santa's Workshop Christmas Market at St. Isaac Jogues Catholic Elementary School in Brampton. Jets Council (the school council) runs this evening school Christmas market, open to the public — everyone welcome. Vendor setup is 4:00-5:00 PM. To apply, scan the QR code on the organizer's flyer, or email the organizer (address in the source post).\nListing type: Vendor call\nHours: 5:00 PM - 8:00 PM (vendor setup 4:00-5:00 PM)\nTheme: Christmas\nAttractions: 20+ vendors; $5 Santa photos; gingerbread decorating; free craft stations; face painting and henna (paid tickets); food trucks and treats\nHow-to-apply: Scan the QR code on the organizer's flyer to apply, or email the organizer (address in the source post)\nOrganizer: Jets Council (St. Isaac Jogues school council)\nSource: https://www.instagram.com/p/Df5j01rqHPD/",
-  "fees": "$50 for one table / $90 for two tables",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "WINTERISTA Christmas Market & Fair (Toronto)",
   "date": "2026-12-10",
   "endDate": "2026-12-23",
@@ -150,17 +117,6 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "WINTERISTA Christmas Market & Fair returns for its 2nd year at Motorista Studio in Toronto, presented by The Grateful Market in partnership with Motorista Studio. A 14-day Christmas market and fair running daily Thu Dec 10 - Wed Dec 23, 2026, with 50 vendors daily, entertainment and holiday experiences. Vendor booths are approximately 8 x 6 ft (about 45 sq ft); vendors bring their own 6 ft table, chairs and display equipment. Free vendor and attendee parking. Power is available with reservation and premium booth bookings. Multi-day vendors can leave items overnight when staying consecutive days. Organizer flyer lists 2 PM-midnight; registration page lists market hours 2-10 PM.\nListing type: Vendor call\nHours: 2:00 PM - 12:00 AM daily\nTheme: Christmas\nAdmission: Free (family-friendly public event)\nAttractions: Entertainment and holiday experiences\nVendor types wanted: Local makers, creators and small businesses\nHow-to-apply: https://www.eventbrite.com/e/winterista-2026-christmas-market-fair-vendor-registration-tickets-2004249468112 (also winterista.ca)\nOrganizer: The Grateful Market, in partnership with Motorista Studio\nSource: https://www.eventbrite.com/e/winterista-2026-christmas-market-fair-vendor-registration-tickets-2004249468112",
   "fees": "$75 per day (early-bird rate)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Watford Moonlight Madness",
-  "date": "2026-12-10",
-  "time": "5 p.m.–8 p.m.",
-  "location": "Nauvoo Road (town-wide), Watford",
-  "city": "Watford",
-  "region": "London & Area",
-  "description": "A-Z Events town-wide evening holiday event along Nauvoo Road in Watford. Vendor fee: not published on the application — a registration fee is required before a vending space is reserved (amount not stated), payable by e-transfer; fees are non-refundable (full refund only if A-Z Events cancels). Organizer strongly recommends vendors carry their own liability insurance; vendors may bring their own displays and stands. How to apply: vendor application Google Form — https://forms.gle/pmp8BR7dfmamUWaZ8 (vendor spaces are limited). Organizer: A-Z Events.\nTheme: Holiday market\nTags: Shop Local, Support Small Business, Holiday Markets, Local Vendors, Community Events, Christmas Markets\nVendor types wanted: All vendor types\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28141094792228348/",
-  "fees": "not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1741,7 +1697,7 @@ window.EVENTS_REFRESH = [
   "location": "Deseronto Community Centre, Deseronto, ON",
   "city": "Deseronto",
   "region": "Kingston & Area",
-  "description": "The Winter Wonderland Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto. The organizer is looking for vendors, small businesses, crafters, bakers and creators; vendor spots are booked by private message on Facebook, and no vendor fee has been published.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nVendor types wanted: Vendors, small businesses, crafters, bakers and creators\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nOrganizer: Erin Morrison\nSource: https://facebook.com/groups/145130302589219/permalink/2686128255156065/",
+  "description": "The Winter Wonderland Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto. The organizer is looking for vendors, small businesses, crafters, bakers and creators; vendor spots are booked by private message on Facebook, and no vendor fee has been published.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nVendor types wanted: Vendors, small businesses, crafters, bakers and creators\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2686128255156065/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2230,7 +2186,7 @@ window.EVENTS_REFRESH = [
   "location": "Deseronto Community Centre, Deseronto, ON",
   "city": "Deseronto",
   "region": "Kingston & Area",
-  "description": "Deseronto's Hippity Hoppity Easter Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto, just ahead of Easter. Vendor spots are booked by private message to the organizer on Facebook, and no vendor fee has been published. The source post does not print a year for this show; 2027 is implied because the same post pairs it with the organizer's Jan 23, 2027 Winter Wonderland show and March 20, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nOrganizer: Erin Morrison\nSource: https://facebook.com/groups/145130302589219/permalink/2687599335008957/",
+  "description": "Deseronto's Hippity Hoppity Easter Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto, just ahead of Easter. Vendor spots are booked by private message to the organizer on Facebook, and no vendor fee has been published. The source post does not print a year for this show; 2027 is implied because the same post pairs it with the organizer's Jan 23, 2027 Winter Wonderland show and March 20, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2687599335008957/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2397,7 +2353,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2441,7 +2397,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2486,7 +2442,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2530,7 +2486,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2541,7 +2497,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2563,7 +2519,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2607,7 +2563,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2663,7 +2619,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2696,7 +2652,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2741,7 +2697,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2774,7 +2730,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2830,7 +2786,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2852,7 +2808,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2908,7 +2864,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2930,7 +2886,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2952,7 +2908,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2975,7 +2931,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3019,7 +2975,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3030,7 +2986,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3063,7 +3019,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3085,7 +3041,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3118,7 +3074,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3129,7 +3085,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3184,7 +3140,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3195,7 +3151,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3218,7 +3174,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3229,7 +3185,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nOrganizer: Shannon Rose\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
