@@ -3772,5 +3772,29 @@ window.EVENTS_REFRESH = [
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Tomodachi Winter Market",
+  "date": "2026-12-19",
+  "endDate": "2026-12-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Tomodachi Winter Market",
+  "date": "2026-12-26",
+  "endDate": "2026-12-27",
+  "time": "10 a.m.–4 p.m.",
+  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
