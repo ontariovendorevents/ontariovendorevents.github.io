@@ -120,28 +120,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "5th Annual Gloucester Night Market",
-  "date": "2026-12-11",
-  "time": "4 p.m.–8 p.m.",
-  "location": "Gloucester Centre (Entrance 3), 1980 Ogilvie Road, Ottawa",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Fee: $65+HST/night or $300+HST early-bird season rate (until Oct 31)\nHow to apply: SoapLadz.ca/Market\nHours: 4:00 PM – 8:00 PM\nSource: https://facebook.com/groups/145130302589219/permalink/2628683637567194/\n\n",
-  "fees": "$65+HST/night or $300+HST early-bird season rate (until Oct 31)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas Holiday Night Market",
-  "date": "2026-12-11",
-  "time": "5 p.m.–9 p.m.",
-  "location": "St. Catharines Museum & Welland Canals Centre, Lockview Lounge, St. Catharines, ON",
-  "city": "St. Catharines",
-  "region": "Niagara Region",
-  "description": "A Christmas holiday night market at the St. Catharines Museum & Welland Canals Centre (Lockview Lounge) in St. Catharines. The organizer is looking for makers of quality handmade products to join a festive evening market.\nListing type: Vendor call\nHours: 5:00 PM - 9:00 PM\nTheme: Christmas holiday night market\nVendor types wanted: Makers of quality handmade products\nHow-to-apply: Email the organizer (address in the source post) for event details and the application process\nSource: https://facebook.com/groups/524928052267953/permalink/1631435121617235/",
-  "fees": "$30 per 6 ft table + a donated handmade item for the raffle basket",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Friday Harbour Holiday Market",
   "date": "2026-12-11",
   "endDate": "2026-12-13",
@@ -174,39 +152,6 @@ window.EVENTS_REFRESH = [
   "region": "Northumberland",
   "description": "Mystic Magic Market at Mystic Avenue in Colborne — a curated holiday gathering of talented makers and artisans offering unique creations and thoughtful gifts. Only 10 vendor spots are available, and vendors are selected so that products complement one another without duplicates; submitting an application does not guarantee acceptance. It is free for vendors to participate; accepted vendors pay a $50 reservation fee, which is returned when they attend (no refunds for cancellations after November 11, 2026).\nListing type: Vendor call\nTheme: Christmas\nHours: Hours not published - confirm with organizer\nHow to apply: Apply via the application page: https://MysticAvenueYogaandWellnessStudio.as.me/MysticMagicMarket\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28628956140108875/",
   "fees": "Free for vendors; $50 refundable reservation fee",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Nativity of Our Lord School Annual Christmas Market",
-  "date": "2026-12-11",
-  "time": "5:30 p.m.–8:30 p.m.",
-  "location": "Nativity of Our Lord Catholic School, Etobicoke, ON",
-  "city": "Etobicoke",
-  "region": "Toronto",
-  "description": "Nativity of Our Lord School Annual Christmas Market at Nativity of Our Lord Catholic School in Etobicoke — vendors needed.\nListing type: Vendor call\nTheme: Christmas\nHours: 5:30 PM - 8:30 PM\nVendor types wanted: Handmade goods, unique finds, treats\nHow-to-apply: Email the organizer (address in the source post) or message the organizer to register\nSource: https://facebook.com/groups/524928052267953/permalink/1610842027009878/",
-  "fees": "$50",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Niemi's Christmas Market",
-  "date": "2026-12-11",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Niemi Family Farm, 18463 Highway 48, Mount Albert, ON",
-  "city": "Mount Albert",
-  "region": "York Region",
-  "description": "Annual Scandinavian-style Christmas market at Niemi Family Farm in Mount Albert, running every Friday and Saturday from Nov 13 to Dec 19, 2026, presented by Niemi Family Farm. Local vendors, the farm's Finnish bakery, food and Christmas trees. Attractions include GnomeVille with farm animals and Santa's Workshop, the GnomeVille Express train ride, and bookable private bonfires; dogs welcome. Admission to the market is free; GnomeVille experiences are ticketed through the farm.\nListing type: Shopper event\nTheme: Christmas\nHours: 12:00 PM - 8:00 PM\nPresented by Niemi Family Farm\nSource: https://www.instagram.com/p/DfAOklakSc9/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "North Pole Holiday Market",
-  "date": "2026-12-11",
-  "time": "5 p.m.–8 p.m.",
-  "location": "Brooklin Pub & Grill, 15 Baldwin St, Whitby, ON",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "All Things Holiday's North Pole Holiday Market returns as '12 Days of Christmas', a boutique outdoor holiday pop-up on the patio at Brooklin Pub & Grill in Brooklin (Whitby). Local vendors sell handcrafted goods and seasonal treats from alpine-style Boutique Maker Huts. The series runs Fridays 5-8 PM and Saturdays & Sundays 12-8 PM, November 27 to December 20, 2026; this entry is one market day.\nListing type: Shopper event\nHours: Friday 5:00 PM - 8:00 PM\nAdmission: Free\nAttractions: The Crystal Capsule (Santa's Snow Globe) heated dome, photos with Santa and a 360 photo booth (a fee applies to the Santa experience), Santa's Cafe with hot chocolate and s'mores kits, cozy fire bowls, Christmas movies on the outdoor screen\nHow-to-apply: No vendor call has been published by the organizer; vendor inquiries go through the organizer's Instagram profile (linked as the source)\nOrganizer: All Things Holiday\nSource: https://www.instagram.com/p/Dfvm2dmDP6v/",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -255,17 +200,6 @@ window.EVENTS_REFRESH = [
   "region": "London & Area",
   "description": "The Merry Market at 100 Kellogg Lane (The Factory) — London's big indoor holiday market, in its 7th year.\nHours: Fri & Sat 11:00 AM – 9:00 PM; Sun 11:00 AM – 6:00 PM\nAdmission: Free\nAttractions: the 35-ft Kellogg tree with surprise tree-lighting performances, elaborate photo ops, live performances, the Prosecco Pit\nNote: vendor fee not published\nSource: https://100kellogglane.com/",
   "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Winter Wonderland Vendor Market (Sinclair Secondary School)",
-  "date": "2026-12-11",
-  "time": "4:30 p.m.–7:30 p.m.",
-  "location": "Sinclair Secondary School, 380 Taunton Rd E, Whitby, ON L1R 2K5",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "A student-organized vendor market at Sinclair Secondary School in Whitby, wrapping up a week-long Business SHSM fundraising campaign (December 7-11) for the John Howard Society — the students aim to raise $3,000 and collect 300 non-perishable food and hygiene items. The market runs alongside the school's Winter Wonderland celebration.\nListing type: Vendor call\nHours: Friday 4:30 PM - 7:30 PM\nTheme: Winter Wonderland\nVendor types wanted: Local makers, small businesses, artists, food vendors and other independent businesses\nHow-to-apply: Reach out to Alice Jackson for more information (see the Source post)\nOrganizer: Sinclair Secondary School Business SHSM students\nSource: https://facebook.com/groups/970891068753301/permalink/1011525051356569/",
-  "fees": "$50 (negotiable) plus 10% of proceeds collected by the class",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3320,17 +3254,6 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26",
   "fees": "$250 (6x4 space only, table not included; admin fees extra)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Markets Ontario Holiday Pop-Up",
-  "date": "2026-12-11",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
