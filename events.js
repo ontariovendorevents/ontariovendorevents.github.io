@@ -3368,5 +3368,71 @@ window.EVENTS_REFRESH = [
   "description": "Two-day Christmas craft and gift market in Kemptville with 40 talented vendors, many different each day, plus door prizes and giveaways. Gift ideas and unique products from local Canadian vendors.\nListing type: Vendor market\nTheme: Christmas\nVendors expected: 40\nHours: 10:00 AM - 3:00 PM both days\nHow-to-apply: Vendor spots through Eastern Ontario Craft & Gift Market on Facebook\nSource: https://facebook.com/groups/145130302589219/permalink/2700479943720896/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Peterborough)",
+  "date": "2027-01-09",
+  "time": "10 a.m.–5 p.m.",
+  "location": "Peterborough Lions Club Community Centre, 347 Burnham St, Peterborough, ON",
+  "city": "Peterborough",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$55 per table (additional table $15, 2 chairs included)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
+  "date": "2027-01-16",
+  "time": "10 a.m.–5 p.m.",
+  "location": "88 Alma St, Norwood, ON",
+  "city": "Norwood",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$45 per table (additional table $15, chairs included)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
+  "date": "2027-01-23",
+  "time": "10 a.m.–5 p.m.",
+  "location": "88 Alma St, Norwood, ON",
+  "city": "Norwood",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$45 per table (additional table $15, chairs included)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
+  "date": "2027-01-30",
+  "time": "10 a.m.–5 p.m.",
+  "location": "88 Alma St, Norwood, ON",
+  "city": "Norwood",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$45 per table (additional table $15, chairs included)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Frost Market (St. Clair SRC)",
+  "date": "2027-01-19",
+  "time": "10 a.m.–3 p.m.",
+  "location": "St. Clair College - Main Building, 2000 Talbot Rd, Windsor, ON N9A 6S4",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Indoor winter market at St. Clair College in Windsor, run by the St. Clair Student Representative Council and aimed at small businesses college students would love.\nListing type: Vendor market\nTheme: Winter\nVendor types wanted: Small businesses with products college students would love\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://shorturl.at/e67e6 (applications close January 8)\nSource: https://facebook.com/groups/524928052267953/permalink/1638764680884279/",
+  "fees": "$25 (includes 6-ft table, 2 chairs and parking)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Easter Vendor Event (Brantford)",
+  "date": "2027-03-13",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Woodman Park Community Centre, 491 Grey St, Brantford, ON N3S 7L7",
+  "city": "Brantford",
+  "region": "Rest of Ontario",
+  "description": "Easter vendor event at Woodman Park Community Centre in Brantford, with local vendors and spring shopping.\nListing type: Vendor market\nTheme: Easter\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://forms.gle/EB5R8LzCGaKPM5Ye6\nSource: https://facebook.com/groups/524928052267953/permalink/1639314960829251/",
+  "fees": "$60 per 8x4 ft indoor spot (additional spots $50, tables +$10, chairs provided)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
