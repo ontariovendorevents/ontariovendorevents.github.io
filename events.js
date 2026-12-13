@@ -3423,5 +3423,16 @@ window.EVENTS_REFRESH = [
   "description": "Easter vendor event at Woodman Park Community Centre in Brantford, with local vendors and spring shopping.\nListing type: Vendor market\nTheme: Easter\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://forms.gle/EB5R8LzCGaKPM5Ye6\nSource: https://facebook.com/groups/524928052267953/permalink/1639314960829251/",
   "fees": "$60 per 8x4 ft indoor spot (additional spots $50, tables +$10, chairs provided)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Picks and Giggles Handmade in the Spring Market",
+  "date": "2027-05-29",
+  "time": "11 a.m.–3:30 p.m.",
+  "location": "Audley Recreation Centre, Ajax, ON",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Handmade spring market presented by Picks & Giggles at Audley Recreation Centre in Ajax, celebrating Canadian makers and shopping small. Vendor applications are open.\nListing type: Vendor call\nOrganizer: Picks & Giggles\nTheme: Handmade\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply through the organizer's website, www.picksandgiggles.com\nSource: Organizer flyer (Picks & Giggles), www.picksandgiggles.com",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
