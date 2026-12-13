@@ -658,17 +658,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Belmont Christmas Market",
-  "date": "2026-12-19",
-  "time": "10 a.m.–4 p.m.",
-  "location": "14020 Belmont Road, Upstairs Rec Hall, Belmont, ON",
-  "city": "Belmont",
-  "region": "Rest of Ontario",
-  "description": "Christmas market from Scotty's Edge Markets at the Upstairs Rec Hall in Belmont. The vendor fee is per date; table and chairs included.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Christmas\nHow-to-apply: Message the organizer via the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1614304559996958/",
-  "fees": "$75",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Brockville Farmers' Market Christmas Market",
   "date": "2026-12-19",
   "time": "10 a.m.–3 p.m.",
