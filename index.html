@@ -830,6 +830,44 @@
       text-decoration: none;
     }
     .calendar-link:hover { border-color: var(--brand); }
+    .more-from-btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 0 13px;
+      border: 1px solid var(--brand);
+      border-radius: 8px;
+      background: var(--brand-soft);
+      color: var(--brand-strong);
+      font-weight: 700;
+      cursor: pointer;
+      font: inherit;
+    }
+    .more-from-btn:hover { border-color: var(--brand-strong); }
+    .organizer-banner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 0 0 14px;
+      padding: 10px 14px;
+      border: 1px solid var(--brand);
+      border-radius: 10px;
+      background: var(--brand-soft);
+      color: var(--brand-strong);
+      font-weight: 700;
+    }
+    .organizer-banner[hidden] { display: none; }
+    .organizer-clear {
+      border: 1px solid var(--brand);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--brand-strong);
+      padding: 2px 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font: inherit;
+    }
     .meta span { display: inline-flex; align-items: center; gap: 6px; }
     .meta svg { width: 16px; height: 16px; flex: none; }
     .city-tag {
@@ -1228,6 +1266,11 @@
         <span id="count">0 events</span>
       </div>
 
+      <div class="organizer-banner" id="organizer-banner" hidden>
+        <span id="organizer-banner-text"></span>
+        <button class="organizer-clear" id="organizer-clear" type="button">Show all events &times;</button>
+      </div>
+
       <div class="event-list" id="event-list"></div>
 
       <div class="more-wrap" id="more-wrap" hidden>
@@ -1261,7 +1304,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 13, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v46 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 13, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v47 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1282,6 +1325,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v47 — Dec 13, 2026</h3><ul><li>“More from this organizer”: when a market's organizer is known and has other markets coming up, its expanded details now carry a “More from …” button that filters the list to that organizer's upcoming events, with a banner to clear back to everything. The app gained the same view in v5.11, from the same organizer list, so the two agree.</li></ul></section>
         <section class="changelog-entry"><h3>v46 — Nov 27, 2026</h3><ul><li>Corrected the directions in the “Can I review a market I attended?” answer: the Rate a market band sits just under the search filters, partway down the page — not near the top.</li></ul></section>
         <section class="changelog-entry"><h3>v45 — Nov 15, 2026</h3><ul><li>The month shortcut buttons are no longer frozen at October–December: they are built from the calendar itself, starting with the current month, so past months drop away on their own and new months appear as events are added.</li></ul></section>
         <section class="changelog-entry"><h3>v44 — Nov 15, 2026</h3><ul><li>Fixed the date picker opening on October: it now opens on the current month (or on the month of your selected date, if you have one).</li></ul></section>
@@ -1688,7 +1732,7 @@
         return kept;
       }
 
-      function formatDetails(event) {
+      function formatDetails(event, index) {
         var parsed = parseLabeledDescription(event.description);
         if (currentRole === 'shopper') {
           var shopperHours = parsed.hours || (event.time && event.time !== 'Time not listed' ? event.time : '');
@@ -1706,7 +1750,7 @@
               return '<p>' + formatInline(line, 'Details') + '</p>';
             }).join('') + '</div>';
           }
-          shopperHTML += '<div class="detail-actions"><a class="calendar-link" href="' + escapeHTML(event.url) + '" target="_blank" rel="noopener noreferrer">' + (/calendar\/embed/.test(event.url) ? 'Open full calendar ↗' : 'Open event in calendar ↗') + '</a></div>';
+          shopperHTML += '<div class="detail-actions">' + orgMoreButton(index) + '<a class="calendar-link" href="' + escapeHTML(event.url) + '" target="_blank" rel="noopener noreferrer">' + (/calendar\/embed/.test(event.url) ? 'Open full calendar ↗' : 'Open event in calendar ↗') + '</a></div>';
           if (parsed.tags.length) {
             shopperHTML += '<p class="event-tags">Tags: ' + parsed.tags.map(escapeHTML).join(', ') + '</p>';
           }
@@ -1737,11 +1781,106 @@
             return '<p>' + formatInline(line, 'Details') + '</p>';
           }).join('') + '</div>';
         }
-        html += '<div class="detail-actions"><a class="calendar-link" href="' + escapeHTML(event.url) + '" target="_blank" rel="noopener noreferrer">' + (/calendar\/embed/.test(event.url) ? 'Open full calendar ↗' : 'Open event in calendar ↗') + '</a></div>';
+        html += '<div class="detail-actions">' + orgMoreButton(index) + '<a class="calendar-link" href="' + escapeHTML(event.url) + '" target="_blank" rel="noopener noreferrer">' + (/calendar\/embed/.test(event.url) ? 'Open full calendar ↗' : 'Open event in calendar ↗') + '</a></div>';
         if (parsed.tags.length) {
           html += '<p class="event-tags">Tags: ' + parsed.tags.map(escapeHTML).join(', ') + '</p>';
         }
         return html;
+      }
+
+      // "More from this organizer" (v47; app v5.11 carries the same
+      // rule): identity resolves from the description's Organizer:
+      // line when it names someone real, else from the curated
+      // registry in organizer-icons.js (title + description match).
+      // Junk Organizer: values ("see the source post.") never
+      // become an organizer. Matching: normalized name containment
+      // in title + description, or the same Organizer: name.
+      function orgNormalize(raw) {
+        return String(raw || '').toLowerCase()
+          .replace(/&/g, ' and ')
+          .replace(/['\u2019]/g, '')
+          .replace(/[^a-z0-9]+/g, ' ')
+          .trim()
+          .replace(/ +/g, ' ');
+      }
+      function orgCleanField(raw) {
+        var value = String(raw || '').trim();
+        if (!value) return '';
+        [' \u2014 ', ' \u2013 ', '. Note:', '. Source:', ' Source:'].forEach(function (cut) {
+          var at = value.indexOf(cut);
+          if (at > 0) value = value.substring(0, at);
+        });
+        value = value.trim().replace(/[.,;]+$/, '').trim();
+        var normalized = orgNormalize(value);
+        if (value.length < 3 || normalized.length < 3) return '';
+        if (['tbd', 'unknown', 'n a', 'na', 'none', 'the organizer', 'organizer',
+             'see source', 'see below', 'see above'].indexOf(normalized) !== -1) return '';
+        if (normalized.indexOf('see ') === 0) return '';
+        if (normalized.indexOf('source post') !== -1) return '';
+        return value;
+      }
+      function orgFieldOf(event) {
+        var match = String(event.description || '').match(/^Organizer:\s*(.*)$/im);
+        return match ? orgCleanField(match[1]) : '';
+      }
+      function orgResolve(event) {
+        var field = orgFieldOf(event);
+        if (field) return { name: field, keys: [orgNormalize(field)] };
+        var hay = orgNormalize(String(event.title || '') + ' ' + String(event.description || ''));
+        var entries = window.ORGANIZER_ICONS || [];
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].match && hay.indexOf(orgNormalize(entries[i].match)) !== -1) {
+            var keys = [orgNormalize(entries[i].name), orgNormalize(entries[i].match)];
+            return {
+              name: entries[i].name,
+              keys: keys.filter(function (k, j) { return keys.indexOf(k) === j; })
+            };
+          }
+        }
+        return null;
+      }
+      function orgBelongsTo(event, identity) {
+        var field = orgFieldOf(event);
+        var fieldNorm = field ? orgNormalize(field) : '';
+        if (fieldNorm) {
+          for (var i = 0; i < identity.keys.length; i++) {
+            var key = identity.keys[i];
+            if (fieldNorm === key) return true;
+            if (Math.min(fieldNorm.length, key.length) >= 4 &&
+                (fieldNorm.indexOf(key) !== -1 || key.indexOf(fieldNorm) !== -1)) return true;
+          }
+        }
+        var hay = orgNormalize(String(event.title || '') + ' ' + String(event.description || ''));
+        return identity.keys.some(function (key) {
+          return key && hay.indexOf(key) !== -1;
+        });
+      }
+      var orgToday = (function () {
+        var d = new Date();
+        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') +
+          '-' + String(d.getDate()).padStart(2, '0');
+      })();
+      // Per-event identity + how many OTHER upcoming markets that
+      // organizer has; computed once (EVENTS order never changes,
+      // and cards stay index-aligned with it across role switches).
+      var orgInfo = EVENTS.map(function (event) {
+        return { identity: orgResolve(event), others: 0 };
+      });
+      orgInfo.forEach(function (info, index) {
+        if (!info.identity) return;
+        info.others = EVENTS.filter(function (event, otherIndex) {
+          return otherIndex !== index &&
+            eventEndDate(event) >= orgToday &&
+            orgBelongsTo(event, info.identity);
+        }).length;
+      });
+      var activeOrganizer = null;
+      function orgMoreButton(index) {
+        var info = orgInfo[index];
+        if (!info || !info.identity || !info.others) return '';
+        return '<button type="button" class="more-from-btn" data-organizer-index="' +
+          index + '">More from ' + escapeHTML(info.identity.name) +
+          ' (' + info.others + ' more)</button>';
       }
 
       function organizerIconFor(event) {
@@ -1797,7 +1936,7 @@
             '<div class="date-block"><span class="month">' + month + '</span><span class="day">' + day + '</span><span class="weekday">' + weekday + '</span><span class="year">' + year + '</span></div>' +
             '<div class="event-info"><div class="title-row"><img class="org-icon" src="' + iconInfo.src + '" alt="' + escapeHTML(iconInfo.alt) + '" loading="lazy"><h3><button class="event-toggle" type="button" aria-expanded="false" aria-controls="' + detailsId + '">' + escapeHTML(event.title) + '</button></h3></div>' +
             '<div class="meta">' + metaHTML + '</div>' +
-            '<div class="event-details" id="' + detailsId + '" hidden>' + formatDetails(event) + '</div></div>' +
+            '<div class="event-details" id="' + detailsId + '" hidden>' + formatDetails(event, index) + '</div></div>' +
             '<span class="city-tag ' + tagClass + '">' + escapeHTML(event.city) + '</span></article>';
         }).join('');
         cards = Array.prototype.slice.call(list.querySelectorAll('.event-card'));
@@ -1900,7 +2039,7 @@
         var maximumFee = Number(feeMax.value);
         var visible = 0;
 
-        cards.forEach(function (card) {
+        cards.forEach(function (card, cardIndex) {
           var textMatch = !query || card.dataset.title.toLowerCase().indexOf(query) !== -1;
           var regionMatch = regionValue === 'all' || card.dataset.region === regionValue;
           var cityMatch = cityValue === 'all' || card.dataset.city === cityValue;
@@ -1923,7 +2062,9 @@
             dateMatch = card.dataset.date <= monthEnd && cardEndDate >= monthStart;
           }
           var collectionMatch = !activeCollection || (card._collections || []).indexOf(activeCollection) !== -1;
-          var match = textMatch && regionMatch && cityMatch && feeMatch && dateMatch && collectionMatch;
+          var organizerMatch = !activeOrganizer ||
+            (cardEndDate >= orgToday && orgBelongsTo(EVENTS[cardIndex], activeOrganizer));
+          var match = textMatch && regionMatch && cityMatch && feeMatch && dateMatch && collectionMatch && organizerMatch;
           if (match) visible += 1;
           card.hidden = !(match && visible <= visibleLimit);
         });
@@ -1934,7 +2075,28 @@
         moreStatus.textContent = 'Showing ' + Math.min(visible, visibleLimit) + ' of ' + visible + (visible === 1 ? ' event' : ' events');
       }
 
+      var organizerBanner = document.getElementById('organizer-banner');
+      var organizerBannerText = document.getElementById('organizer-banner-text');
+      document.getElementById('organizer-clear').addEventListener('click', function () {
+        activeOrganizer = null;
+        organizerBanner.hidden = true;
+        applyFilters(true);
+      });
+
       list.addEventListener('click', function (event) {
+        var moreBtn = event.target.closest('.more-from-btn');
+        if (moreBtn) {
+          var info = orgInfo[Number(moreBtn.getAttribute('data-organizer-index'))];
+          if (info && info.identity) {
+            activeOrganizer = info.identity;
+            organizerBannerText.textContent = 'Showing events by ' + info.identity.name;
+            organizerBanner.hidden = false;
+            applyFilters(true);
+            document.getElementById('results-title')
+              .scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          return;
+        }
         var toggle = event.target.closest('.event-toggle');
         if (!toggle) return;
         var details = document.getElementById(toggle.getAttribute('aria-controls'));
