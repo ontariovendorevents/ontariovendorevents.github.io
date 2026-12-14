@@ -382,7 +382,7 @@ window.EVENTS_REFRESH = [
   "location": "East Ferris Community Centre, 1267 Village Road, East Ferris, ON",
   "city": "East Ferris",
   "region": "Rest of Ontario",
-  "description": "Christmas market by The Nameless Brand North Bay Markets — looking for local vendors to save last-minute holiday shoppers from another generic gift card. DIY Christmas ornament station and photo section.\nTheme: Christmas / holiday season\nHow to apply: register via the link in the source post\nFee: $55 per table or $100 for 2 tables\nHours: 10:00 AM – 2:00 PM\nAttractions: DIY Christmas ornament station, photo section\nSource: https://facebook.com/groups/1559725434912476/permalink/2131143301104017/",
+  "description": "Christmas market by The Nameless Brand North Bay Markets — looking for local vendors to save last-minute holiday shoppers from another generic gift card. DIY Christmas ornament station and photo section.\nTheme: Christmas / holiday season\nHow to apply: register via the link in the source post\nFee: $55 per table or $100 for 2 tables\nHours: 10:00 AM – 2:00 PM\nAttractions: DIY Christmas ornament station, photo section\nSource: https://facebook.com/groups/1559725434912476/permalink/2131143301104017/\nOrganizer: The Nameless Brand Inc.\nVenue confirmed: Dec 2026",
   "fees": "$55 per table or $100 for 2 tables",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
