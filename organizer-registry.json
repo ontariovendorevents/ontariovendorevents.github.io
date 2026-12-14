@@ -353,6 +353,17 @@
       "tiktok": "",
       "icon": "",
       "cardIcon": false
+    },
+    {
+      "name": "Vendor to Vendor Markets",
+      "match": "vendor to vendor markets",
+      "area": "Ingersoll",
+      "website": "https://iron-maiden-weldworks.square.site/vendor-applications",
+      "facebook": "",
+      "instagram": "",
+      "tiktok": "",
+      "icon": "icons/vendor-to-vendor-markets.png",
+      "cardIcon": true
     }
   ]
 }
