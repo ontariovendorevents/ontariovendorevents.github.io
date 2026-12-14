@@ -74,5 +74,8 @@ window.ORGANIZER_ICONS = [
   { match: 'cogsworths corner', name: 'Cogsworth\'s Corner', area: 'Hamilton' },
   { match: 'mhh events and entertainment', name: 'MHH Events & Entertainment', area: 'Dorchester' },
   { match: 'casselman community fundraising', name: 'Casselman Community Fundraising', area: 'Casselman' },
-  { match: 'wienerfest', name: 'Wienerfest', area: 'Burford' }
+  { match: 'wienerfest', name: 'Wienerfest', area: 'Burford' },
+  { match: 'vendor to vendor markets', name: 'Vendor to Vendor Markets', area: 'Ingersoll',
+    website: 'https://iron-maiden-weldworks.square.site/vendor-applications',
+    icon: 'icons/vendor-to-vendor-markets.png', cardIcon: true }
 ];
