@@ -471,7 +471,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Indoor craft sale at the Latcham Centre by the waterfront. Sunday, December 13, 10 AM–2 PM. Table fees range from $50 to $80 depending on table — confirm with organizer. To apply: DM the organizer on Facebook.\nFee: $50–$80\nSource: Organizer's flyer\nNote: Hours updated Dec 12, 2026 per organizer flyer (was 12–4 PM).",
+  "description": "Indoor craft sale at the Latcham Centre by the waterfront. Sunday, December 13, 10 AM–2 PM. Table fees range from $50 to $80 depending on table — confirm with organizer. To apply: DM the organizer on Facebook.\nOrganizer: Marie Bestie\nFee: $50–$80\nSource: Organizer's flyer\nNote: Hours updated Dec 12, 2026 per organizer flyer (was 12–4 PM).",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -595,7 +595,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Indoor craft sale at the Latcham Centre by the waterfront. Friday, December 18, 5–9 PM. Table fees range from $50 to $80 depending on table — confirm with organizer. To apply: DM the organizer on Facebook.\nFee: $50–$80\nSource: Organizer's flyer via Paul",
+  "description": "Indoor craft sale at the Latcham Centre by the waterfront. Friday, December 18, 5–9 PM. Table fees range from $50 to $80 depending on table — confirm with organizer. To apply: DM the organizer on Facebook.\nOrganizer: Marie Bestie\nFee: $50–$80\nSource: Organizer's flyer via Paul",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
