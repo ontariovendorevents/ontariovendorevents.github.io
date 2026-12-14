@@ -2186,11 +2186,14 @@
         };
       }
       function orgInitials(name) {
-        var words = String(name || '').split(/[^A-Za-z0-9]+/).filter(Boolean);
+        // Split on whitespace first so "A-Z Events" reads AE, not AZ
+        // (mirrors the app's initialsFor).
+        var words = String(name || '').trim().split(/\s+/);
         if (words.length && words[0].toLowerCase() === 'the') words = words.slice(1);
-        return words.slice(0, 2).map(function (w) {
-          return w.charAt(0).toUpperCase();
-        }).join('');
+        return words.map(function (w) {
+          var m = w.match(/[A-Za-z0-9]/);
+          return m ? m[0].toUpperCase() : '';
+        }).filter(Boolean).slice(0, 2).join('');
       }
       function orgCountLabel(count) {
         if (!count) return 'No upcoming markets listed';
