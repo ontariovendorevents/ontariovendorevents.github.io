@@ -1946,10 +1946,10 @@ window.EVENTS_REFRESH = [
   "title": "Shop & Hop Easter Market",
   "date": "2027-03-20",
   "time": "10 a.m.–4 p.m.",
-  "location": "Ingersoll, ON",
+  "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
   "city": "Ingersoll",
   "region": "London & Area",
-  "description": "Easter vendor market in Ingersoll. Limited spaces available; tables and chairs included. Venue not published in the organizer's post.\nListing type: Vendor call\nOrganizer: Iron Maiden Weldworks\nTheme: Easter\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: Apply through the organizer's website under vendor applications, iron-maiden-weldworks.square.site\nSource: https://facebook.com/groups/294630007646067/permalink/2787092505066459/",
+  "description": "Easter vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets (Iron Maiden Weldworks). Limited spaces available; indoor event, tables and chairs included, set up at 9am.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Easter\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Glasswork, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Jewelry — Artisan & Costume Jewelry, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Honey & Maple Products, Ready-to-Eat Food & Food Trucks — Pop-up Concessions, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nContact: elapierre@ironmaidenweldworks.ca\nSource: https://facebook.com/groups/294630007646067/permalink/2787092505066459/",
   "fees": "$30 a table or 2 for $50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3224,7 +3224,7 @@ window.EVENTS_REFRESH = [
   "location": "108 Wonham St S, Ingersoll, ON",
   "city": "Ingersoll",
   "region": "London & Area",
-  "description": "Holiday vendor market in Ingersoll. Limited spaces available; 6-ft tables provided.\nListing type: Vendor call\nOrganizer: Iron Maiden Weldworks\nTheme: Christmas\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: Apply through the organizer's website under vendor applications, iron-maiden-weldworks.square.site\nSource: https://facebook.com/groups/723619655265936/permalink/1992730478354841/",
+  "description": "Holiday vendor market in Ingersoll by Vendor to Vendor Markets (Iron Maiden Weldworks). Limited spaces available; 6-ft tables provided.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Christmas\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nSource: https://facebook.com/groups/723619655265936/permalink/1992730478354841/",
   "fees": "$30 a table or 2 for $50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
