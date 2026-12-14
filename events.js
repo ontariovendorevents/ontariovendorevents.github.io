@@ -60,18 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Originals Christmas Craft Sale",
-  "date": "2026-12-09",
-  "endDate": "2026-12-13",
-  "time": "10 a.m.–5 p.m.",
-  "location": "Cohere Centre (formerly EY Centre), 4899 Uplands Drive, Ottawa, ON K1V 2N6",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Booth space for the 2026 show is SOLD OUT — waitlist applications only. Ottawa's juried Christmas craft sale runs five days at the Cohere Centre (formerly EY Centre), with daily hours Wednesday to Friday 10:00 AM - 9:00 PM, Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 5:00 PM. Scam alert from the organizer: applications are accepted only through the organizer's official website (see the Source link below), and official email comes only from a Canadian (.ca) address. Unofficial application forms for this show are circulating and are not legitimate; a fake one was deleted from Paul's Facebook group today.\nListing type: Vendor call\nHours: Wednesday - Friday 10:00 AM - 9:00 PM; Saturday 10:00 AM - 6:00 PM; Sunday 10:00 AM - 5:00 PM\nHow-to-apply: Waitlist applications through the organizer's official website — see the Source link\nOrganizer: Signatures Shows\nSource: https://signatures.ca/market/signatures-originals-craft-sale/",
-  "fees": "Booths $1,320–$3,720 by size and aisle/corner (5x10 to 10x20) — sold out, waitlist only",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Christkindl Market",
   "date": "2026-12-10",
   "endDate": "2026-12-13",
@@ -156,18 +144,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Spirit of the Season (Guelph)",
-  "date": "2026-12-11",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Downtown Guelph (Old Quebec Street Shoppes & Carden Street), Guelph, ON",
-  "city": "Guelph",
-  "region": "Rest of Ontario",
-  "description": "Downtown Guelph's Spirit of the Season festival, organized by the Downtown Guelph Business Association — an indoor Christmas marketplace in the Old Quebec Street Shoppes plus 30+ outdoor vendor huts on Carden Street (closed to traffic), with live entertainment, food and kids' activities.\nListing type: Event\nTheme: Christmas\nHours: Friday 4:00 PM - 9:00 PM; Saturday 11:00 AM - 9:00 PM; Sunday 11:00 AM - 5:00 PM\nAdmission: Free\nAttractions: Grinch visits, live musical performances indoors and outdoors, storefront decorating contest\nNote: juried marketplace; 2026 vendor applications closed May 29, 2026\nSource: https://www.spiritoftheseasonguelph.com/",
-  "fees": "Applications closed",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Stone Road Mall Christmas Market",
   "date": "2026-12-11",
   "endDate": "2026-12-13",
@@ -216,75 +192,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "East Windsor Holiday Family Markets",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Collège Boréal, 7515 Forest Glade Dr, Windsor, ON",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "East Windsor Holiday Family Markets — a two-day holiday family market at Collège Boréal in Windsor's east end. Vendors may join one day or both days; the space is 10×10 with two chairs included.\nTheme: Christmas\nVendor types wanted: Crafters, artisans and small businesses\nFee: $40 per day for a 10×10 space\nHow to apply: see the source post\nHours: 10:00 AM – 3:00 PM (both days)\nSource: https://facebook.com/groups/2320917288223463/permalink/4534527220195781/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Essex Swim & Lifesaving Club — Vendors Wanted",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "9 a.m.–4 p.m.",
-  "location": "Essex Recreation Complex, Essex, ON",
-  "city": "Essex",
-  "region": "Windsor-Essex",
-  "description": "Fundraiser vendor show for the Essex Swim & Lifesaving Club at the Essex Recreation Complex — all proceeds go towards supporting the club's athletes. Vendor spaces are 8x6 ft, starting at $60 for one day or $100 for both days; tables are not provided. Priority will be given to vendors committing to both days.\nListing type: Vendor call\nTheme: Christmas\nHours: 9:00 AM - 4:00 PM\nHow to apply: see the source post\nSource: https://facebook.com/groups/2320917288223463/permalink/4543743969274106/",
-  "fees": "$60 for 1 day; $100 for 2 days (8x6 space)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Garry's Garden Gallery Christmas Market",
-  "date": "2026-12-12",
-  "time": "Time not listed",
-  "location": "Garry's Garden Gallery, 5 Commerce Rd, Lindsay, ON K9V 5Y3",
-  "city": "Lindsay",
-  "region": "Kawarthas and Peterborough",
-  "description": "Vendor call: Christmas market in Garry's Garden Gallery's covered, heated greenhouse.\n\nTheme: Christmas / holiday season\nTags: holiday, christmas, greenhouse, weekend\nHours: not published (Saturday & Sunday markets)\nFee: not published (TBD)\nVendor types wanted: makers, artisans & local vendors; handcrafted goods\nHow to apply: https://garrysgardengallery.com/pages/christmas-market-vendor-application (also via link in their Instagram bio)\nSource: https://facebook.com/groups/1746193395565570/permalink/3483982515119974/\nNote: Nov 13-15 kickoff weekend is full for vendors.\n\n",
-  "fees": "Not published (TBD)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holiday Market at Grosvenor Lodge",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "11 a.m.–5 p.m.",
-  "location": "Grosvenor Lodge, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Holiday Market at Grosvenor Lodge in London — the organizer is looking for vendors for a holiday market at the lodge. There are no table fees, as it is the organizer's first market. Interested vendors can message the organizer via the source post to receive a Google application form. IMPORTANT — organizer warning: false emails are circulating claiming an $80 vendor fee; that is not true, and the organizer only corresponds with potential vendors via her Facebook account.\nListing type: Vendor call\nTheme: Christmas\nHours: 11:00 AM - 5:00 PM\nVendor types wanted: Vendors of all kinds\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2735035700272140/",
-  "fees": "Free — no table fees (organizer's first market)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Niagara Disney-themed Market",
-  "date": "2026-12-12",
-  "time": "Time not listed",
-  "location": "Merritton Community Center, 7 Park Ave, St. Catharines",
-  "city": "St. Catharines",
-  "region": "Niagara Region",
-  "description": "Mickey's Very Merry Christmas Market - Niagara's only Disney-themed market. Organized by the organizer / Teagan's Treasures. Vendor protection: invoicing with Visa/Mastercard/debit options.\nFee: $30 per 6ft table\nHours: not stated by organizer\nHow to apply: see the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1581032113324203/\n",
-  "fees": "$30/6ft table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Santa at the Village — Village Union PS",
-  "date": "2026-12-12",
-  "time": "Time not listed",
-  "location": "Village Union Public School",
-  "city": "",
-  "region": "Rest of Ontario",
-  "description": "Santa event and market at Village Union Public School (town not stated in the source post; Durham District School Board school).\nListing type: Vendor call\nHow to apply: see the source post; applications due Nov 6, 2026\nSource: https://facebook.com/groups/1013767978664673/permalink/39381865474761444/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Thamesford Festive Market",
   "date": "2026-12-12",
   "endDate": "2026-12-13",
@@ -309,52 +216,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "The Mom Market Windsor (WFCU Centre)",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "WFCU Centre, 8787 McHugh St, Windsor, ON",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "Vendor call from The Mom Market: vendor applications are open via the organizer's website for its market at WFCU Centre in Windsor, running Saturday December 12 and Sunday December 13, 10:00 AM - 3:00 PM both days. To apply, use the vendor application link on the source page.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nSource: https://themommarketco.com/windsor",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "WinterFest Hamilton",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Lime Ridge Mall, Hamilton, ON",
-  "city": "Hamilton",
-  "region": "Hamilton",
-  "description": "Winter market run at Lime Ridge Mall in Hamilton by Street Eats Market; runs Saturdays and Sundays, Nov 21 to Dec 20, 2026, 12 to 8 PM.\nListing type: Vendor call\nHow to apply: apply online at www.streeteatsmarket.com; vendor applications end November 1, 2026\nSource: https://www.instagram.com/reel/Dexh6wyRhMO/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "A Callander Christmas",
-  "date": "2026-12-13",
-  "time": "10 a.m.–2 p.m.",
-  "location": "1984 Swale St, Callander, ON",
-  "city": "Callander",
-  "region": "Rest of Ontario",
-  "description": "Christmas market in Callander, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: The Makers Market.\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 2:00 PM\nAdmission: Not stated\nSource: https://facebook.com/events/s/a-callander-christmas-holiday-/927161210431767/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas on the Farm Market",
-  "date": "2026-12-13",
-  "time": "9 a.m.–4 p.m.",
-  "location": "Country Sunset Stables, 688 Lakeshore Road 115, South Woodslee / Belle River, ON",
-  "city": "South Woodslee / Belle River",
-  "region": "Windsor-Essex",
-  "description": "A Christmas market on the farm at Country Sunset Stables in South Woodslee / Belle River. Vendors wanted — 10 spots left when posted. Booth options: arena booths (any size) or stable stalls 10 x 12 ft or 10 x 13 ft. Meet the animals, live music and a photo booth. Sponsored by Parker D Publishing.\nListing type: Vendor call\nTheme: Christmas\nHours: 9:00 AM - 4:00 PM\nVendor types wanted: Market vendors — all types\nHow to apply: see the source post\nSource: https://facebook.com/groups/222210128370316/permalink/2203853613539281/",
-  "fees": "$50 per booth",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Clarington Farmer's Market",
   "date": "2026-12-13",
   "time": "Time not listed",
@@ -362,138 +223,6 @@ window.EVENTS_REFRESH = [
   "city": "Newcastle",
   "region": "Durham Region",
   "description": "Clarington Farmers' Market — Christmas Event, Sunday, December 13, 2026. Vendor applications now being accepted (announced Sept 22). To apply: see the source post link for how to apply. Hours, venue and vendor fee not stated publicly. Note: market is for primary producers — bakers, carvers, farmers, etc.; MLM/resale products not eligible (per page admin).\nSource: organizer\\'s Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Costa Crafted Events: 3rd Annual Gingerbread Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Masonic Temple, 132 Foster Avenue, Belleville, ON",
-  "city": "Belleville",
-  "region": "Kingston & Area",
-  "description": "3rd annual Gingerbread Market by Costa Crafted Events: 30+ local vendors, door prizes, raffles, gingerbread house contest ($2 entry, 1 PM, winner at 2 PM), Santa photos $5 (11 AM–2 PM). Toy and food donations appreciated for the community. Vendor fee not published — see application form. Theme: Christmas / holiday season. How to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform. Organizer: Costa Crafted Events — Canadian Choice Award 2026, Event Coordinator (Quinte West). Source: organizer vendor application form.\nHours: 10:00 AM – 4:00 PM\nAttractions: Door prizes, raffles, gingerbread house contest ($2 entry, 1 PM, winner at 2 PM), Santa photos $5 (11 AM–2 PM); toy and food donations appreciated\nVendors expected: 30+ local vendors",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Equinox Holistic Alternative School Winter Fair",
-  "date": "2026-12-13",
-  "time": "11 a.m.–3 p.m.",
-  "location": "Equinox Holistic Alternative School, 151 Hiawatha Road, Toronto, ON M4L 2Y1",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Winter fair at Equinox Holistic Alternative School in Toronto, with winter wonderland magic, live performances, wandering pocket fairies and curated handcrafted local goods and crafts.\nListing type: Vendor call\nHours: 11:00 AM - 3:00 PM\nApplication deadline: November 20, 2026 (11:59 PM)\nVendor types wanted: Local crafters, artists, small batch food producers and other vendors (crochet/knitted category is full)\nAttractions: Live performances, wandering pocket fairies, winter wonderland theme\nHow-to-apply: https://forms.gle/6m66nWv3D8EsuZik8\nSource: https://facebook.com/groups/torontocraftalert/permalink/10164440898158301/",
-  "fees": "$40",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Etobicoke Markets Holiday Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Artistic Edge Dance Company, 20 Drummond St, Etobicoke, ON M8V 1Y8",
-  "city": "Etobicoke",
-  "region": "Toronto",
-  "description": "Etobicoke Markets Holiday Market at Artistic Edge Dance Company in Etobicoke — an indoor holiday market with local makers, artisans and small businesses.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nAdmission: Free\nVendor types wanted: handmade crafts, jewellery & accessories, fashion & apparel, candles & beauty, home décor & gifts, baked goods, specialty foods, Christmas décor\nHow-to-apply: https://artisticedgedanceco.forms-db.com/view.php?id=38137\nScam warning (from the organizer): impersonators have used a fake email and a fake application form to collect money for this market. Apply only through the official application link above, or through the organizer's official Instagram and Facebook pages.\nSource: https://facebook.com/groups/145130302589219/permalink/2642209742881250/\nSource: https://www.facebook.com/groups/970891068753301/permalink/1001306105711797/",
-  "fees": "$95 + HST",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Evergreen Winter Market",
-  "date": "2026-12-13",
-  "time": "11 a.m.–5 p.m.",
-  "location": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Evergreen Brick Works' Sunday winter market — the Ontario Vintage & Artisan Market plus food court vendors in the pavilions.\nHours: Sundays, 11:00 AM – 5:00 PM\nAdmission: pay-what-you-can (organizer suggests $5/person or $20/family)\nAttractions: Winter Garden with fire pits and s'mores (Nov 29 & Dec 6), Winter Lounge live performances, Art Hive, festive workshops, public skating Dec 20 (weather permitting)\nNote: vendor fee not published — vendor inquiries go to the market operators directly\nSource: https://www.evergreen.ca",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Kars RA Christmas Markets — Day Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Kars Community Recreation Association, 1604 Old Wellington St, Kars, ON",
-  "city": "Kars",
-  "region": "Ottawa",
-  "description": "Kars RA Christmas Markets day market at the Kars Community Recreation Association in Kars — a daytime Christmas market with snacks and lunch for sale.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nAdmission: Free\nAttractions: Snacks & lunch for sale\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSdWQvgMVEjxDciY5oULZcIA1N8oDykAEy_drEFEz4WGC_vHvw/viewform\nSource: https://facebook.com/groups/721459436123036/permalink/1652492193019751/",
-  "fees": "$40 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Kingston Holiday Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Tett Centre for Creativity & Learning, 370 King Street West, Kingston, ON",
-  "city": "Kingston",
-  "region": "Kingston & Area",
-  "description": "The Tett Centre leg of the Kingston Holiday Market, from Kingston Artist Events (the team behind Artfest Kingston and the Downtown Kingston Holiday Market) — about 50–60 local vendors per weekend, a new lineup each weekend, across the Malting Tower, Rehearsal Hall and Gallery.\nHours: Sat & Sun, 10:00 AM – 4:00 PM\nAdmission: Free\nNote: vendor fee not published\nSource: https://kingstonartistevents.com/pages/kingston-holiday-market-info",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Kris Kringle Christmas Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "ODAS Park, 4500 Fairgrounds Rd, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Christmas market at ODAS Park. Vendor fee: $95 for an 8ft table and 2 chairs (limited spots). How to apply: see the source post link for how to apply. NOTE: the organizer is the ONLY person booking spots and collecting funds - do not engage anyone else claiming to be the organizer. Organizer: see the source post.\nFee: $95\nSource: https://facebook.com/groups/524928052267953/permalink/1566291291464952/",
-  "fees": "$95/8ft table + 2 chairs",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "North Pole Holiday Market",
-  "date": "2026-12-13",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Brooklin Pub & Grill, 15 Baldwin St, Whitby, ON",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "All Things Holiday's North Pole Holiday Market returns as '12 Days of Christmas', a boutique outdoor holiday pop-up on the patio at Brooklin Pub & Grill in Brooklin (Whitby). Local vendors sell handcrafted goods and seasonal treats from alpine-style Boutique Maker Huts. The series runs Fridays 5-8 PM and Saturdays & Sundays 12-8 PM, November 27 to December 20, 2026; this entry is one market day.\nListing type: Shopper event\nHours: Sunday 12:00 PM - 8:00 PM\nAdmission: Free\nAttractions: The Crystal Capsule (Santa's Snow Globe) heated dome, photos with Santa and a 360 photo booth (a fee applies to the Santa experience), Santa's Cafe with hot chocolate and s'mores kits, cozy fire bowls, Christmas movies on the outdoor screen\nHow-to-apply: No vendor call has been published by the organizer; vendor inquiries go through the organizer's Instagram profile (linked as the source)\nOrganizer: All Things Holiday\nSource: https://www.instagram.com/p/Dfvm2dmDP6v/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Picks and Giggles Classic Holiday Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–5 p.m.",
-  "location": "Kingsway College, 1200 Leland Rd, Oshawa, ON L1K 2H5",
-  "city": "Oshawa",
-  "region": "Durham Region",
-  "description": "Picks and Giggles' 11th Annual Classic Holiday Market at Kingsway College in Oshawa — a curated market of established and emerging handmade and design artisans: jewelry, food, accessories, fashion, art, and home and lifestyle goods, designed and made in Canada. Vendor applications are closed and the market is full.\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 5:00 PM\nAdmission: $5\nSource: https://picksandgiggles.com/classic-holiday-market/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Indoor craft sale at the Latcham Centre by the waterfront. Sunday, December 13, 10 AM–2 PM. Table fees range from $50 to $80 depending on table — confirm with organizer. To apply: DM the organizer on Facebook.\nOrganizer: Marie Bestie\nFee: $50–$80\nSource: Organizer's flyer\nNote: Hours updated Dec 12, 2026 per organizer flyer (was 12–4 PM).",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Toploaders Anonymous Card Show",
-  "date": "2026-12-13",
-  "time": "9 a.m.–3 p.m.",
-  "location": "Meridian Community Centre, 100 Meridian Way, Fonthill, ON",
-  "city": "Fonthill",
-  "region": "Niagara Region",
-  "description": "Monthly trading card show — calling all card collectors, Pokemon fans, sports card lovers, and TCG addicts. Buy, sell, trade, hunt for your next big pull, or just talk cards. Organizer: Toploaders Anonymous. Note: submitted on the organizer's behalf.\nFee: $75\nHours: 9:00 AM – 3:00 PM\nAdmission: Free\nSource: organizer\\'s Facebook post",
-  "fees": "$75",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Uxbridge Holiday Market",
-  "date": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Uxbridge Arena & Community Centre, 291 Brock St W, Uxbridge, ON",
-  "city": "Uxbridge",
-  "region": "Durham Region",
-  "description": "Sunday holiday market series at Uxbridge Arena & Community Centre in Uxbridge, presented by Hurt Berry Farm and the Uxbridge Farmers' Market. A local alternative to mall shopping for the holiday season, with unique and handcrafted gift ideas, artisan crafts, seasonal goods and delicious local treats. The series runs six Sundays: Nov 1, 8, 15 and 22, and Dec 6 and 13, 2026 (no market Nov 29).\nListing type: Shopper event\nTheme: Christmas\nHours: 10:00 AM - 3:00 PM\nPresented by Hurt Berry Farm and the Uxbridge Farmers' Market\nSource: https://www.instagram.com/p/DfFN2ShlYup/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -552,6 +281,17 @@ window.EVENTS_REFRESH = [
   "region": "London & Area",
   "description": "London's Holly Jolly Holiday Market at Covent Garden Market — artisan vendors on Rotary Square outdoors and the upstairs mezzanine.\nHours: Fri 4:00 PM – 10:00 PM; Sat 10:00 AM – 9:00 PM; Sun 10:00 AM – 5:00 PM\nAdmission: not stated\nAttractions: horse-drawn carriage rides, photos with Santa, carousel, Ferris wheel, live music, kids' crafts\nNote: vendor fee not published\nSource: https://www.londontourism.ca/events/holly-jolly-holiday-market",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-18",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -757,6 +497,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-19",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Niemi's Christmas Market",
   "date": "2026-12-19",
   "time": "12 p.m.–8 p.m.",
@@ -813,6 +564,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Port Perry Market",
+  "date": "2026-12-19",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Santa's Creations Winter Market",
   "date": "2026-12-19",
   "endDate": "2026-12-20",
@@ -865,6 +627,18 @@ window.EVENTS_REFRESH = [
   "city": "Windsor",
   "region": "Windsor-Essex",
   "description": "Vendor call from The Mom Market: vendor applications are open via the organizer's website for its market at WFCU Centre in Windsor, running Saturday December 19, 10:00 AM - 3:00 PM. To apply, use the vendor application link on the source page.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nSource: https://themommarketco.com/windsor",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Tomodachi Winter Market",
+  "date": "2026-12-19",
+  "endDate": "2026-12-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -969,6 +743,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Markets Ontario Holiday Pop-Up",
+  "date": "2026-12-20",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "North Pole Holiday Market",
   "date": "2026-12-20",
   "time": "12 p.m.–8 p.m.",
@@ -1014,6 +799,29 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Kreate Market Boxing Day Market — STACKT Market",
+  "date": "2026-12-26",
+  "time": "12 p.m.–8 p.m.",
+  "location": "STACKT Market, 28 Bathurst Street, Toronto, ON M5V 0C6",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26",
+  "fees": "$250 (6x4 space only, table not included; admin fees extra)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Tomodachi Winter Market",
+  "date": "2026-12-26",
+  "endDate": "2026-12-27",
+  "time": "10 a.m.–4 p.m.",
+  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Imagine Cinemas Vendor Market",
   "date": "2026-12-29",
   "time": "5 p.m.–10 p.m.",
@@ -1045,6 +853,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "New Years, New Cheers is a winter market in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Shoppers can browse local vendors and find a little something for themselves after all the holiday shopping.\nListing type: Vendor call\nHours: Saturday 12:00 PM - 5:00 PM\nTheme: Winter market\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/artsandcraftsvendors/permalink/29416247004709952/",
   "fees": "$50",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Peterborough)",
+  "date": "2027-01-09",
+  "time": "10 a.m.–5 p.m.",
+  "location": "Peterborough Lions Club Community Centre, 347 Burnham St, Peterborough, ON",
+  "city": "Peterborough",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$55 per table (additional table $15, 2 chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1082,6 +901,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-01-09",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "PlantFest Ontario",
   "date": "2027-01-09",
   "time": "11 a.m.–4 p.m.",
@@ -1090,6 +920,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "PlantFest Ontario is a one-day plant festival and vendor market at Heydenshore Pavilion in Whitby. Vendor applications are taken through an online form; no vendor fee has been published. The source flyer does not print a year; 2027 is implied because the flyer lists the show on a Saturday and January 9, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 4:00 PM\nHow-to-apply: Apply through the online form at https://tally.so/r/dbNqAV\nOrganizer: PlantFest Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1625644928862921/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
+  "date": "2027-01-16",
+  "time": "10 a.m.–5 p.m.",
+  "location": "88 Alma St, Norwood, ON",
+  "city": "Norwood",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1127,6 +968,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-01-16",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Snowflake Market & Eats",
   "date": "2027-01-16",
   "endDate": "2027-01-17",
@@ -1150,6 +1002,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Frost Market (St. Clair SRC)",
+  "date": "2027-01-19",
+  "time": "10 a.m.–3 p.m.",
+  "location": "St. Clair College - Main Building, 2000 Talbot Rd, Windsor, ON N9A 6S4",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Indoor winter market at St. Clair College in Windsor, run by the St. Clair Student Representative Council and aimed at small businesses college students would love.\nListing type: Vendor market\nTheme: Winter\nVendor types wanted: Small businesses with products college students would love\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://shorturl.at/e67e6 (applications close January 8)\nSource: https://facebook.com/groups/524928052267953/permalink/1638764680884279/",
+  "fees": "$25 (includes 6-ft table, 2 chairs and parking)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-01-23",
   "time": "Time not listed",
@@ -1158,6 +1021,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 10 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Weekly Saturday series, Jan 23 – Mar 20, 2027, plus a separate Easter weekend edition Sat Mar 27 & Sun Mar 28, 9 AM – 3 PM\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
+  "date": "2027-01-23",
+  "time": "10 a.m.–5 p.m.",
+  "location": "88 Alma St, Norwood, ON",
+  "city": "Norwood",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1192,6 +1066,28 @@ window.EVENTS_REFRESH = [
   "region": "York Region",
   "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 23-24, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
   "fees": "$65/$75/$85 booths; food trucks $100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-01-23",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-01-23",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1251,6 +1147,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
+  "date": "2027-01-30",
+  "time": "10 a.m.–5 p.m.",
+  "location": "88 Alma St, Norwood, ON",
+  "city": "Norwood",
+  "region": "Kawarthas and Peterborough",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "fees": "$45 per table (additional table $15, chairs included)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Cancer Fundraiser Market",
   "date": "2027-01-30",
   "time": "11 a.m.–3 p.m.",
@@ -1307,6 +1214,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-01-30",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Winter Collector Expo (RJ Vendor Events)",
   "date": "2027-01-30",
   "time": "9 a.m.–3 p.m.",
@@ -1351,6 +1269,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Love Local Market",
+  "date": "2027-02-06",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Niagara Falls Exchange, 5943 Sylvia Place, Niagara Falls, ON",
+  "city": "Niagara Falls",
+  "region": "Niagara Region",
+  "description": "Valentine's-inspired shopping market at the Niagara Falls Exchange, with a curated collection of local small businesses, handmade goods, unique gifts and treats. Indoor market. Applications are reviewed and approved by The Village Collective Niagara; submitting an application does not guarantee a vendor spot.\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: https://docs.google.com/forms/d/14FntJ6PtXXojwLcnjICUP98aHDgF3fLMpz-lx1f2ktY/viewform\nSource: https://facebook.com/groups/647247322686478/permalink/2401688783908981/",
+  "fees": "$100 (indoor)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Oakville Place Butter Tarts Market",
   "date": "2027-02-06",
   "time": "10 a.m.–5 p.m.",
@@ -1359,6 +1288,17 @@ window.EVENTS_REFRESH = [
   "region": "Halton Region",
   "description": "Gotta Luv Butter Tart Festivals. 10x10 space; tables/chairs NOT provided; tablecloths must reach the floor (black/white preferred); no cooking inside the mall; no homemade signs; no outdoor chairs.\n\nFee: $185\nApply: https://forms.gle/JAhxheu8gpv2A1QG8\nSource: https://facebook.com/groups/524928052267953/permalink/1576155597145188/\n\n",
   "fees": "$185 (10x10)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-02-06",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1440,6 +1380,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-02-13",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-02-13",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Snowflake Market & Eats",
   "date": "2027-02-13",
   "endDate": "2027-02-14",
@@ -1474,6 +1436,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Port Perry Market",
+  "date": "2027-02-14",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Queerly Beloved: Love, Lust & Local - A Queer Valentine's Market",
+  "date": "2027-02-14",
+  "time": "11 a.m.–5 p.m.",
+  "location": "Society Clubhouse, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Queer Valentine's market at Society Clubhouse in Toronto. Vendor applications are open for makers, artists, creatives and small businesses - jewellery, art, clothing, candles, baked goods and handmade gifts. Vendors are selected on availability, product variety and market fit; selected vendors are contacted with confirmation and payment details.\nListing type: Vendor market\nTheme: Valentine's Day\nVendor types wanted: Makers, artists, creatives, small businesses\nHours: 11:00 AM - 5:00 PM\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSekIShnt6CzAzvfcUUPxgDsPjAqHPsNsJ2FOelwhtrnUSwidw/viewform?usp=dialog\nSource: https://facebook.com/groups/524928052267953/permalink/1637150484379032/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-02-20",
   "time": "Time not listed",
@@ -1485,6 +1469,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-02-20",
+  "endDate": "2027-02-21",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Collingwood Winter Market",
   "date": "2027-02-20",
   "time": "9 a.m.–1 p.m.",
@@ -1493,6 +1489,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-02-20",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1507,6 +1514,30 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-02-21",
+  "endDate": "2027-02-22",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-02-26",
+  "endDate": "2027-02-27",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-02-27",
   "time": "Time not listed",
@@ -1515,6 +1546,18 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 10 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Weekly Saturday series, Jan 23 – Mar 20, 2027, plus a separate Easter weekend edition Sat Mar 27 & Sun Mar 28, 9 AM – 3 PM\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-02-27",
+  "endDate": "2027-02-28",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1529,6 +1572,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-02-27",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Ramadan & Eid Expos 2027",
   "date": "2027-02-27",
   "time": "11 a.m.–9 p.m.",
@@ -1540,6 +1594,30 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-02-28",
+  "endDate": "2027-03-01",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-03-05",
+  "endDate": "2027-03-06",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-03-06",
   "time": "Time not listed",
@@ -1548,6 +1626,18 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 10 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Weekly Saturday series, Jan 23 – Mar 20, 2027, plus a separate Easter weekend edition Sat Mar 27 & Sun Mar 28, 9 AM – 3 PM\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-03-06",
+  "endDate": "2027-03-07",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1584,6 +1674,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Bunny Trail Market",
+  "date": "2027-03-06",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Grantham Optimist Club, 188 Linwell Road, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "An early-spring vendor market at the Grantham Optimist Club in St. Catharines. Vendor applications are open now through the organizer's Google Form. Hours have not yet been published by the organizer; the time shown is a placeholder.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (placeholder - hours not yet published by the organizer)\nHow-to-apply: https://docs.google.com/forms/d/1MkJP68jM9RhLzwQFT48fKsE7riImlHJa8L-sV1920ds/viewform\nSource: https://facebook.com/groups/145130302589219/permalink/2698603350575222/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Collingwood Winter Market",
   "date": "2027-03-06",
   "time": "9 a.m.–1 p.m.",
@@ -1592,6 +1693,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-03-06",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1617,6 +1729,30 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-03-07",
+  "endDate": "2027-03-08",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-03-08",
+  "endDate": "2027-03-09",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Chand Raat Fest 2027 (Souq Fest)",
   "date": "2027-03-08",
   "endDate": "2027-03-09",
@@ -1625,6 +1761,18 @@ window.EVENTS_REFRESH = [
   "city": "Mississauga",
   "region": "Peel Region",
   "description": "A late-night shopping festival at the Mississauga Convention Centre, presented by Souq Fest. Free entry and free parking for shoppers. The organizing team also runs Hobby Con, bringing years of event experience across Canada and the U.S.\nListing type: Vendor call\nHours: Monday 12:00 PM - 2:00 AM (runs past midnight into Tuesday)\nAdmission: Free\nAttractions: Free parking\nVendor types wanted: Clothing, jewellery, accessories, perfumes, henna, beauty products, gifts, kids' products and activities, and more\nHow-to-apply: Call or WhatsApp the organizer (number in the source post), or email the organizer (address in the source post)\nOrganizer: Souq Fest Events\nSource: https://facebook.com/groups/609827307950034/permalink/1479082614357828/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "22nd Annual Grand Eid Bazaar 2027",
+  "date": "2027-03-09",
+  "endDate": "2027-03-10",
+  "time": "2 p.m.–1 a.m.",
+  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1651,6 +1799,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Easter Vendor Event (Brantford)",
+  "date": "2027-03-13",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Woodman Park Community Centre, 491 Grey St, Brantford, ON N3S 7L7",
+  "city": "Brantford",
+  "region": "Rest of Ontario",
+  "description": "Easter vendor event at Woodman Park Community Centre in Brantford, with local vendors and spring shopping.\nListing type: Vendor market\nTheme: Easter\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://forms.gle/EB5R8LzCGaKPM5Ye6\nSource: https://facebook.com/groups/524928052267953/permalink/1639314960829251/",
+  "fees": "$60 per 8x4 ft indoor spot (additional spots $50, tables +$10, chairs provided)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Lucky Finds (RJ Vendor Events)",
   "date": "2027-03-13",
   "time": "9 a.m.–3 p.m.",
@@ -1659,6 +1818,39 @@ window.EVENTS_REFRESH = [
   "region": "Kingston & Area",
   "description": "Lucky Finds Card & Collectible Expo — a card and collectible show from RJ Vendor Events at the Kingston Shrine Club, a spot to sell sports cards, Pokémon cards and collectibles. Eight vendor tables were left when the vendor call was posted. The vendor fee was not published.\nListing type: Vendor call\nHours: 9:00 AM - 3:00 PM\nTheme: Cards & collectibles\nVendor types wanted: Sports cards, Pokémon cards and collectibles\nHow-to-apply: https://forms.gle/e3gzkCB9AtaAHAdr7\nSource: https://facebook.com/groups/3489789037828435/permalink/3663564240450913/",
   "fees": "Not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-03-13",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-03-13",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-03-14",
+  "time": "12 p.m.–4 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1740,6 +1932,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-03-20",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Shop & Hop Easter Market",
+  "date": "2027-03-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Ingersoll, ON",
+  "city": "Ingersoll",
+  "region": "London & Area",
+  "description": "Easter vendor market in Ingersoll. Limited spaces available; tables and chairs included. Venue not published in the organizer's post.\nListing type: Vendor call\nOrganizer: Iron Maiden Weldworks\nTheme: Easter\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: Apply through the organizer's website under vendor applications, iron-maiden-weldworks.square.site\nSource: https://facebook.com/groups/294630007646067/permalink/2787092505066459/",
+  "fees": "$30 a table or 2 for $50",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-03-27",
   "time": "Time not listed",
@@ -1759,6 +1973,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-03-27",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1784,6 +2009,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-04-03",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-04-03",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Stories and Sweets: Marketplace of Stories",
   "date": "2027-04-04",
   "time": "10 a.m.–4 p.m.",
@@ -1792,6 +2039,28 @@ window.EVENTS_REFRESH = [
   "region": "Ottawa",
   "description": "Stories and Sweets: Marketplace of Stories is a one-day marketplace at the Shenkman Arts Centre in Ottawa. Vendor registration is online: vendors choose their table on an interactive floor plan, first come first served. No vendor fee has been published. The organizer's flyer shows a 10:00 AM start and the end time is not yet published, so the 4:00 PM end time shown is a placeholder.\nListing type: Vendor call\nHours: Sunday 10:00 AM start (end time not yet published)\nHow-to-apply: Register online at https://storiesandsweets.ca/vendor-registration\nOrganizer: Stories and Sweets Inc.\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/29071770645827420/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-04-10",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-04-10",
+  "time": "10 a.m.–2 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1829,6 +2098,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-04-17",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FanCon Niagara",
   "date": "2027-04-24",
   "time": "10 a.m.–4 p.m.",
@@ -1837,6 +2117,17 @@ window.EVENTS_REFRESH = [
   "region": "Niagara Region",
   "description": "FanCon Niagara is a free fan convention held every year at the Greater Fort Erie Secondary School in Fort Erie. Vendor applications for the 2027 convention are open now. Each vendor table is a 6 ft space, and vendors donate an item representative of their products, which is used as a prize in the convention games and events.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Fan convention\nAdmission: Free\nVendor types wanted: Makers and vendors\nHow-to-apply: Vendor application form at https://docs.google.com/forms/d/e/1FAIpQLSeqgKltPCZCmfBzew8ubU4NMDhqopa8AxXPqGFkNNGCHi2kZQ/viewform?usp=dialog\nOrganizer: FanCon Niagara\nSource: https://facebook.com/groups/145130302589219/permalink/2692368147865409/",
   "fees": "$20 per table plus a donation of an item",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Lakeshore Helping Lakeshore Spring Craft and Gift Event",
+  "date": "2027-04-24",
+  "time": "10 a.m.–3 p.m.",
+  "location": "St. Simon & St. Jude Hall, 267 Meunier St, Belle River, ON",
+  "city": "Belle River",
+  "region": "Windsor-Essex",
+  "description": "Second annual spring craft and gift event with a Mother's Day theme, supporting the Lakeshore community. Over 40 vendors, food for purchase, and a Lakeshore Helping Lakeshore bakesale.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Email Lakeshore Helping Lakeshore for vendor information\nSource: https://facebook.com/groups/2320917288223463/permalink/4604634423185060/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1851,6 +2142,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-04-24",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "École secondaire Macdonald-Cartier Spring Craft Show",
   "date": "2027-04-24",
   "time": "10 a.m.–4 p.m.",
@@ -1859,6 +2161,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Spring Craft Show (Foire artisanale printaniere) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday, April 24, 2027, 10:00 AM - 4:00 PM. Vendor fee not published in the post.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Spring craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Picks and Giggles Spring Into Our First Market Of 2027",
+  "date": "2027-04-25",
+  "time": "11 a.m.–3:30 p.m.",
+  "location": "Audley Recreation Centre, Ajax, ON",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Picks and Giggles' first market of 2027, a spring market at the Audley Recreation Centre in Ajax, kicking off another year of shopping small, supporting local and celebrating Canadian makers. Vendor applications are now open.\nListing type: Vendor call\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply at https://forms.gle/9JGqyFXr9C8pPyHX6\nSource: https://www.facebook.com/story.php?story_fbid=1812508660880737&id=100063648606827",
+  "fees": "$195 + HST",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1882,6 +2195,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-05-01",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1952,6 +2276,28 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-05-08",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Bloom & Browse Mother's Day Market",
+  "date": "2027-05-09",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Royal Canadian Legion Branch 594, 5030 Howard Avenue, Tecumseh, ON",
+  "city": "Tecumseh",
+  "region": "Windsor-Essex",
+  "description": "Mother's Day market from Markets on Maple, billed as a multi-generational event for grandma, mom and the kids, with family fun bundles. Vendor applications are open.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Vendor applications open through Markets on Maple (application link in the organizer's social media bio)\nSource: https://facebook.com/groups/222210128370316/permalink/2229842120940430/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Costa Crafted Events: Mother's Day Market",
   "date": "2027-05-09",
   "time": "10 a.m.–4 p.m.",
@@ -1960,6 +2306,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Mother's Day vendor market by Costa Crafted Events. Venue and hours not yet published — see application form. Vendor fee not published. How to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform. Organizer: Costa Crafted Events — Canadian Choice Award 2026, Event Coordinator (Quinte West). Source: organizer vendor application form.",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Mother's Day Vendor Market (Braffs Events)",
+  "date": "2027-05-09",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Union Community Centre, 6068 Bell St, Union, ON",
+  "city": "Union",
+  "region": "London & Area",
+  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1982,6 +2339,17 @@ window.EVENTS_REFRESH = [
   "region": "Niagara Region",
   "description": "The Cellar Session Market at Caroline Cellars in Niagara-on-the-Lake is now accepting vendors. Vendor spaces are 8 ft, outdoors under the pavilion, non-electric.\nListing type: Vendor call\nHours: 12:00 PM - 5:00 PM\nHow-to-apply: Vendor application form at https://forms.gle/TdwHf2njnFZ1CEZdA\nSource: https://facebook.com/groups/524928052267953/permalink/1632536574840423/",
   "fees": "$100",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Orillia Farmers' Market — Winter Season",
+  "date": "2027-05-15",
+  "time": "9 a.m.–1 p.m.",
+  "location": "Orillia Public Library, Orillia, ON",
+  "city": "Orillia",
+  "region": "Simcoe County",
+  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2036,6 +2404,17 @@ window.EVENTS_REFRESH = [
   "city": "Casselman",
   "region": "Rest of Ontario",
   "description": "Casselman Community Fundraising's yearly spring market and garage sale at the Casselman Arena, with over 100 vendors. Table rentals are available for an extra charge (limited tables). Hours not yet published by the organizer — the market is listed at placeholder hours.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nVendors expected: Over 100 vendors\nHow-to-apply: Email the organizer (address in the source post) to register for a spot\nOrganizer: Casselman Community Fundraising\nSource: https://facebook.com/groups/145130302589219/permalink/2683003238801900/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Picks and Giggles Handmade in the Spring Market",
+  "date": "2027-05-29",
+  "time": "11 a.m.–3:30 p.m.",
+  "location": "Audley Recreation Centre, Ajax, ON",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Handmade spring market presented by Picks & Giggles at Audley Recreation Centre in Ajax, celebrating Canadian makers and shopping small. Vendor applications are open.\nListing type: Vendor call\nOrganizer: Picks & Giggles\nTheme: Handmade\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply through the organizer's website, www.picksandgiggles.com\nSource: Organizer flyer (Picks & Giggles), www.picksandgiggles.com",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2362,6 +2741,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Christmas in July Market (Braffs Events)",
+  "date": "2027-07-25",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Union Community Centre, 6068 Bell St, Union, ON",
+  "city": "Union",
+  "region": "London & Area",
+  "description": "Christmas in July vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a Christmas display, special visitors through the day and a face painter. Fun for the whole family.\nListing type: Vendor market\nTheme: Christmas in July\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Sunday Market at Watson Farms",
   "date": "2027-07-25",
   "time": "10 a.m.–3 p.m.",
@@ -2504,6 +2894,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Summerween Vendors Market (Braffs Events)",
+  "date": "2027-08-29",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Union Community Centre, 6068 Bell St, Union, ON",
+  "city": "Union",
+  "region": "London & Area",
+  "description": "Summerween vendors market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a spooky display, trick or treating, music and vendors inside and out.\nListing type: Vendor market\nTheme: Summerween\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2814,702 +3215,6 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
   "fees": "$50 (includes table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Picks and Giggles Spring Into Our First Market Of 2027",
-  "date": "2027-04-25",
-  "time": "11 a.m.–3:30 p.m.",
-  "location": "Audley Recreation Centre, Ajax, ON",
-  "city": "Ajax",
-  "region": "Durham Region",
-  "description": "Picks and Giggles' first market of 2027, a spring market at the Audley Recreation Centre in Ajax, kicking off another year of shopping small, supporting local and celebrating Canadian makers. Vendor applications are now open.\nListing type: Vendor call\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply at https://forms.gle/9JGqyFXr9C8pPyHX6\nSource: https://www.facebook.com/story.php?story_fbid=1812508660880737&id=100063648606827",
-  "fees": "$195 + HST",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Bunny Trail Market",
-  "date": "2027-03-06",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Grantham Optimist Club, 188 Linwell Road, St. Catharines, ON",
-  "city": "St. Catharines",
-  "region": "Niagara Region",
-  "description": "An early-spring vendor market at the Grantham Optimist Club in St. Catharines. Vendor applications are open now through the organizer's Google Form. Hours have not yet been published by the organizer; the time shown is a placeholder.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (placeholder - hours not yet published by the organizer)\nHow-to-apply: https://docs.google.com/forms/d/1MkJP68jM9RhLzwQFT48fKsE7riImlHJa8L-sV1920ds/viewform\nSource: https://facebook.com/groups/145130302589219/permalink/2698603350575222/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Kreate Market Boxing Day Market — STACKT Market",
-  "date": "2026-12-26",
-  "time": "12 p.m.–8 p.m.",
-  "location": "STACKT Market, 28 Bathurst Street, Toronto, ON M5V 0C6",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26",
-  "fees": "$250 (6x4 space only, table not included; admin fees extra)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Markets Ontario Holiday Pop-Up",
-  "date": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Markets Ontario Holiday Pop-Up",
-  "date": "2026-12-18",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Markets Ontario Holiday Pop-Up",
-  "date": "2026-12-19",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Markets Ontario Holiday Pop-Up",
-  "date": "2026-12-20",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-01-09",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-01-16",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-01-23",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-01-30",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-02-06",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-02-13",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-02-20",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-02-27",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-03-06",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-03-13",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-03-20",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-03-27",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-04-03",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-04-10",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-04-17",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-04-24",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-05-01",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-05-08",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Orillia Farmers' Market — Winter Season",
-  "date": "2027-05-15",
-  "time": "9 a.m.–1 p.m.",
-  "location": "Orillia Public Library, Orillia, ON",
-  "city": "Orillia",
-  "region": "Simcoe County",
-  "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Frontenac Festive Market",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "9 a.m.–3 p.m.",
-  "location": "Kingston Shrine Club, 3260 Princess St, Kingston, ON",
-  "city": "Kingston",
-  "region": "Kingston & Area",
-  "description": "Holiday market at the Kingston Shrine Club with over 25 vendors, free hot chocolate, and a kids' snowflake scavenger hunt with prizes. Donations for the Kingston Humane Society are appreciated - cash donations and shelter supplies are being collected.\nListing type: Vendor market\nAdmission: Free\nHours: 9:00 AM - 3:00 PM both days\nSource: https://facebook.com/groups/3489789037828435/permalink/3697522160388454/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Lakeshore Helping Lakeshore Spring Craft and Gift Event",
-  "date": "2027-04-24",
-  "time": "10 a.m.–3 p.m.",
-  "location": "St. Simon & St. Jude Hall, 267 Meunier St, Belle River, ON",
-  "city": "Belle River",
-  "region": "Windsor-Essex",
-  "description": "Second annual spring craft and gift event with a Mother's Day theme, supporting the Lakeshore community. Over 40 vendors, food for purchase, and a Lakeshore Helping Lakeshore bakesale.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Email Lakeshore Helping Lakeshore for vendor information\nSource: https://facebook.com/groups/2320917288223463/permalink/4604634423185060/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Bloom & Browse Mother's Day Market",
-  "date": "2027-05-09",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Royal Canadian Legion Branch 594, 5030 Howard Avenue, Tecumseh, ON",
-  "city": "Tecumseh",
-  "region": "Windsor-Essex",
-  "description": "Mother's Day market from Markets on Maple, billed as a multi-generational event for grandma, mom and the kids, with family fun bundles. Vendor applications are open.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Vendor applications open through Markets on Maple (application link in the organizer's social media bio)\nSource: https://facebook.com/groups/222210128370316/permalink/2229842120940430/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Love Local Market",
-  "date": "2027-02-06",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Niagara Falls Exchange, 5943 Sylvia Place, Niagara Falls, ON",
-  "city": "Niagara Falls",
-  "region": "Niagara Region",
-  "description": "Valentine's-inspired shopping market at the Niagara Falls Exchange, with a curated collection of local small businesses, handmade goods, unique gifts and treats. Indoor market. Applications are reviewed and approved by The Village Collective Niagara; submitting an application does not guarantee a vendor spot.\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: https://docs.google.com/forms/d/14FntJ6PtXXojwLcnjICUP98aHDgF3fLMpz-lx1f2ktY/viewform\nSource: https://facebook.com/groups/647247322686478/permalink/2401688783908981/",
-  "fees": "$100 (indoor)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Queerly Beloved: Love, Lust & Local - A Queer Valentine's Market",
-  "date": "2027-02-14",
-  "time": "11 a.m.–5 p.m.",
-  "location": "Society Clubhouse, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Queer Valentine's market at Society Clubhouse in Toronto. Vendor applications are open for makers, artists, creatives and small businesses - jewellery, art, clothing, candles, baked goods and handmade gifts. Vendors are selected on availability, product variety and market fit; selected vendors are contacted with confirmation and payment details.\nListing type: Vendor market\nTheme: Valentine's Day\nVendor types wanted: Makers, artists, creatives, small businesses\nHours: 11:00 AM - 5:00 PM\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSekIShnt6CzAzvfcUUPxgDsPjAqHPsNsJ2FOelwhtrnUSwidw/viewform?usp=dialog\nSource: https://facebook.com/groups/524928052267953/permalink/1637150484379032/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-02-20",
-  "endDate": "2027-02-21",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-02-21",
-  "endDate": "2027-02-22",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-02-26",
-  "endDate": "2027-02-27",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-02-27",
-  "endDate": "2027-02-28",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-02-28",
-  "endDate": "2027-03-01",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-03-05",
-  "endDate": "2027-03-06",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-03-06",
-  "endDate": "2027-03-07",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-03-07",
-  "endDate": "2027-03-08",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-03-08",
-  "endDate": "2027-03-09",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "22nd Annual Grand Eid Bazaar 2027",
-  "date": "2027-03-09",
-  "endDate": "2027-03-10",
-  "time": "2 p.m.–1 a.m.",
-  "location": "IKON Event Space, 6887 Dixie Road, Mississauga, ON L5S 0B8",
-  "city": "Mississauga",
-  "region": "Peel Region",
-  "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Tomodachi Winter Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "10 a.m.–4 p.m.",
-  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Tomodachi Winter Market",
-  "date": "2026-12-26",
-  "endDate": "2026-12-27",
-  "time": "10 a.m.–4 p.m.",
-  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Mother's Day Vendor Market (Braffs Events)",
-  "date": "2027-05-09",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Union Community Centre, 6068 Bell St, Union, ON",
-  "city": "Union",
-  "region": "London & Area",
-  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas in July Market (Braffs Events)",
-  "date": "2027-07-25",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Union Community Centre, 6068 Bell St, Union, ON",
-  "city": "Union",
-  "region": "London & Area",
-  "description": "Christmas in July vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a Christmas display, special visitors through the day and a face painter. Fun for the whole family.\nListing type: Vendor market\nTheme: Christmas in July\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Summerween Vendors Market (Braffs Events)",
-  "date": "2027-08-29",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Union Community Centre, 6068 Bell St, Union, ON",
-  "city": "Union",
-  "region": "London & Area",
-  "description": "Summerween vendors market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a spooky display, trick or treating, music and vendors inside and out.\nListing type: Vendor market\nTheme: Summerween\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Eastern Ontario Craft & Gift Big 2 Day Christmas Market",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "NGMC, 285 County Rd 44, Kemptville, ON",
-  "city": "Kemptville",
-  "region": "Rest of Ontario",
-  "description": "Two-day Christmas craft and gift market in Kemptville with 40 talented vendors, many different each day, plus door prizes and giveaways. Gift ideas and unique products from local Canadian vendors.\nListing type: Vendor market\nTheme: Christmas\nVendors expected: 40\nHours: 10:00 AM - 3:00 PM both days\nHow-to-apply: Vendor spots through Eastern Ontario Craft & Gift Market on Facebook\nSource: https://facebook.com/groups/145130302589219/permalink/2700479943720896/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "CM Valentine's Pop-Up Market Event (Peterborough)",
-  "date": "2027-01-09",
-  "time": "10 a.m.–5 p.m.",
-  "location": "Peterborough Lions Club Community Centre, 347 Burnham St, Peterborough, ON",
-  "city": "Peterborough",
-  "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
-  "fees": "$55 per table (additional table $15, 2 chairs included)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
-  "date": "2027-01-16",
-  "time": "10 a.m.–5 p.m.",
-  "location": "88 Alma St, Norwood, ON",
-  "city": "Norwood",
-  "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
-  "fees": "$45 per table (additional table $15, chairs included)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
-  "date": "2027-01-23",
-  "time": "10 a.m.–5 p.m.",
-  "location": "88 Alma St, Norwood, ON",
-  "city": "Norwood",
-  "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
-  "fees": "$45 per table (additional table $15, chairs included)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "CM Valentine's Pop-Up Market Event (Norwood)",
-  "date": "2027-01-30",
-  "time": "10 a.m.–5 p.m.",
-  "location": "88 Alma St, Norwood, ON",
-  "city": "Norwood",
-  "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
-  "fees": "$45 per table (additional table $15, chairs included)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Frost Market (St. Clair SRC)",
-  "date": "2027-01-19",
-  "time": "10 a.m.–3 p.m.",
-  "location": "St. Clair College - Main Building, 2000 Talbot Rd, Windsor, ON N9A 6S4",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "Indoor winter market at St. Clair College in Windsor, run by the St. Clair Student Representative Council and aimed at small businesses college students would love.\nListing type: Vendor market\nTheme: Winter\nVendor types wanted: Small businesses with products college students would love\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://shorturl.at/e67e6 (applications close January 8)\nSource: https://facebook.com/groups/524928052267953/permalink/1638764680884279/",
-  "fees": "$25 (includes 6-ft table, 2 chairs and parking)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Easter Vendor Event (Brantford)",
-  "date": "2027-03-13",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Woodman Park Community Centre, 491 Grey St, Brantford, ON N3S 7L7",
-  "city": "Brantford",
-  "region": "Rest of Ontario",
-  "description": "Easter vendor event at Woodman Park Community Centre in Brantford, with local vendors and spring shopping.\nListing type: Vendor market\nTheme: Easter\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://forms.gle/EB5R8LzCGaKPM5Ye6\nSource: https://facebook.com/groups/524928052267953/permalink/1639314960829251/",
-  "fees": "$60 per 8x4 ft indoor spot (additional spots $50, tables +$10, chairs provided)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Picks and Giggles Handmade in the Spring Market",
-  "date": "2027-05-29",
-  "time": "11 a.m.–3:30 p.m.",
-  "location": "Audley Recreation Centre, Ajax, ON",
-  "city": "Ajax",
-  "region": "Durham Region",
-  "description": "Handmade spring market presented by Picks & Giggles at Audley Recreation Centre in Ajax, celebrating Canadian makers and shopping small. Vendor applications are open.\nListing type: Vendor call\nOrganizer: Picks & Giggles\nTheme: Handmade\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply through the organizer's website, www.picksandgiggles.com\nSource: Organizer flyer (Picks & Giggles), www.picksandgiggles.com",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2026-12-19",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-01-23",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-02-13",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-02-14",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-03-13",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-03-14",
-  "time": "12 p.m.–4 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-04-03",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Port Perry Market",
-  "date": "2027-04-10",
-  "time": "10 a.m.–2 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
-  "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
