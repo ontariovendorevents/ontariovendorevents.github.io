@@ -951,6 +951,11 @@
       font: inherit;
     }
     .meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .meta span.venue-confirmed {
+      padding: 2px 10px; border-radius: 999px; font-weight: 700;
+      background: color-mix(in srgb, var(--brand) 14%, transparent);
+      color: var(--brand-strong);
+    }
     .meta svg { width: 16px; height: 16px; flex: none; }
     .city-tag {
       --tag: var(--durham);
@@ -1425,7 +1430,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 14, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v49 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 14, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v50 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1446,6 +1451,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v50 — Dec 14, 2026</h3><ul><li>New: venue-confirmed badge. When a market's facility itself confirms the booking to Ontario Vendor Events, its card carries a dated &ldquo;&#10003; Venue confirmed booking&rdquo; chip (Vendor, Shopper and Organizer views) and the details explain when the venue confirmed. No chip simply means we haven't confirmed with that venue yet &mdash; it says nothing against a market. Bookings can change, so always confirm details with the organizer before paying.</li></ul></section>
         <section class="changelog-entry"><h3>v49 — Dec 13, 2026</h3><ul><li>New: Scam Check, just under the organizer directory — before you e-transfer a booth fee, paste the email, form link, handle, or name you were contacted through and check it against our verified list of fake market operations and impersonations. Every entry is verified with evidence before it is listed, with the date it was verified; “not listed” never means safe, so a no-match result carries a check-before-you-pay list. Suspected fakes can be reported right in the band. It shows in every view (Vendor, Shopper and Organizer), and the app gained the same Scam Check in v5.13, from the same list, so the two agree.</li></ul></section>
         <section class="changelog-entry"><h3>v48 — Dec 13, 2026</h3><ul><li>New: the organizer directory, just under the market-review band — a card for every organizer we list, with their logo, home area, website and socials, and how many markets they have coming up, busiest first. Tap a card to filter the list to that organizer's upcoming markets. It shows in every view (Vendor, Shopper and Organizer), and the app gained the same directory in v5.12, from the same organizer list, so the two agree. Organizers join by submitting an event and saying yes to being listed on the form; contact emails are never published unless the organizer says so.</li><li>Organizer matching now also reads “Organizer:” lines buried mid-paragraph in a listing's text, the way the app already did — so “More from this organizer” counts line up between the page and the app.</li></ul></section>
         <section class="changelog-entry"><h3>v47 — Dec 13, 2026</h3><ul><li>“More from this organizer”: when a market's organizer is known and has other markets coming up, its expanded details now carry a “More from …” button that filters the list to that organizer's upcoming events, with a banner to clear back to everything. The app gained the same view in v5.11, from the same organizer list, so the two agree.</li></ul></section>
@@ -1752,13 +1758,19 @@
       }
 
       function parseLabeledDescription(description) {
-        var details = { description: [], theme: '', vendorTypes: [], tags: [], feeLabel: '', feeValue: null, apply: '', source: '', hours: '' };
+        var details = { description: [], theme: '', vendorTypes: [], tags: [], feeLabel: '', feeValue: null, apply: '', source: '', hours: '', venueConfirmed: '' };
         var raw = String(description || '');
         raw
           .replace(/\s+(?=(?:Admission|Attractions|Vendors expected|Attendee info sources?):)/gi, '\n')
           .split(/\r?\n/).forEach(function (line) {
           var trimmed = line.trim();
-          var match = trimmed.match(/^Fee:\s*(.*)$/i);
+          var match = trimmed.match(/^Venue confirmed:\s*((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4})\s*$/i);
+          if (match) {
+            var vc = match[1].trim();
+            details.venueConfirmed = vc.charAt(0).toUpperCase() + vc.slice(1, 3).toLowerCase() + vc.slice(3);
+            return;
+          }
+          match = trimmed.match(/^Fee:\s*(.*)$/i);
           if (match) {
             details.feeLabel = match[1].trim();
             details.feeValue = parseFeeValue(details.feeLabel);
@@ -1855,6 +1867,18 @@
         return kept;
       }
 
+      var VC_MONTHS = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July', Aug: 'August', Sep: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
+      function venueConfirmedChip(parsed) {
+        if (!parsed.venueConfirmed) return '';
+        return '<span class="venue-confirmed">\u2713 Venue confirmed booking \u00b7 ' + escapeHTML(parsed.venueConfirmed) + '</span>';
+      }
+      function venueConfirmedExplainer(parsed) {
+        if (!parsed.venueConfirmed) return '';
+        var parts = parsed.venueConfirmed.split(' ');
+        var when = (VC_MONTHS[parts[0]] || parts[0]) + ' ' + parts[1];
+        return 'The venue confirmed this booking to Ontario Vendor Events in ' + when + '. Bookings can change \u2014 always confirm details with the organizer before paying.';
+      }
+
       function formatDetails(event, index) {
         var parsed = parseLabeledDescription(event.description);
         if (currentRole === 'shopper') {
@@ -1864,6 +1888,7 @@
           if (admissionText) shopperRows.push({ label: 'Admission', value: escapeHTML(admissionText) });
           shopperRows.push({ label: 'Hours', value: shopperHours ? escapeHTML(shopperHours) : 'TBD' });
           if (parsed.theme) shopperRows.push({ label: 'Theme', value: formatInline(parsed.theme, 'Theme') });
+          if (parsed.venueConfirmed) shopperRows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
           var shopperHTML = '<dl class="detail-list">' + shopperRows.map(function (row) {
             return '<div class="detail-row"><dt>' + escapeHTML(row.label) + '</dt><dd>' + row.value + '</dd></div>';
           }).join('') + '</dl>';
@@ -1896,6 +1921,7 @@
           { label: 'How to apply', value: parsed.apply ? formatInline(parsed.apply, 'How to apply') : 'see the source post' },
           { label: 'Source', value: sourceHTML }
         ];
+        if (parsed.venueConfirmed) rows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
         var html = '<dl class="detail-list">' + rows.map(function (row) {
           return '<div class="detail-row"><dt>' + escapeHTML(row.label) + '</dt><dd>' + row.value + '</dd></div>';
         }).join('') + '</dl>';
@@ -2044,7 +2070,8 @@
           var searchText = [
             event.title, event.location, event.city, event.region,
             event.description, event.fees, event.apply, event.contact,
-            parsed.theme, feeLabel, parsed.tags.join(' '), parsed.vendorTypes.join(' ')
+            parsed.theme, feeLabel, parsed.tags.join(' '), parsed.vendorTypes.join(' '),
+            parsed.venueConfirmed ? 'venue confirmed booking' : ''
           ].join(' ');
           if (currentRole === 'shopper') {
             searchText = [
@@ -2062,6 +2089,7 @@
             metaHTML += '<span>' + calendarIcon + escapeHTML(formatDateRange(event.date, event.endDate)) + '</span>';
           }
           metaHTML += '<span>' + clockIcon + escapeHTML(event.time) + '</span><span>' + pinIcon + escapeHTML(event.location) + '</span>';
+          metaHTML += venueConfirmedChip(parsed);
           if (currentRole === 'shopper') {
             var admissionLabel = parseAdmission(event.description);
             if (admissionLabel) metaHTML += '<span>' + ticketIcon + 'Admission: ' + escapeHTML(admissionLabel) + '</span>';
