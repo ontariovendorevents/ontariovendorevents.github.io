@@ -712,6 +712,22 @@
       text-align: left;
     }
     .directory-foot { color: var(--muted); font-size: .92rem; }
+    /* Scam Check (v49) */
+    .scam-panel { padding: 4px clamp(14px, 2vw, 20px) clamp(14px, 2vw, 18px); }
+    .scam-panel > p { color: var(--muted); max-width: 720px; }
+    .scam-search { width: 100%; max-width: 720px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); margin: 6px 0 12px; }
+    .scam-results { display: grid; gap: 12px; max-width: 860px; }
+    .scam-card { border: 1px solid #d8a7a0; border-left: 6px solid #b3402f; border-radius: 14px; background: #fdf1ee; padding: 16px; }
+    .scam-card h3 { margin: 0 0 4px; color: #7c2718; }
+    .scam-meta { color: #8a4a3d; font-size: .9rem; font-weight: 700; }
+    .scam-avoid { font-weight: 800; margin: 8px 0 4px; }
+    .scam-card p { margin: 6px 0; color: var(--ink); max-width: none; }
+    .scam-nomatch { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 16px; max-width: 860px; }
+    .scam-nomatch h3 { margin: 0 0 6px; }
+    .scam-nomatch ol { margin: 8px 0 0; padding-left: 22px; }
+    .scam-nomatch li { margin: 5px 0; }
+    .scam-browse-head { margin: 18px 0 10px; }
+    .scam-disclaimer { color: var(--muted); font-size: .92rem; max-width: 860px; }
     .rv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 12px 0; }
     .rv-field label { display: block; font-weight: 700; font-size: .92rem; margin-bottom: 5px; }
     .rv-field input, .rv-field select, .rv-field textarea {
@@ -1303,6 +1319,34 @@
       </div>
     </section>
 
+    <section class="signup-band" aria-label="Scam Check">
+      <button class="signup-toggle" id="scam-toggle" type="button" aria-expanded="false" aria-controls="scam-panel">Scam Check — verify before you pay</button>
+      <div class="scam-panel" id="scam-panel" hidden>
+        <p>Before you e-transfer a booth fee, check it. Paste the email, form link, handle, or name you were contacted through — we list only operations verified with evidence. The app carries the same Scam Check, from the same list, so the two agree.</p>
+        <input class="scam-search" id="scam-search" type="search" placeholder="Email, form link, handle, or name…" aria-label="Search Scam Check" />
+        <div class="scam-results" id="scam-results" aria-live="polite"></div>
+        <h3 class="scam-browse-head">Verified list</h3>
+        <div class="scam-results" id="scam-browse"></div>
+        <h3 class="scam-browse-head">Report a suspected scam</h3>
+        <p>Reports are reviewed by Ontario Vendor Events. Nothing is published without verification, your identity is never published, and contact details are optional.</p>
+        <form id="scam-report-form" novalidate>
+          <div class="rv-grid">
+            <div class="rv-field rv-wide"><label for="sc-what">What happened? *</label><textarea id="sc-what" required></textarea></div>
+            <div class="rv-field rv-wide"><label for="sc-identifiers">Identifiers involved * <span class="rv-note">(exact email, form link, handle, or phone number)</span></label><textarea id="sc-identifiers" required></textarea></div>
+            <div class="rv-field"><label for="sc-event">Event name, venue, and date claimed</label><input id="sc-event" type="text" /></div>
+            <div class="rv-field"><label for="sc-money">Money lost <span class="rv-note">(optional)</span></label><select id="sc-money"><option value="">Choose…</option><option value="None">None</option><option value="Under $50">Under $50</option><option value="$50–$100">$50–$100</option><option value="$100–$250">$100–$250</option><option value="Over $250">Over $250</option><option value="Prefer not to say">Prefer not to say</option></select></div>
+            <div class="rv-field rv-wide"><label for="sc-evidence">Evidence <span class="rv-note">(links or description)</span></label><textarea id="sc-evidence"></textarea></div>
+            <div class="rv-field"><label for="sc-contact">Your contact <span class="rv-note">(optional, never published)</span></label><input id="sc-contact" type="text" /></div>
+          </div>
+          <label class="rv-check"><input id="sc-consent" type="checkbox" /> <span>You may contact me about this report</span></label>
+          <button class="btn btn-primary" type="submit">Send report</button>
+          <p class="rv-status" id="sc-status" aria-live="polite"></p>
+        </form>
+        <p class="scam-disclaimer" id="scam-disclaimer"></p>
+        <p class="scam-disclaimer" id="scam-correction"></p>
+      </div>
+    </section>
+
     <section class="organizer-panel" id="organizer-panel" aria-labelledby="organizer-title" hidden>
       <div class="organizer-grid">
         <div>
@@ -1368,6 +1412,7 @@
       <details><summary>Can I review a market I attended?</summary><p>Yes — use “Rate a market you attended” just under the search filters on this page. Vendors and shoppers get their own short form, right on the page. Scores are published as summaries only once a market has a few reviews, and names and emails never appear.</p></details>
       <details><summary>How often is it updated?</summary><p>The page refreshes from the calendar every morning, and new vendor calls are added most days as organizers post them.</p></details>
       <details><summary>What is the organizer directory?</summary><p>A free card for every market organizer we list — their logo, home area, website and socials, and how many markets they have coming up — in the “Organizer directory” band just under the search filters, in every view, and in the app too. Tap a card to see just that organizer's upcoming markets. Organizers join when they submit an event and say yes to being listed; contact emails are never published unless the organizer says so.</p></details>
+      <details><summary>What is Scam Check?</summary><p>Our verified list of fake market operations and impersonations, in the “Scam Check” band just under the search filters, in every view, and in the app too. Paste the email, form link, handle, or name you were contacted through before you pay a booth fee. Every entry is verified with evidence before listing; “not listed” never means legitimate, so a no-match result shows a check-before-you-pay list. Suspected fakes can be reported right in the band — reports are reviewed and nothing is published without verification.</p></details>
       <details><summary>I'm an organizer — how do I get my event listed?</summary><p>Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">event submission form</a> — it's free, and every submission is reviewed before it appears. The form's optional directory section also puts your card in the organizer directory.</p></details>
       <details><summary>Is there an app?</summary><p>Yes — Ontario Vendor Events is now on Google Play for Android: <a href="https://play.google.com/store/apps/details?id=com.ontariovendorevents.app" target="_blank" rel="noopener noreferrer">get the app</a>. It shows the same markets as this page, with saved markets and new-event alerts on your phone. On an iPhone? This page is the same calendar — everything the app shows lives right here, and the Ontario Vendor Events Facebook community has the day-to-day posts.</p></details>
       <details><summary>Can I add this calendar to my home screen?</summary><p>Yes — it behaves like an app once added. On iPhone, open this page in Safari, tap the Share button, then “Add to Home Screen”. On Android, open it in Chrome, tap the ⋮ menu, then “Install app” (or “Add to Home screen”). You'll get an “OVE Events” icon that opens the calendar full-screen, with no browser bars.</p></details>
@@ -1380,7 +1425,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 13, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v48 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 13, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v49 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1401,6 +1446,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v49 — Dec 13, 2026</h3><ul><li>New: Scam Check, just under the organizer directory — before you e-transfer a booth fee, paste the email, form link, handle, or name you were contacted through and check it against our verified list of fake market operations and impersonations. Every entry is verified with evidence before it is listed, with the date it was verified; “not listed” never means safe, so a no-match result carries a check-before-you-pay list. Suspected fakes can be reported right in the band. It shows in every view (Vendor, Shopper and Organizer), and the app gained the same Scam Check in v5.13, from the same list, so the two agree.</li></ul></section>
         <section class="changelog-entry"><h3>v48 — Dec 13, 2026</h3><ul><li>New: the organizer directory, just under the market-review band — a card for every organizer we list, with their logo, home area, website and socials, and how many markets they have coming up, busiest first. Tap a card to filter the list to that organizer's upcoming markets. It shows in every view (Vendor, Shopper and Organizer), and the app gained the same directory in v5.12, from the same organizer list, so the two agree. Organizers join by submitting an event and saying yes to being listed on the form; contact emails are never published unless the organizer says so.</li><li>Organizer matching now also reads “Organizer:” lines buried mid-paragraph in a listing's text, the way the app already did — so “More from this organizer” counts line up between the page and the app.</li></ul></section>
         <section class="changelog-entry"><h3>v47 — Dec 13, 2026</h3><ul><li>“More from this organizer”: when a market's organizer is known and has other markets coming up, its expanded details now carry a “More from …” button that filters the list to that organizer's upcoming events, with a banner to clear back to everything. The app gained the same view in v5.11, from the same organizer list, so the two agree.</li></ul></section>
         <section class="changelog-entry"><h3>v46 — Nov 27, 2026</h3><ul><li>Corrected the directions in the “Can I review a market I attended?” answer: the Rate a market band sits just under the search filters, partway down the page — not near the top.</li></ul></section>
@@ -2270,6 +2316,134 @@
           event.preventDefault();
           openDirectoryOrganizer(Number(cardEl.getAttribute('data-directory-index')));
         }
+      });
+
+      // Scam Check (v49; app v5.13 mirrors this matching exactly):
+      // verified-only registry in scam-check.json, fetched at
+      // runtime so entries update without a page rebuild.
+      var SCAM_DISCLAIMER = 'Scam Check lists operations Ontario Vendor Events has verified with evidence as of the date shown. It is not a complete list of scams, and absence from the list does not mean an organizer is legitimate. Always confirm with the venue and pay through official channels.';
+      var SCAM_CHECKLIST = [
+        'Confirm with the venue directly that the event is booked there.',
+        "Apply and pay only through the organizer's official website or known channels — not a link from a DM or comment.",
+        'Be wary of e-transfer-only payment to a personal email, pressure deadlines, and fees far below comparable markets.',
+        'Search the organizer\'s name plus "scam" and ask in vendor groups before paying.',
+        'If it smells off, report it below — reports are reviewed and nothing is published without verification.'
+      ];
+      function scamNormalize(text) {
+        var out = String(text || '').trim().toLowerCase();
+        if (out.indexOf('https://') === 0) out = out.slice(8);
+        if (out.indexOf('http://') === 0) out = out.slice(7);
+        if (out.indexOf('www.') === 0) out = out.slice(4);
+        return out.trim().replace(/\/+$/, '');
+      }
+      function scamCompact(text) {
+        return scamNormalize(text).replace(/[^a-z0-9]/g, '');
+      }
+      function scamMatches(entry, query) {
+        var q = scamCompact(query);
+        if (q.length < 5) return false;
+        var ids = (entry.identifiers || []).map(scamCompact);
+        for (var i = 0; i < ids.length; i++) {
+          if (ids[i].indexOf(q) !== -1 || q.indexOf(ids[i]) !== -1) return true;
+        }
+        if (scamCompact(entry.title).indexOf(q) !== -1) return true;
+        var words = scamNormalize(query).split(/[^a-z0-9]+/).filter(function (w) {
+          return w.length >= 4;
+        });
+        if (!words.length) return false;
+        var haystack = scamCompact(entry.title + ' ' + (entry.identifiers || []).join(' '));
+        return words.every(function (w) { return haystack.indexOf(w) !== -1; });
+      }
+      function scamCardHTML(entry) {
+        var meta = [entry.type,
+          entry.verifiedDate ? 'Verified ' + entry.verifiedDate : '',
+          entry.status === 'Archived' ? 'Archived' : ''
+        ].filter(Boolean).join(' · ');
+        return '<article class="scam-card"><h3>' + escapeHTML(entry.title) + '</h3>' +
+          (meta ? '<div class="scam-meta">' + escapeHTML(meta) + '</div>' : '') +
+          ((entry.identifiers || []).length
+            ? '<p class="scam-avoid">Avoid: ' + escapeHTML(entry.identifiers.join(', ')) + '</p>' : '') +
+          (entry.verifiedSummary ? '<p>' + escapeHTML(entry.verifiedSummary) + '</p>' : '') +
+          (entry.realChannel ? '<p><strong>Real channel:</strong> ' + escapeHTML(entry.realChannel) + '</p>' : '') +
+          '</article>';
+      }
+      var scamEntries = [];
+      var scamToggle = document.getElementById('scam-toggle');
+      scamToggle.addEventListener('click', function () {
+        var panel = document.getElementById('scam-panel');
+        var willOpen = panel.hidden;
+        panel.hidden = !willOpen;
+        scamToggle.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      });
+      document.getElementById('scam-disclaimer').textContent = SCAM_DISCLAIMER;
+      fetch('scam-check.json', { cache: 'no-cache' })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          scamEntries = (data.entries || []).slice().sort(function (a, b) {
+            return String(b.verifiedDate || '').localeCompare(String(a.verifiedDate || '')) ||
+              String(a.title).localeCompare(String(b.title));
+          });
+          document.getElementById('scam-browse').innerHTML =
+            scamEntries.map(scamCardHTML).join('');
+          if (data.correctionContact) {
+            document.getElementById('scam-correction').textContent =
+              'Believe an entry is wrong or out of date? Contact Ontario Vendor Events at ' +
+              data.correctionContact + '.';
+          }
+        })
+        .catch(function () {
+          document.getElementById('scam-browse').innerHTML =
+            '<p>The verified list could not be loaded. Please refresh the page.</p>';
+        });
+      document.getElementById('scam-search').addEventListener('input', function (event) {
+        var query = event.target.value;
+        var box = document.getElementById('scam-results');
+        if (!query.trim()) { box.innerHTML = ''; return; }
+        var hits = scamEntries.filter(function (entry) {
+          return scamMatches(entry, query);
+        });
+        box.innerHTML = hits.length
+          ? '<h3 class="scam-browse-head">Verified match' + (hits.length > 1 ? 'es' : '') + '</h3>' +
+            hits.map(scamCardHTML).join('')
+          : '<div class="scam-nomatch"><h3>Not in our verified list</h3>' +
+            "<p>That doesn't mean it's legitimate — new operations appear faster than any list. Before you pay:</p><ol>" +
+            SCAM_CHECKLIST.map(function (step) {
+              return '<li>' + escapeHTML(step) + '</li>';
+            }).join('') + '</ol></div>';
+      });
+      document.getElementById('scam-report-form').addEventListener('submit', function (event) {
+        event.preventDefault();
+        var status = document.getElementById('sc-status');
+        var what = document.getElementById('sc-what').value.trim();
+        var identifiers = document.getElementById('sc-identifiers').value.trim();
+        if (!what || !identifiers) {
+          status.textContent = 'Please fill in what happened and the identifiers involved.';
+          return;
+        }
+        var params = new URLSearchParams();
+        params.append('entry.73539513', what);
+        params.append('entry.631429344', identifiers);
+        var claimed = document.getElementById('sc-event').value.trim();
+        if (claimed) params.append('entry.548360202', claimed);
+        var evidence = document.getElementById('sc-evidence').value.trim();
+        if (evidence) params.append('entry.127944298', evidence);
+        var money = document.getElementById('sc-money').value;
+        if (money) params.append('entry.788595208', money);
+        var contact = document.getElementById('sc-contact').value.trim();
+        if (contact) params.append('entry.1827811485', contact);
+        if (document.getElementById('sc-consent').checked) {
+          params.append('entry.520346924', 'You may contact me about this report');
+        }
+        status.textContent = 'Sending…';
+        fetch('https://docs.google.com/forms/d/e/1FAIpQLSd94kwNJ9DKwW2xdM-oWxB02U87qGEP3HP-3L-NLiUvGKrFiQ/formResponse',
+          { method: 'POST', mode: 'no-cors', body: params })
+          .then(function () {
+            document.getElementById('scam-report-form').reset();
+            status.textContent = 'Thank you — your report was sent. It will be reviewed; an entry is published only after verification with evidence.';
+          })
+          .catch(function () {
+            status.textContent = "That didn't send — check your connection and try again. Your answers are still here.";
+          });
       });
 
       list.addEventListener('click', function (event) {
