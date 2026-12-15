@@ -860,18 +860,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Snowflake Market & Eats",
-  "date": "2027-01-16",
-  "endDate": "2027-01-17",
-  "time": "10 a.m.–6 p.m.",
-  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
-  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Toronto Dark Arts Market: Winter Bookish Market",
   "date": "2027-01-16",
   "time": "11 a.m.–5 p.m.",
@@ -991,18 +979,6 @@ window.EVENTS_REFRESH = [
   "region": "Ottawa",
   "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/\nFee: $220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Snowflake Market & Eats",
-  "date": "2027-01-23",
-  "endDate": "2027-01-24",
-  "time": "10 a.m.–6 p.m.",
-  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
-  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1194,18 +1170,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Snowflake Market & Eats",
-  "date": "2027-02-06",
-  "endDate": "2027-02-07",
-  "time": "10 a.m.–6 p.m.",
-  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
-  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Pokemon and other TCG Market",
   "date": "2027-02-07",
   "time": "11 a.m.–5 p.m.",
@@ -1302,18 +1266,6 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Snowflake Market & Eats",
-  "date": "2027-02-13",
-  "endDate": "2027-02-14",
-  "time": "10 a.m.–6 p.m.",
-  "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
-  "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
