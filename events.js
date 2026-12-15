@@ -2008,6 +2008,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Toronto Knife Show 2027",
+  "date": "2027-04-17",
+  "time": "9:00 AM - 4:00 PM",
+  "location": "Luxe Convention Centre, 5787 Hurontario St, Mississauga, ON L5R 4B4",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "The Toronto Knife Show brings together knife makers, bladesmiths, collectors, enthusiasts, suppliers and craftspeople for a full day dedicated to knives and the people who make them.\n\nDiscover handcrafted knives, meet the makers behind them, browse tools and materials, and connect with a community that shares an appreciation for the craft.\n\nThe focus of the show is knives and knifemakers, with a limited number of complementary artists and craftspeople. Vendor fee includes 6ft table, 2 lunches, 2 chairs per table (additional chairs available upon request), table covering and skirt, name tags, buyer's draw cards, sponsor gifts and show fee receipt. Annual Spring Show.\nOrganizer: Toronto Knife Show\nFee: $300\nHours: 9:00 AM - 4:00 PM\nHow to apply: https://torontoknifeshow.ca\nContact: torontoknifeshow@gmail.com\nPayment: E-transfer to torontoknifeshow@gmail.com after submission is accepted.\nVendors expected: 700-1000\nVendor types: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Accessories, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Honey & Maple Products, Pet Products — Pet Accessories\nTags: Handmade, Custom, Knives, Culinary, Sportsman\nSource: https://torontoknifeshow.ca",
+  "fees": "$300",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FanCon Niagara",
   "date": "2027-04-24",
   "time": "10 a.m.–4 p.m.",
