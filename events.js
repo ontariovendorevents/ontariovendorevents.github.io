@@ -204,7 +204,7 @@ window.EVENTS_REFRESH = [
   "location": "Restoration Ranch, 2130 Shirley Rd, Port Perry, ON",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Second Night Market at the Ranch is a second evening vendor market at Restoration Ranch in Port Perry, announced after the first night market drew continued shopper turnout. The market raises funds for Northern Connections Dog Rescue, and vendors donate a door prize. Vendor spaces are set for a 6 ft table in the ranch loft (stair access only, and the loft is not heated), and vendors bring their own table and chairs.\nListing type: Vendor call\nHours: Friday 5:30 PM - 9:00 PM\nHow-to-apply: Vendor application form linked in the source post\nOrganizer: Port Perry Social Co\nSource: https://facebook.com/groups/1746193395565570/permalink/3563784087139816/",
+  "description": "Also billed as \"Home for the Holidays: Christmas Market\". Second Night Market at the Ranch is a second evening vendor market at Restoration Ranch in Port Perry, announced after the first night market drew continued shopper turnout. The market raises funds for Northern Connections Dog Rescue, and vendors donate a door prize. Vendor spaces are set for a 6 ft table in the ranch loft (stair access only, and the loft is not heated), and vendors bring their own table and chairs.\nListing type: Vendor call\nHours: Friday 5:30 PM - 9:00 PM\nHow-to-apply: Vendor application form linked in the source post\nOrganizer: Port Perry Social Co\nSource: https://facebook.com/groups/1746193395565570/permalink/3563784087139816/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -340,6 +340,18 @@ window.EVENTS_REFRESH = [
   "city": "London",
   "region": "London & Area",
   "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Last Minute Holiday Market",
+  "date": "2026-12-19",
+  "endDate": "2026-12-20",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Revival Art Store and Gallery, 1165 Cannon Street East, Hamilton, ON",
+  "city": "Hamilton",
+  "region": "Hamilton",
+  "description": "Last-minute holiday pop-up market in Hamilton with handmade crafts and gifts, holiday decor, fashion and accessories, and food and treats. Free admission. Note: the organizer's event listing said vendor spaces were full — verify any vendor call directly with the organizer before paying anyone.\nListing type: Vendor call\nOrganizer: Handmade Hamilton\nTheme: Christmas / holiday season\nHours: 11:00 AM - 4:00 PM daily\nAdmission: Free\nSource: https://facebook.com/groups/970891068753301/permalink/1031781022664305/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -871,6 +883,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Frosted Finds Market",
+  "date": "2027-01-17",
+  "time": "10 a.m.–2 p.m.",
+  "location": "East Ferris Community Centre, 1267 Village Road, Astorville, ON",
+  "city": "Astorville",
+  "region": "Rest of Ontario",
+  "description": "January vendor market in Astorville by The Nameless Brand Inc. at the East Ferris Community Centre.\nListing type: Vendor call\nOrganizer: The Nameless Brand Inc.\nTheme: Winter\nHours: 10:00 AM - 2:00 PM\nHow-to-apply: https://forms.gle/C4p35Qze9gzp2DhH9\nContact: thenamelessbrandinc@gmail.com\nSource: https://facebook.com/groups/1684141845747864/permalink/2459501188211922/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Frost Market (St. Clair SRC)",
   "date": "2027-01-19",
   "time": "10 a.m.–3 p.m.",
@@ -1224,6 +1247,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Eastern Ontario Craft & Gift Valentine Market",
+  "date": "2027-02-13",
+  "time": "Time not listed",
+  "location": "Walter Baker Sports Centre, 100 Malvern Drive, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Valentine Market by Eastern Ontario Craft & Gift Market at Walter Baker Sports Centre. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1790,6 +1824,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eastern Ontario Craft & Gift Easter Market",
+  "date": "2027-03-20",
+  "time": "Time not listed",
+  "location": "Parkway Church, 7275 Parkway Road, Greely, ON",
+  "city": "Greely",
+  "region": "Ottawa",
+  "description": "Easter Market by Eastern Ontario Craft & Gift Market at Parkway Church. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Hop Into Spring Market",
   "date": "2027-03-20",
   "time": "9 a.m.–3 p.m.",
@@ -1845,6 +1890,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eastern Ontario Craft & Gift Easter Market",
+  "date": "2027-03-27",
+  "time": "Time not listed",
+  "location": "NGMC (North Grenville Municipal Centre), 285 County Rd 44, Kemptville, ON",
+  "city": "Kemptville",
+  "region": "Rest of Ontario",
+  "description": "Easter Market by Eastern Ontario Craft & Gift Market at NGMC (North Grenville Municipal Centre). Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-03-27",
   "time": "9 a.m.–1 p.m.",
@@ -1875,6 +1931,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 9 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Easter weekend edition of the Winona Gardens winter market series (the weekly Saturday run, Jan 23 – Mar 20, runs 10 AM – 3 PM)\nListing type: Vendor call\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Eastern Ontario Craft & Gift Market",
+  "date": "2027-04-03",
+  "time": "Time not listed",
+  "location": "Nepean Sportsplex, 1701 Woodroffe Ave, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Market by Eastern Ontario Craft & Gift Market at Nepean Sportsplex. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2130,6 +2197,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Eastern Ontario Craft & Gift Mother's Day Market",
+  "date": "2027-05-08",
+  "time": "Time not listed",
+  "location": "Parkway Church, 7275 Parkway Road, Greely, ON",
+  "city": "Greely",
+  "region": "Ottawa",
+  "description": "Mother's Day Market by Eastern Ontario Craft & Gift Market at Parkway Church. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2953,6 +3031,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eastern Ontario Craft & Gift Thanksgiving Market",
+  "date": "2027-10-09",
+  "time": "Time not listed",
+  "location": "Parkway Church, 7275 Parkway Road, Greely, ON",
+  "city": "Greely",
+  "region": "Ottawa",
+  "description": "Thanksgiving Market by Eastern Ontario Craft & Gift Market at Parkway Church. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-10-16",
   "time": "9 a.m.–3 p.m.",
@@ -2998,6 +3087,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eastern Ontario Craft & Gift Christmas Market",
+  "date": "2027-11-13",
+  "time": "Time not listed",
+  "location": "Walter Baker Sports Centre, 100 Malvern Drive, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Christmas Market by Eastern Ontario Craft & Gift Market at Walter Baker Sports Centre. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Whiskey & Walnut Holiday Artisan Market",
   "date": "2027-11-13",
   "time": "Time not listed",
@@ -3020,6 +3120,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eastern Ontario Craft & Gift Christmas Market",
+  "date": "2027-11-20",
+  "time": "Time not listed",
+  "location": "NGMC (North Grenville Municipal Centre), 285 County Rd 44, Kemptville, ON",
+  "city": "Kemptville",
+  "region": "Rest of Ontario",
+  "description": "Christmas Market by Eastern Ontario Craft & Gift Market at NGMC (North Grenville Municipal Centre). Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Holly Jolly Market",
   "date": "2027-11-20",
   "time": "10 a.m.–4 p.m.",
@@ -3039,6 +3150,28 @@ window.EVENTS_REFRESH = [
   "city": "Sudbury",
   "region": "Rest of Ontario",
   "description": "Christmas Craft Show (Foire artisanale de Noel) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday-Sunday, November 20-21, 2027. Hours and vendor fee not published in the post.\nListing type: Vendor call\nTheme: Christmas craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Eastern Ontario Craft & Gift Christmas Market",
+  "date": "2027-11-27",
+  "time": "Time not listed",
+  "location": "Manotick Legion, Manotick, ON",
+  "city": "Manotick",
+  "region": "Ottawa",
+  "description": "Christmas Market by Eastern Ontario Craft & Gift Market at Manotick Legion. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Eastern Ontario Craft & Gift Christmas Market",
+  "date": "2027-12-04",
+  "time": "Time not listed",
+  "location": "Nepean Sportsplex, 1701 Woodroffe Ave, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Christmas Market by Eastern Ontario Craft & Gift Market at Nepean Sportsplex. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3087,6 +3220,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eastern Ontario Craft & Gift Christmas Market",
+  "date": "2027-12-11",
+  "time": "Time not listed",
+  "location": "NGMC (North Grenville Municipal Centre), 285 County Rd 44, Kemptville, ON",
+  "city": "Kemptville",
+  "region": "Rest of Ontario",
+  "description": "Christmas Market by Eastern Ontario Craft & Gift Market at NGMC (North Grenville Municipal Centre). Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Costa Crafted Events: Christmas Market (Cobourg)",
   "date": "2027-12-18",
   "time": "10 a.m.–4 p.m.",
@@ -3095,6 +3239,17 @@ window.EVENTS_REFRESH = [
   "region": "Northumberland",
   "description": "Holiday vendor market by Costa Crafted Events. Venue and hours not yet published — see application form. Vendor fee not published. How to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform. Organizer: Costa Crafted Events — Canadian Choice Award 2026, Event Coordinator (Quinte West). Source: organizer vendor application form.",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Eastern Ontario Craft & Gift Christmas Market",
+  "date": "2027-12-18",
+  "time": "Time not listed",
+  "location": "Walter Baker Sports Centre, 100 Malvern Drive, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Christmas Market by Eastern Ontario Craft & Gift Market at Walter Baker Sports Centre. Part of the organizer's 2027 market series — vendor booking open, filling quickly per the organizer.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
