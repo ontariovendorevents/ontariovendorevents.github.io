@@ -893,6 +893,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "4th Annual Winter Market — Robert Plante Greenhouses",
+  "date": "2027-01-23",
+  "endDate": "2027-01-24",
+  "time": "9 a.m.–4 p.m.",
+  "location": "Robert Plante Greenhouses, 4228 Navan Rd, Navan, ON K4B 1H9",
+  "city": "Navan",
+  "region": "Ottawa",
+  "description": "4th Annual Winter Market at Robert Plante Greenhouses in Navan — indoor market inside the heated greenhouses, approximately 150 local vendors (organizer figure). Vendor applications open until December 21, 2026; acceptance notifications by January 4, 2027.\n⚠️ Beware copycat invites: applications are NOT taken via info.robertplantegreenhouses@gmail.com. Apply only through the form linked from robertplantegreenhouses.com/markets.\nListing type: Vendor call\nOrganizer: Robert Plante Greenhouses\nFee: $95+HST/day\nHours: 9:00 AM - 4:00 PM daily\nHow to apply: https://form.jotform.com/263333442168254\nContact: info@robertplantegreenhouses.com\nSource: https://www.robertplantegreenhouses.com/markets",
+  "fees": "$95+HST/day",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-01-23",
   "time": "Time not listed",
