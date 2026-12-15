@@ -60,18 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Christkindl Market",
-  "date": "2026-12-10",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Kitchener City Hall, 200 King Street West, Kitchener, ON",
-  "city": "Kitchener",
-  "region": "Waterloo Region",
-  "description": "The 30th annual Christkindl Market — Kitchener's German-inspired Christmas market with 90+ local vendors selling handcrafted gifts, décor and food at Kitchener City Hall and Carl Zehr Square.\nHours: Thu 4:00 PM – 9:00 PM; Fri 10:00 AM – 9:00 PM; Sat 10:00 AM – 11:00 PM; Sun 10:00 AM – 4:00 PM\nAdmission: Free (some Entertainment Series events are ticketed)\nAttractions: opening ceremonies and tree lighting Thu Dec 3 at 6:00 PM, Musik Haus Tent concerts, pancake breakfast and brunch with Santa, skating performances, free community performances daily\nNote: Mon Dec 7 – Wed Dec 9 are entertainment-only evenings (no market shopping)\nNote: vendor applications through the City of Kitchener (kitchener.ca); vendor fee not published. The City warns official contact is only via kitchener.ca — beware scam vendor offers\nSource: https://www.kitchener.ca/arts-culture-and-events/events/christkindl-market/visit-christkindl-market/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Grateful Market Christmas Market",
   "date": "2026-12-10",
   "endDate": "2026-12-23",
@@ -105,125 +93,6 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "WINTERISTA Christmas Market & Fair returns for its 2nd year at Motorista Studio in Toronto, presented by The Grateful Market in partnership with Motorista Studio. A 14-day Christmas market and fair running daily Thu Dec 10 - Wed Dec 23, 2026, with 50 vendors daily, entertainment and holiday experiences. Vendor booths are approximately 8 x 6 ft (about 45 sq ft); vendors bring their own 6 ft table, chairs and display equipment. Free vendor and attendee parking. Power is available with reservation and premium booth bookings. Multi-day vendors can leave items overnight when staying consecutive days. Organizer flyer lists 2 PM-midnight; registration page lists market hours 2-10 PM.\nListing type: Vendor call\nHours: 2:00 PM - 12:00 AM daily\nTheme: Christmas\nAdmission: Free (family-friendly public event)\nAttractions: Entertainment and holiday experiences\nVendor types wanted: Local makers, creators and small businesses\nHow-to-apply: https://www.eventbrite.com/e/winterista-2026-christmas-market-fair-vendor-registration-tickets-2004249468112 (also winterista.ca)\nOrganizer: The Grateful Market, in partnership with Motorista Studio\nSource: https://www.eventbrite.com/e/winterista-2026-christmas-market-fair-vendor-registration-tickets-2004249468112",
   "fees": "$75 per day (early-bird rate)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Friday Harbour Holiday Market",
-  "date": "2026-12-11",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "The Promenade, Friday Harbour Resort, 3999 Friday Drive, Innisfil, ON",
-  "city": "Innisfil",
-  "region": "Simcoe County",
-  "description": "Friday Harbour Resort's Holiday Market — a Vendor Village of local makers in chalet-style cabins along the Promenade.\nHours: Fri 5:00 PM – 8:00 PM; Sat 12:00 PM – 8:00 PM; Sun 12:00 PM – 6:00 PM\nAdmission: Free (complimentary admission and parking)\nAttractions: 40-foot Christmas tree (lighting Sat Nov 28 at 5:00 PM with fireworks), Santa's Workshop and meet Santa & the Elves, roaming carolers and elves, Frosty's Food Cabin & Rudolph's Lounge, warming lounges, Holiday Toy Drive through Dec 20\nNote: the resort's 'Join the Holiday Market' call seeks makers and small brands for 2026; vendor fee not published\nHow-to-apply: https://www.fridayharbour.com/events\nSource: https://www.fridayharbour.com/events",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holly Jolly Holiday Market",
-  "date": "2026-12-11",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Covent Garden Market, 130 King Street, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "London's Holly Jolly Holiday Market at Covent Garden Market — artisan vendors on Rotary Square outdoors and the upstairs mezzanine.\nHours: Fri 4:00 PM – 10:00 PM; Sat 10:00 AM – 9:00 PM; Sun 10:00 AM – 5:00 PM\nAdmission: not stated\nAttractions: horse-drawn carriage rides, photos with Santa, carousel, Ferris wheel, live music, kids' crafts\nNote: vendor fee not published\nSource: https://www.londontourism.ca/events/holly-jolly-holiday-market",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ottawa Christmas Market",
-  "date": "2026-12-11",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Aberdeen Plaza, Lansdowne Park, 1000 Exhibition Way, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Ottawa's big outdoor Christmas market — 60+ local vendors in wooden chalets at Aberdeen Plaza, Lansdowne Park.\nHours: Fri 5:00 PM – 10:00 PM; Sat 10:00 AM – 10:00 PM; Sun 10:00 AM – 8:00 PM\nAdmission: not stated\nAttractions: Twinkle Tunnel light walk, skating rink, Santa's Village, Blitzen's Bar, fire pits, live entertainment on two stages\nNote: vendor fee and application details not published on the organizer's site\nSource: https://ottawachristmasmarket.com/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Stone Road Mall Christmas Market",
-  "date": "2026-12-11",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Stone Road Mall, Guelph, ON",
-  "city": "Guelph",
-  "region": "Rest of Ontario",
-  "description": "Christmas market inside Stone Road Mall in Guelph, held over four weekends of the season (Nov 27–29, Dec 4–6, Dec 11–13 and Dec 18–20). Vendor tables are booked by the day.\nTheme: Christmas\nDates: Fri Dec 11 – Sun Dec 13, 2026\nHours: Not stated\nAdmission: Not stated\nSource: https://facebook.com/groups/609827307950034/permalink/1462449326021157/",
-  "fees": "$125/day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "The Merry Market at 100 Kellogg Lane",
-  "date": "2026-12-11",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "100 Kellogg Lane, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "The Merry Market at 100 Kellogg Lane (The Factory) — London's big indoor holiday market, in its 7th year.\nHours: Fri & Sat 11:00 AM – 9:00 PM; Sun 11:00 AM – 6:00 PM\nAdmission: Free\nAttractions: the 35-ft Kellogg tree with surprise tree-lighting performances, elaborate photo ops, live performances, the Prosecco Pit\nNote: vendor fee not published\nSource: https://100kellogglane.com/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Caribbean Christmas Village Vendor Market",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "11 a.m.–12 a.m.",
-  "location": "LunaXera, 161 Bartley Drive, Toronto, ON M4A 1E6",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "The Caribbean Christmas Village Vendor Market brings Caribbean culture and holiday cheer together in one indoor market, with festive crafts, authentic foods and unique gifts, plus a live DJ, parang music, dancing and giveaways. Vendor setup runs 9:15-10:45 AM, and the vendor rate includes a 4 ft table and 2 chairs. Vendor spots are first-come, first-served; jewelry and skincare categories are full.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 12-13, 2026)\nTheme: Christmas / holiday season\nAdmission: Donation of a non-perishable food item, toiletries, and/or an unwrapped toy or gift for a child 17 and under\nAttractions: Live DJ, parang music, dancing, kids craft table, giveaways, free parking\nHow-to-apply: Register through the vendor registration form: https://www.jotform.com/form/262714044392051 - vendor payments are made by e-transfer to the organizer (address in the source post)\nOrganizer: Diva Squared\nSource: https://www.eventbrite.ca/e/caribbean-christmas-village-vendor-market-tickets-2005322791451",
-  "fees": "$80/day or $150/both days (includes 4 ft table + 2 chairs); youth entrepreneurs $50/day or $90/both days",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas in Burlington Craft Show",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Burlington Centre, 777 Guelph Line, Burlington, ON L7R 3N2",
-  "city": "Burlington",
-  "region": "Halton Region",
-  "description": "Christmas artisan market from Rose Event at Burlington Centre, with unique gifts, handmade and artisan products, holiday decor and local vendors. Limited vendor spaces available; all vendors provide their own tables and chairs.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 6:00 PM\nVendor types wanted: local artisans, small businesses and creative entrepreneurs\nHow-to-apply: message the organizer or email — details in the source post\nSource: https://facebook.com/groups/torontovbnetwork/permalink/29071143459186048/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Thamesford Festive Market",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "Time not listed",
-  "location": "85 Middleton St, Thamesford, ON",
-  "city": "Thamesford",
-  "region": "Rest of Ontario",
-  "description": "Festive market from Scotty's Edge Markets in Thamesford. Santa will be there on Saturday from 10:00 AM to 2:00 PM. The vendor fee is per date; table and chairs included.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Christmas\nAttractions: Santa (Saturday 10:00 AM - 2:00 PM)\nHow-to-apply: Message the organizer via the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1614304559996958/",
-  "fees": "$75",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "The Lodge on Queen Holiday Markets",
-  "date": "2026-12-12",
-  "endDate": "2026-12-13",
-  "time": "11 a.m.–12 a.m.",
-  "location": "The Lodge on Queen, 251 Queen Street West, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "The Lodge on Queen Holiday Markets run over two December weekends at The Lodge on Queen in downtown Toronto. The markets are looking for artists, makers and local businesses; single-day and full-weekend bookings are available, and the rate includes a 6-ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM and Sunday 11:00 AM - 5:00 PM (Dec 12-13, 2026)\nTheme: Holiday\nVendor types wanted: Artists, makers, local businesses\nHow-to-apply: Email the organizer (address in the source post) with your business name, what you sell and your preferred dates\nOrganizer: The Lodge on Queen\nSource: https://facebook.com/groups/1775291079447920/permalink/4519168975060103/",
-  "fees": "$100/day or $175/weekend + taxes (includes 6-ft table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Clarington Farmer's Market",
-  "date": "2026-12-13",
-  "time": "Time not listed",
-  "location": "Newcastle Memorial Arena, 103 Caroline St W, Newcastle, ON L1B 1H1",
-  "city": "Newcastle",
-  "region": "Durham Region",
-  "description": "Clarington Farmers' Market — Christmas Event, Sunday, December 13, 2026. Vendor applications now being accepted (announced Sept 22). To apply: see the source post link for how to apply. Hours, venue and vendor fee not stated publicly. Note: market is for primary producers — bakers, carvers, farmers, etc.; MLM/resale products not eligible (per page admin).\nSource: organizer\\'s Facebook post",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -347,7 +216,7 @@ window.EVENTS_REFRESH = [
   "location": "Stone Road Mall, Guelph, ON",
   "city": "Guelph",
   "region": "Rest of Ontario",
-  "description": "Christmas market inside Stone Road Mall in Guelph, held over four weekends of the season (Nov 27–29, Dec 4–6, Dec 11–13 and Dec 18–20). Vendor tables are booked by the day.\nTheme: Christmas\nDates: Fri Dec 18 – Sun Dec 20, 2026\nHours: Not stated\nAdmission: Not stated\nSource: https://facebook.com/groups/609827307950034/permalink/1462449326021157/",
+  "description": "Christmas market inside Stone Road Mall in Guelph, held over four weekends of the season (Nov 27–29, Dec 4–6, Dec 11–13 and Dec 18–20). Vendor tables are booked by the day.\nTheme: Christmas\nDates: Fri Dec 18 – Sun Dec 20, 2026\nHours: Not stated\nAdmission: Not stated\nSource: https://facebook.com/groups/609827307950034/permalink/1462449326021157/\nFee: $125/day",
   "fees": "$125/day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -537,7 +406,7 @@ window.EVENTS_REFRESH = [
   "location": "247 Yonge Street, Toronto, ON",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "The OctoZone Christmas Market runs for two days inside a large indoor arcade venue at Yonge & Dundas in downtown Toronto, steps from the Eaton Centre. The market is looking for artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers and small businesses; single-day and full-weekend bookings are available and spaces are limited.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 12:00 AM and Sunday 11:00 AM - 12:00 AM (Dec 19-20, 2026)\nTheme: Christmas\nVendor types wanted: Artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers, small businesses\nHow-to-apply: Apply through the organizer's online form: https://forms.gle/UiJCuNUpCxo1HJGF7\nOrganizer: OctoZone\nSource: https://facebook.com/groups/524928052267953/permalink/1623926282368119/",
+  "description": "The OctoZone Christmas Market runs for two days inside a large indoor arcade venue at Yonge & Dundas in downtown Toronto, steps from the Eaton Centre. The market is looking for artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers and small businesses; single-day and full-weekend bookings are available and spaces are limited.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 12:00 AM and Sunday 11:00 AM - 12:00 AM (Dec 19-20, 2026)\nTheme: Christmas\nVendor types wanted: Artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers, small businesses\nHow-to-apply: Apply through the organizer's online form: https://forms.gle/UiJCuNUpCxo1HJGF7\nOrganizer: OctoZone\nSource: https://facebook.com/groups/524928052267953/permalink/1623926282368119/\nFee: $70/day regular ($120 both days); $100/day corner ($180 both days); $150/day entrance ($260 both days)",
   "fees": "$70/day regular ($120 both days); $100/day corner ($180 both days); $150/day entrance ($260 both days)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -570,7 +439,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -683,7 +552,7 @@ window.EVENTS_REFRESH = [
   "location": "Ancaster Fairgrounds, 630 Trinity Road South, Ancaster, ON",
   "city": "Ancaster",
   "region": "Hamilton",
-  "description": "5th annual holiday festival vendor call from This Great City Business Network — local businesses, artisans, makers, food vendors and retailers, free admission for shoppers, family event at the Ancaster Fairgrounds. Vendor fee: not published — contact organizer. How to apply: vendor application at https:///christmasfest-2026-vendor-application/ (organizer states: WE DO NOT DO E-TRANSFER). Organizer: This Great City Business Network.\nHours: 11:00 AM – 4:30 PM\nAdmission: Free\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28102412052763289/",
+  "description": "5th annual holiday festival vendor call from This Great City Business Network — local businesses, artisans, makers, food vendors and retailers, free admission for shoppers, family event at the Ancaster Fairgrounds. Vendor fee: not published — contact organizer. How to apply: vendor application at https://www.thisgreatcity.ca/christmasfest-2026-vendor-application/ (organizer states: WE DO NOT DO E-TRANSFER). Organizer: This Great City Business Network.\nHours: 11:00 AM – 4:30 PM\nAdmission: Free\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28102412052763289/",
   "fees": "Not published — contact organizer",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -805,7 +674,7 @@ window.EVENTS_REFRESH = [
   "location": "STACKT Market, 28 Bathurst Street, Toronto, ON M5V 0C6",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26",
+  "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26\nFee: $250 (6x4 space only, table not included; admin fees extra)",
   "fees": "$250 (6x4 space only, table not included; admin fees extra)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -851,7 +720,7 @@ window.EVENTS_REFRESH = [
   "location": "Journey Centre of Grey, Owen Sound, ON",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "New Years, New Cheers is a winter market in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Shoppers can browse local vendors and find a little something for themselves after all the holiday shopping.\nListing type: Vendor call\nHours: Saturday 12:00 PM - 5:00 PM\nTheme: Winter market\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/artsandcraftsvendors/permalink/29416247004709952/",
+  "description": "New Years, New Cheers is a winter market in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Shoppers can browse local vendors and find a little something for themselves after all the holiday shopping.\nListing type: Vendor call\nHours: Saturday 12:00 PM - 5:00 PM\nTheme: Winter market\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/artsandcraftsvendors/permalink/29416247004709952/\nFee: $50",
   "fees": "$50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -862,7 +731,7 @@ window.EVENTS_REFRESH = [
   "location": "Peterborough Lions Club Community Centre, 347 Burnham St, Peterborough, ON",
   "city": "Peterborough",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "description": "Valentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nFee: $55 per table (additional table $15, 2 chairs included)",
   "fees": "$55 per table (additional table $15, 2 chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -873,7 +742,7 @@ window.EVENTS_REFRESH = [
   "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
   "city": "Newmarket",
   "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
   "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -896,7 +765,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
   "city": "Markham",
   "region": "York Region",
-  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 9-10, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 9-10, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/\nFee: $65/$75/$85 booths; food trucks $100",
   "fees": "$65/$75/$85 booths; food trucks $100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -929,7 +798,7 @@ window.EVENTS_REFRESH = [
   "location": "88 Alma St, Norwood, ON",
   "city": "Norwood",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nFee: $45 per table (additional table $15, chairs included)",
   "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -940,7 +809,7 @@ window.EVENTS_REFRESH = [
   "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
   "city": "Newmarket",
   "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
   "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -963,7 +832,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
   "city": "Markham",
   "region": "York Region",
-  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 16-17, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 16-17, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/\nFee: $65/$75/$85 booths; food trucks $100",
   "fees": "$65/$75/$85 booths; food trucks $100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -986,7 +855,7 @@ window.EVENTS_REFRESH = [
   "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -997,7 +866,7 @@ window.EVENTS_REFRESH = [
   "location": "Ground Control, 1279 Queen Street West, Toronto, ON",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "Winter Bookish Market from the Toronto Dark Arts Market — 35+ authors, writers and publishers, plus makers of zines, graphic novels and magazines and other artisans, with a focus on books and literature and weird, creepy, spooky and alternative wares.\nAdmission: Free\nHow to apply: through the organizer website only (link in source post) — application deadline Tue Nov 17, 2026, 1:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1601368924623855/",
+  "description": "Winter Bookish Market from the Toronto Dark Arts Market — 35+ authors, writers and publishers, plus makers of zines, graphic novels and magazines and other artisans, with a focus on books and literature and weird, creepy, spooky and alternative wares.\nAdmission: Free\nHow to apply: through the organizer website only (link in source post) — application deadline Tue Nov 17, 2026, 1:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1601368924623855/\nFee: $40 - $200 depending on size",
   "fees": "$40 - $200 depending on size",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1008,7 +877,7 @@ window.EVENTS_REFRESH = [
   "location": "St. Clair College - Main Building, 2000 Talbot Rd, Windsor, ON N9A 6S4",
   "city": "Windsor",
   "region": "Windsor-Essex",
-  "description": "Indoor winter market at St. Clair College in Windsor, run by the St. Clair Student Representative Council and aimed at small businesses college students would love.\nListing type: Vendor market\nTheme: Winter\nVendor types wanted: Small businesses with products college students would love\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://shorturl.at/e67e6 (applications close January 8)\nSource: https://facebook.com/groups/524928052267953/permalink/1638764680884279/",
+  "description": "Indoor winter market at St. Clair College in Windsor, run by the St. Clair Student Representative Council and aimed at small businesses college students would love.\nListing type: Vendor market\nTheme: Winter\nVendor types wanted: Small businesses with products college students would love\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://shorturl.at/e67e6 (applications close January 8)\nSource: https://facebook.com/groups/524928052267953/permalink/1638764680884279/\nFee: $25 (includes 6-ft table, 2 chairs and parking)",
   "fees": "$25 (includes 6-ft table, 2 chairs and parking)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1030,7 +899,7 @@ window.EVENTS_REFRESH = [
   "location": "88 Alma St, Norwood, ON",
   "city": "Norwood",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nFee: $45 per table (additional table $15, chairs included)",
   "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1041,7 +910,7 @@ window.EVENTS_REFRESH = [
   "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
   "city": "Newmarket",
   "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
   "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1064,7 +933,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
   "city": "Markham",
   "region": "York Region",
-  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 23-24, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 23-24, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/\nFee: $65/$75/$85 booths; food trucks $100",
   "fees": "$65/$75/$85 booths; food trucks $100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1086,7 +955,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1097,7 +966,7 @@ window.EVENTS_REFRESH = [
   "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/\nFee: $220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1109,7 +978,7 @@ window.EVENTS_REFRESH = [
   "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1153,7 +1022,7 @@ window.EVENTS_REFRESH = [
   "location": "88 Alma St, Norwood, ON",
   "city": "Norwood",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nFee: $45 per table (additional table $15, chairs included)",
   "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1175,7 +1044,7 @@ window.EVENTS_REFRESH = [
   "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
   "city": "Newmarket",
   "region": "York Region",
-  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket this January, running Jan 9, 16, 23 and 30. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
   "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1198,7 +1067,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Fairgrounds, 10801 McCowan Rd, Markham, ON",
   "city": "Markham",
   "region": "York Region",
-  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 30-31, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/",
+  "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 30-31, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/\nFee: $65/$75/$85 booths; food trucks $100",
   "fees": "$65/$75/$85 booths; food trucks $100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1275,7 +1144,7 @@ window.EVENTS_REFRESH = [
   "location": "Niagara Falls Exchange, 5943 Sylvia Place, Niagara Falls, ON",
   "city": "Niagara Falls",
   "region": "Niagara Region",
-  "description": "Valentine's-inspired shopping market at the Niagara Falls Exchange, with a curated collection of local small businesses, handmade goods, unique gifts and treats. Indoor market. Applications are reviewed and approved by The Village Collective Niagara; submitting an application does not guarantee a vendor spot.\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: https://docs.google.com/forms/d/14FntJ6PtXXojwLcnjICUP98aHDgF3fLMpz-lx1f2ktY/viewform\nSource: https://facebook.com/groups/647247322686478/permalink/2401688783908981/",
+  "description": "Valentine's-inspired shopping market at the Niagara Falls Exchange, with a curated collection of local small businesses, handmade goods, unique gifts and treats. Indoor market. Applications are reviewed and approved by The Village Collective Niagara; submitting an application does not guarantee a vendor spot.\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: https://docs.google.com/forms/d/14FntJ6PtXXojwLcnjICUP98aHDgF3fLMpz-lx1f2ktY/viewform\nSource: https://facebook.com/groups/647247322686478/permalink/2401688783908981/\nFee: $100 (indoor)",
   "fees": "$100 (indoor)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1309,7 +1178,7 @@ window.EVENTS_REFRESH = [
   "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1397,7 +1266,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1409,7 +1278,7 @@ window.EVENTS_REFRESH = [
   "location": "1701 Woodroffe Avenue, Ottawa, ON K2G 1W2",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.",
+  "description": "Snowflake Market & Eats at 1701 Woodroffe Avenue, Ottawa — an indoor/outdoor winter market running four weekends in early 2027 (Jan 16-17, Jan 23-24, Feb 6-7 and Feb 13-14), each Saturday and Sunday, 10:00 AM - 6:00 PM, with live music and entertainment and 3,000+ attendees expected each weekend. Vendor perks include free WiFi and electricity, a table and two chairs, and a vendor meal; indoor and outdoor spaces; a carefully curated vendor mix. A 10% early-bird discount is offered on vendor rates.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM (vendor setup 8:00 AM - 10:00 AM)\nTheme: Winter market\nVendor types wanted: Food trucks, food vendors, drinks, handmade goods, jewelry, clothing, candles, soaps, plants, toys, produce, collectibles and more\nHow-to-apply: Email the organizer to request the official vendor application form (see the source post); spaces are limited and filled first-come, first-served\nSource: https://facebook.com/groups/1180850233912666/permalink/1519793723351647/\n⚠️ Beware copycat invites: applications are NOT taken via vendorssavin@gmail.com. Verify before paying — contact ontariovendorevents@gmail.com if unsure.\nFee: $65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "fees": "$65 (10x10 booth); $75 (10x15); $85 (10x20); $100 (food truck)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1420,7 +1289,7 @@ window.EVENTS_REFRESH = [
   "location": "Ground Control, 1279 Queen Street West, Toronto, ON",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "The Toronto Dark Arts Market's Valentine's edition — a market for dark, creepy and spooky work of all mediums at Ground Control on Queen Street West. Bonus consideration for work with a Valentine's, love or romance theme. Fully accessible venue with wifi and an ATM on site.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM\nAdmission: Free\nTheme: My Bloody Valentine — dark Valentine's\nVendor types wanted: Artists, artisans and authors of dark, creepy, spooky work — oddities and taxidermy, jewellery and accessories, clothing, decor, literature, art\nHow-to-apply: Apply ONLY through the organizer's website, www.torontodarkartsmarket.com — the organizer never uses Jotform, Google Docs, Gmail or DMs to engage with vendors. Application deadline: Tuesday, December 8, 2026, 1:00 PM; all applicants notified by December 10, 2026\nOrganizer: Toronto Dark Arts Market\nSource: https://facebook.com/groups/524928052267953/permalink/1621462999281114/",
+  "description": "The Toronto Dark Arts Market's Valentine's edition — a market for dark, creepy and spooky work of all mediums at Ground Control on Queen Street West. Bonus consideration for work with a Valentine's, love or romance theme. Fully accessible venue with wifi and an ATM on site.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM\nAdmission: Free\nTheme: My Bloody Valentine — dark Valentine's\nVendor types wanted: Artists, artisans and authors of dark, creepy, spooky work — oddities and taxidermy, jewellery and accessories, clothing, decor, literature, art\nHow-to-apply: Apply ONLY through the organizer's website, www.torontodarkartsmarket.com — the organizer never uses Jotform, Google Docs, Gmail or DMs to engage with vendors. Application deadline: Tuesday, December 8, 2026, 1:00 PM; all applicants notified by December 10, 2026\nOrganizer: Toronto Dark Arts Market\nSource: https://facebook.com/groups/524928052267953/permalink/1621462999281114/\nFee: $40 - $200 depending on size",
   "fees": "$40 - $200 depending on size",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1431,7 +1300,7 @@ window.EVENTS_REFRESH = [
   "location": "Garnet B. Rickard Recreation Complex, Bowmanville, ON",
   "city": "Bowmanville",
   "region": "Durham Region",
-  "description": "Bloody Valentines Market at the Garnet B. Rickard Recreation Complex in Bowmanville. Tables and chairs are provided for vendors.\nTheme: Valentine's Day\nHours: 11:00 AM - 4:00 PM\nAdmission: Not stated\nSource: https://facebook.com/groups/1746193395565570/permalink/3528113924040166/",
+  "description": "Bloody Valentines Market at the Garnet B. Rickard Recreation Complex in Bowmanville. Tables and chairs are provided for vendors.\nTheme: Valentine's Day\nHours: 11:00 AM - 4:00 PM\nAdmission: Not stated\nSource: https://facebook.com/groups/1746193395565570/permalink/3528113924040166/\nFee: $100 per table (extra table $50)",
   "fees": "$100 per table (extra table $50)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1442,7 +1311,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1589,7 +1458,7 @@ window.EVENTS_REFRESH = [
   "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/\nFee: $220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1647,7 +1516,7 @@ window.EVENTS_REFRESH = [
   "location": "Confederation Education Centre, 1645 Woodroffe Avenue, Ottawa, ON",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "The Status of Women Committee of OSSTF District 25 (Ottawa-Carleton) presents its 2nd Annual Women's Day Market in celebration of International Women's Day, at Confederation Education Centre in Ottawa. The market showcases local women-led businesses, with live music; each vendor donates one item to a charity raffle supporting Interval House of Ottawa.\nListing type: Vendor call\nHours: 10:00 AM - 2:00 PM\nTheme: International Women's Day\nVendor types wanted: Local women-led businesses\nNote: Applications are reviewed by the committee; selected vendors will be contacted in January.\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSfAvhXCZ5KTfmA_FqwnrEYZLH4afDUplPd5OouLiHU7Twh_8Q/viewform\nSource: https://facebook.com/groups/377595892794556/permalink/2279626732591453/",
+  "description": "The Status of Women Committee of OSSTF District 25 (Ottawa-Carleton) presents its 2nd Annual Women's Day Market in celebration of International Women's Day, at Confederation Education Centre in Ottawa. The market showcases local women-led businesses, with live music; each vendor donates one item to a charity raffle supporting Interval House of Ottawa.\nListing type: Vendor call\nHours: 10:00 AM - 2:00 PM\nTheme: International Women's Day\nVendor types wanted: Local women-led businesses\nNote: Applications are reviewed by the committee; selected vendors will be contacted in January.\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSfAvhXCZ5KTfmA_FqwnrEYZLH4afDUplPd5OouLiHU7Twh_8Q/viewform\nSource: https://facebook.com/groups/377595892794556/permalink/2279626732591453/\nFee: $25 per table + raffle item donation",
   "fees": "$25 per table + raffle item donation",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1713,7 +1582,7 @@ window.EVENTS_REFRESH = [
   "location": "Nepean Sportsplex, Hall A&B, Gate 3, Ottawa, ON",
   "city": "Ottawa",
   "region": "Ottawa",
-  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/",
+  "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/\nFee: $220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1724,7 +1593,7 @@ window.EVENTS_REFRESH = [
   "location": "Garnet B. Rickard Recreation Complex, Bowmanville, ON",
   "city": "Bowmanville",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut artisan market for International Women's Day at Garnet B. Rickard Recreation Complex in Bowmanville. Vendor applications for the 2027 season are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: International Women's Day\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut artisan market for International Women's Day at Garnet B. Rickard Recreation Complex in Bowmanville. Vendor applications for the 2027 season are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: International Women's Day\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $95 vendor / $175 food truck",
   "fees": "$95 vendor / $175 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1805,7 +1674,7 @@ window.EVENTS_REFRESH = [
   "location": "Woodman Park Community Centre, 491 Grey St, Brantford, ON N3S 7L7",
   "city": "Brantford",
   "region": "Rest of Ontario",
-  "description": "Easter vendor event at Woodman Park Community Centre in Brantford, with local vendors and spring shopping.\nListing type: Vendor market\nTheme: Easter\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://forms.gle/EB5R8LzCGaKPM5Ye6\nSource: https://facebook.com/groups/524928052267953/permalink/1639314960829251/",
+  "description": "Easter vendor event at Woodman Park Community Centre in Brantford, with local vendors and spring shopping.\nListing type: Vendor market\nTheme: Easter\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: https://forms.gle/EB5R8LzCGaKPM5Ye6\nSource: https://facebook.com/groups/524928052267953/permalink/1639314960829251/\nFee: $60 per 8x4 ft indoor spot (additional spots $50, tables +$10, chairs provided)",
   "fees": "$60 per 8x4 ft indoor spot (additional spots $50, tables +$10, chairs provided)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1838,7 +1707,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1849,7 +1718,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2026,8 +1895,19 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "12th Annual Springcraft LaSalle",
+  "date": "2027-04-04",
+  "time": "10 a.m.–4 p.m.",
+  "location": "LaSalle Event Centre, 970 Front Rd, LaSalle, ON",
+  "city": "LaSalle",
+  "region": "Windsor-Essex",
+  "description": "12th annual spring craft and gift show at the LaSalle Event Centre with over 100 vendors. Donations support Cystic Fibrosis Essex-Kent. Hosted by Janine's Jewelry.\nListing type: Vendor market\nOrganizer: Janine's Jewelry\nTheme: Spring craft and gift show\nFee: not published in the organizer's post\nHours: 10:00 AM - 4:00 PM\nSource: https://facebook.com/groups/2320917288223463/permalink/4608434196138416/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2059,7 +1939,7 @@ window.EVENTS_REFRESH = [
   "location": "The Latcham Centre, 121 Queen St, Port Perry",
   "city": "Port Perry",
   "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2082,7 +1962,7 @@ window.EVENTS_REFRESH = [
   "location": "Binbrook Fairgrounds - Main Hall, 2200 Hwy 56, Binbrook, ON",
   "city": "Binbrook",
   "region": "Hamilton",
-  "description": "First annual pet market from Cogsworth's Events at Binbrook Fairgrounds. Vendor applications are now open for vendors with pet-themed merchandise, treats, photography, pet rescues and more.\nListing type: Vendor call\nHours: 10:30 AM - 3:30 PM\nTheme: Pets\nVendor types wanted: Pet-themed merchandise, treats, photography, pet rescues and more\nHow-to-apply: Email the organizer (address in the source post), send a message via the source post, or apply online at www.cogsworthscorner.ca (under Planned Events)\nSource: https://facebook.com/groups/524928052267953/permalink/1617596713001076/",
+  "description": "First annual pet market from Cogsworth's Events at Binbrook Fairgrounds. Vendor applications are now open for vendors with pet-themed merchandise, treats, photography, pet rescues and more.\nListing type: Vendor call\nHours: 10:30 AM - 3:30 PM\nTheme: Pets\nVendor types wanted: Pet-themed merchandise, treats, photography, pet rescues and more\nHow-to-apply: Email the organizer (address in the source post), send a message via the source post, or apply online at www.cogsworthscorner.ca (under Planned Events)\nSource: https://facebook.com/groups/524928052267953/permalink/1617596713001076/\nFee: $70 (8 ft table) / $85 (8x8 booth)",
   "fees": "$70 (8 ft table) / $85 (8x8 booth)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2115,7 +1995,7 @@ window.EVENTS_REFRESH = [
   "location": "Greater Fort Erie Secondary School, Fort Erie, ON",
   "city": "Fort Erie",
   "region": "Niagara Region",
-  "description": "FanCon Niagara is a free fan convention held every year at the Greater Fort Erie Secondary School in Fort Erie. Vendor applications for the 2027 convention are open now. Each vendor table is a 6 ft space, and vendors donate an item representative of their products, which is used as a prize in the convention games and events.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Fan convention\nAdmission: Free\nVendor types wanted: Makers and vendors\nHow-to-apply: Vendor application form at https://docs.google.com/forms/d/e/1FAIpQLSeqgKltPCZCmfBzew8ubU4NMDhqopa8AxXPqGFkNNGCHi2kZQ/viewform?usp=dialog\nOrganizer: FanCon Niagara\nSource: https://facebook.com/groups/145130302589219/permalink/2692368147865409/",
+  "description": "FanCon Niagara is a free fan convention held every year at the Greater Fort Erie Secondary School in Fort Erie. Vendor applications for the 2027 convention are open now. Each vendor table is a 6 ft space, and vendors donate an item representative of their products, which is used as a prize in the convention games and events.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Fan convention\nAdmission: Free\nVendor types wanted: Makers and vendors\nHow-to-apply: Vendor application form at https://docs.google.com/forms/d/e/1FAIpQLSeqgKltPCZCmfBzew8ubU4NMDhqopa8AxXPqGFkNNGCHi2kZQ/viewform?usp=dialog\nOrganizer: FanCon Niagara\nSource: https://facebook.com/groups/145130302589219/permalink/2692368147865409/\nFee: $20 per table plus a donation of an item",
   "fees": "$20 per table plus a donation of an item",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2170,7 +2050,7 @@ window.EVENTS_REFRESH = [
   "location": "Audley Recreation Centre, Ajax, ON",
   "city": "Ajax",
   "region": "Durham Region",
-  "description": "Picks and Giggles' first market of 2027, a spring market at the Audley Recreation Centre in Ajax, kicking off another year of shopping small, supporting local and celebrating Canadian makers. Vendor applications are now open.\nListing type: Vendor call\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply at https://forms.gle/9JGqyFXr9C8pPyHX6\nSource: https://www.facebook.com/story.php?story_fbid=1812508660880737&id=100063648606827",
+  "description": "Picks and Giggles' first market of 2027, a spring market at the Audley Recreation Centre in Ajax, kicking off another year of shopping small, supporting local and celebrating Canadian makers. Vendor applications are now open.\nListing type: Vendor call\nHours: 11:00 AM - 3:30 PM\nHow-to-apply: Apply at https://forms.gle/9JGqyFXr9C8pPyHX6\nSource: https://www.facebook.com/story.php?story_fbid=1812508660880737&id=100063648606827\nFee: $195 + HST",
   "fees": "$195 + HST",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2193,7 +2073,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2215,7 +2095,7 @@ window.EVENTS_REFRESH = [
   "location": "Courtyard Marriott, 1224 Upper James St, Hamilton, ON",
   "city": "Hamilton",
   "region": "Hamilton",
-  "description": "Science Fantasy Con is a second annual science fiction and fantasy convention in Hamilton, this year celebrating 50 years of Star Wars, with vendor tables for makers and sellers. Vendor applications are now open; each space includes an 8 ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 10:30 AM - 3:30 PM\nTheme: Celebrating 50 years of Star Wars\nAttractions: Costume contest, cosplayers\nHow-to-apply: Online application on the organizer's website under Planned Events, or email the organizer for the application link\nOrganizer: Cogsworth's Corner\nSource: https://facebook.com/groups/940558806041981/permalink/29085916567746161/",
+  "description": "Science Fantasy Con is a second annual science fiction and fantasy convention in Hamilton, this year celebrating 50 years of Star Wars, with vendor tables for makers and sellers. Vendor applications are now open; each space includes an 8 ft table and 2 chairs.\nListing type: Vendor call\nHours: Saturday 10:30 AM - 3:30 PM\nTheme: Celebrating 50 years of Star Wars\nAttractions: Costume contest, cosplayers\nHow-to-apply: Online application on the organizer's website under Planned Events, or email the organizer for the application link\nOrganizer: Cogsworth's Corner\nSource: https://facebook.com/groups/940558806041981/permalink/29085916567746161/\nFee: $90/$180 early bird (ends Mar 31, 2027); $110/$220 from Apr 1, 2027 - 1 or 2 tables",
   "fees": "$90/$180 early bird (ends Mar 31, 2027); $110/$220 from Apr 1, 2027 - 1 or 2 tables",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2237,7 +2117,7 @@ window.EVENTS_REFRESH = [
   "location": "Grantham Optimist Hall, 188 Linwell Rd, St. Catharines, ON",
   "city": "St. Catharines",
   "region": "Niagara Region",
-  "description": "Third annual Craft Stash to Cash Sale in St. Catharines — a destash market where vendors sell their extra craft supplies, like a giant indoor garage sale for crafters. There are 35 table spots; hours were not stated in the post.\nListing type: Vendor call\nTheme: Craft supply destash sale\nVendor types wanted: Vendors selling extra craft supplies and materials\nHow-to-apply: https://forms.gle/WjabALEDbticAuH48\nSource: https://facebook.com/groups/647247322686478/permalink/2377431349668058/",
+  "description": "Third annual Craft Stash to Cash Sale in St. Catharines — a destash market where vendors sell their extra craft supplies, like a giant indoor garage sale for crafters. There are 35 table spots; hours were not stated in the post.\nListing type: Vendor call\nTheme: Craft supply destash sale\nVendor types wanted: Vendors selling extra craft supplies and materials\nHow-to-apply: https://forms.gle/WjabALEDbticAuH48\nSource: https://facebook.com/groups/647247322686478/permalink/2377431349668058/\nFee: $40-$45 per table",
   "fees": "$40-$45 per table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2248,7 +2128,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2326,7 +2206,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2337,7 +2217,7 @@ window.EVENTS_REFRESH = [
   "location": "Caroline Cellars, 1010 Line 2 Rd., Niagara-on-the-Lake, ON",
   "city": "Niagara-on-the-Lake",
   "region": "Niagara Region",
-  "description": "The Cellar Session Market at Caroline Cellars in Niagara-on-the-Lake is now accepting vendors. Vendor spaces are 8 ft, outdoors under the pavilion, non-electric.\nListing type: Vendor call\nHours: 12:00 PM - 5:00 PM\nHow-to-apply: Vendor application form at https://forms.gle/TdwHf2njnFZ1CEZdA\nSource: https://facebook.com/groups/524928052267953/permalink/1632536574840423/",
+  "description": "The Cellar Session Market at Caroline Cellars in Niagara-on-the-Lake is now accepting vendors. Vendor spaces are 8 ft, outdoors under the pavilion, non-electric.\nListing type: Vendor call\nHours: 12:00 PM - 5:00 PM\nHow-to-apply: Vendor application form at https://forms.gle/TdwHf2njnFZ1CEZdA\nSource: https://facebook.com/groups/524928052267953/permalink/1632536574840423/\nFee: $100",
   "fees": "$100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2381,7 +2261,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2392,7 +2272,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2425,7 +2305,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2447,7 +2327,7 @@ window.EVENTS_REFRESH = [
   "location": "Sir Monty's, Courtice, ON",
   "city": "Courtice",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $45 per date or $200 for all 5 dates / $80 food truck",
   "fees": "$45 per date or $200 for all 5 dates / $80 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2458,7 +2338,7 @@ window.EVENTS_REFRESH = [
   "location": "Whitby, ON (school — exact location provided on booking)",
   "city": "Whitby",
   "region": "Durham Region",
-  "description": "Hot food vendor call for a Whitby school fun fair - the school community is about 550 K-8 students plus their families. Hot food vendors and food trucks only (no desserts, sweets or ice cream). No vendor fee - the organizer welcomes, but does not require, a small percentage-of-sales donation back to the school. Exact school location provided upon booking confirmation.\nListing type: Vendor call\nHours: 4:30 PM - 8:00 PM\nHow to apply: DM the poster with business name, website / social media links, menu and price list, and contact name, email and phone.\nSource: https://facebook.com/groups/524928052267953/permalink/1593077238786357/",
+  "description": "Hot food vendor call for a Whitby school fun fair - the school community is about 550 K-8 students plus their families. Hot food vendors and food trucks only (no desserts, sweets or ice cream). No vendor fee - the organizer welcomes, but does not require, a small percentage-of-sales donation back to the school. Exact school location provided upon booking confirmation.\nListing type: Vendor call\nHours: 4:30 PM - 8:00 PM\nHow to apply: DM the poster with business name, website / social media links, menu and price list, and contact name, email and phone.\nSource: https://facebook.com/groups/524928052267953/permalink/1593077238786357/\nFee: No vendor fee",
   "fees": "No vendor fee",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2469,7 +2349,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2514,7 +2394,7 @@ window.EVENTS_REFRESH = [
   "location": "Kelso Beach at Nawash Park, 2nd Ave West, Owen Sound, ON N4K 2H4",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 1st Annual family festival to Owen Sound — a three-day festival at Kelso Beach at Nawash Park with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/owen-sound-faf-festival-2027/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/",
+  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 1st Annual family festival to Owen Sound — a three-day festival at Kelso Beach at Nawash Park with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/owen-sound-faf-festival-2027/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/\nFee: Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "fees": "Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2525,7 +2405,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2558,7 +2438,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2603,7 +2483,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2614,7 +2494,7 @@ window.EVENTS_REFRESH = [
   "location": "Sir Monty's, Courtice, ON",
   "city": "Courtice",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $45 per date or $200 for all 5 dates / $80 food truck",
   "fees": "$45 per date or $200 for all 5 dates / $80 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2636,7 +2516,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2681,7 +2561,7 @@ window.EVENTS_REFRESH = [
   "location": "Fiddle Park, 105 County Rd 11, Shelburne, ON",
   "city": "Shelburne",
   "region": "Rest of Ontario",
-  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 1st Annual family festival to Shelburne — a three-day festival at Fiddle Park with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/shelburne-faf-festival-2027/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/",
+  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 1st Annual family festival to Shelburne — a three-day festival at Fiddle Park with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/shelburne-faf-festival-2027/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/\nFee: Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "fees": "Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2692,7 +2572,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2714,7 +2594,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2770,7 +2650,7 @@ window.EVENTS_REFRESH = [
   "location": "Minden Fairgrounds, 2048 Fleming Rd, Minden, ON",
   "city": "Minden",
   "region": "Rest of Ontario",
-  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 2nd Annual family festival to Minden — a three-day festival at Minden Fairgrounds with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/minden-faf-festival-2026/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/",
+  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 2nd Annual family festival to Minden — a three-day festival at Minden Fairgrounds with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/minden-faf-festival-2026/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/\nFee: Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "fees": "Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2781,7 +2661,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2792,7 +2672,7 @@ window.EVENTS_REFRESH = [
   "location": "Sir Monty's, Courtice, ON",
   "city": "Courtice",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $45 per date or $200 for all 5 dates / $80 food truck",
   "fees": "$45 per date or $200 for all 5 dates / $80 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2803,7 +2683,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2825,7 +2705,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2837,7 +2717,7 @@ window.EVENTS_REFRESH = [
   "location": "James Mason Memorial Cultural & Recreation Center, 47 French Bay Rd, Southampton, ON N0H 2L0",
   "city": "Southampton",
   "region": "Rest of Ontario",
-  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 1st Annual family festival to Saugeen First Nation (Southampton) — a three-day festival at James Mason Memorial Cultural & Recreation Center with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/saugeen-first-nation/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/",
+  "description": "FAF Festival (Friends & Family Festival Ontario) brings its 1st Annual family festival to Saugeen First Nation (Southampton) — a three-day festival at James Mason Memorial Cultural & Recreation Center with a curated vendor and artisan marketplace, live music and entertainment, food and beverage options, and kids' zones with activities all day. Vendor, food vendor, entertainer and sponsor applications are open now; early-bird vendor pricing runs until Dec 31, 2026, with savings for booking multiple festival locations. Fraud alert from the organizer: it only uses its official website and email for applications and registrations — other pages or addresses are fraudulent.\nListing type: Vendor call\nHours: Friday 4:00 PM - 10:00 PM; Saturday 12:00 PM - 10:00 PM; Sunday 12:00 PM - 6:00 PM\nAttractions: Live music and entertainment; curated artisan marketplace; food and beverage options; kids' zones with activities all day\nVendor types wanted: Artisans and small businesses, food vendors and food trucks, young entrepreneurs (16 and under), corporate vendors\nHow-to-apply: https://faffestival.com/get-involved/vendor-applications/\nEvent page: https://faffestival.com/events/saugeen-first-nation/\nOrganizer: F.A.F Festival Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1620469762713771/\nFee: Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "fees": "Early bird (to Dec 31, 2026): Small Business 10x10 $275 (reg $350), 10x20 $550 (reg $700); Young Entrepreneur 10x10 $200; Corporate 10x10 $500, 10x20 $1,000; Food Tent 10x10 $450, 10x20 $900; Food Truck/Trailer under 20 ft $1,000 (reg $1,350), over 20 ft $1,200 (reg $1,500); hydro extra (15 amp $30, 30/50 amp $75)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2848,7 +2728,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2892,7 +2772,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2914,7 +2794,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2936,7 +2816,7 @@ window.EVENTS_REFRESH = [
   "location": "Sir Monty's, Courtice, ON",
   "city": "Courtice",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $45 per date or $200 for all 5 dates / $80 food truck",
   "fees": "$45 per date or $200 for all 5 dates / $80 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2947,7 +2827,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2969,7 +2849,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3002,7 +2882,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3013,7 +2893,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3024,7 +2904,7 @@ window.EVENTS_REFRESH = [
   "location": "Kent Farms, Newcastle, ON",
   "city": "Newcastle",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Fall Artisan Market at Kent Farms in Newcastle — a two-day market, Sat Oct 2 and Sun Oct 3, 2027; vendors may apply for one day or both days. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Fall / harvest\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Fall Artisan Market at Kent Farms in Newcastle — a two-day market, Sat Oct 2 and Sun Oct 3, 2027; vendors may apply for one day or both days. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Fall / harvest\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $75 one day / $130 both days; food truck $135 / $235",
   "fees": "$75 one day / $130 both days; food truck $135 / $235",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3046,7 +2926,7 @@ window.EVENTS_REFRESH = [
   "location": "Sir Monty's, Courtice, ON",
   "city": "Courtice",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $45 per date or $200 for all 5 dates / $80 food truck",
   "fees": "$45 per date or $200 for all 5 dates / $80 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3057,7 +2937,7 @@ window.EVENTS_REFRESH = [
   "location": "Kent Farms, Newcastle, ON",
   "city": "Newcastle",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Fall Artisan Market at Kent Farms in Newcastle — a two-day market, Sat Oct 2 and Sun Oct 3, 2027; vendors may apply for one day or both days. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Fall / harvest\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Fall Artisan Market at Kent Farms in Newcastle — a two-day market, Sat Oct 2 and Sun Oct 3, 2027; vendors may apply for one day or both days. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Fall / harvest\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $75 one day / $130 both days; food truck $135 / $235",
   "fees": "$75 one day / $130 both days; food truck $135 / $235",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3068,7 +2948,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3079,7 +2959,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3102,7 +2982,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3113,7 +2993,7 @@ window.EVENTS_REFRESH = [
   "location": "15454 Longwoods Road, Bothwell, ON",
   "city": "Bothwell",
   "region": "Rest of Ontario",
-  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/",
+  "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3124,7 +3004,7 @@ window.EVENTS_REFRESH = [
   "location": "Garnet B. Rickard Recreation Complex, Bowmanville, ON",
   "city": "Bowmanville",
   "region": "Durham Region",
-  "description": "Whiskey & Walnut Holiday Artisan Market at Garnet B. Rickard Recreation Complex in Bowmanville. Vendor applications for the 2027 season are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Christmas\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/",
+  "description": "Whiskey & Walnut Holiday Artisan Market at Garnet B. Rickard Recreation Complex in Bowmanville. Vendor applications for the 2027 season are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Christmas\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $95 vendor / $175 food truck",
   "fees": "$95 vendor / $175 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3137,6 +3017,17 @@ window.EVENTS_REFRESH = [
   "region": "Kingston & Area",
   "description": "Fall vendor market by Costa Crafted Events. Venue and hours not yet published — see application form. Vendor fee not published. How to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform. Organizer: Costa Crafted Events — Canadian Choice Award 2026, Event Coordinator (Quinte West). Source: organizer vendor application form.",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Holly Jolly Market",
+  "date": "2027-11-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "108 Wonham St S, Ingersoll, ON",
+  "city": "Ingersoll",
+  "region": "London & Area",
+  "description": "Holiday vendor market in Ingersoll by Vendor to Vendor Markets (Iron Maiden Weldworks). Limited spaces available; 6-ft tables provided.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Christmas\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nSource: https://facebook.com/groups/723619655265936/permalink/1992730478354841/",
+  "fees": "$30 a table or 2 for $50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3169,7 +3060,7 @@ window.EVENTS_REFRESH = [
   "location": "Lions Club Peterborough, 347 Burnham St, Peterborough, ON",
   "city": "Peterborough",
   "region": "Kawarthas and Peterborough",
-  "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
+  "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3213,30 +3104,8 @@ window.EVENTS_REFRESH = [
   "location": "Lions Club Peterborough, 347 Burnham St, Peterborough, ON",
   "city": "Peterborough",
   "region": "Kawarthas and Peterborough",
-  "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/",
+  "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holly Jolly Market",
-  "date": "2027-11-20",
-  "time": "10 a.m.–4 p.m.",
-  "location": "108 Wonham St S, Ingersoll, ON",
-  "city": "Ingersoll",
-  "region": "London & Area",
-  "description": "Holiday vendor market in Ingersoll by Vendor to Vendor Markets (Iron Maiden Weldworks). Limited spaces available; 6-ft tables provided.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Christmas\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nSource: https://facebook.com/groups/723619655265936/permalink/1992730478354841/",
-  "fees": "$30 a table or 2 for $50",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "12th Annual Springcraft LaSalle",
-  "date": "2027-04-04",
-  "time": "10 a.m.–4 p.m.",
-  "location": "LaSalle Event Centre, 970 Front Rd, LaSalle, ON",
-  "city": "LaSalle",
-  "region": "Windsor-Essex",
-  "description": "12th annual spring craft and gift show at the LaSalle Event Centre with over 100 vendors. Donations support Cystic Fibrosis Essex-Kent. Hosted by Janine's Jewelry.\nListing type: Vendor market\nOrganizer: Janine's Jewelry\nTheme: Spring craft and gift show\nFee: not published in the organizer's post\nHours: 10:00 AM - 4:00 PM\nSource: https://facebook.com/groups/2320917288223463/permalink/4608434196138416/",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
