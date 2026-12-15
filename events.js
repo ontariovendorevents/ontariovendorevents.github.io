@@ -485,7 +485,7 @@ window.EVENTS_REFRESH = [
   "location": "Meridian Community Centre, 100 Meridian Way, Fonthill, Ontario",
   "city": "Fonthill",
   "region": "Niagara Region",
-  "description": "Holiday market mixing Christmas cheer with spooky magic - handmade goods, unique finds, local vendors. Vendor fee: $75. How to apply: see the source post link for how to apply. Organizer: Casey House.\nFee: $75\nHours: 10:00 AM – 4:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1561447115282703/",
+  "description": "Holiday market mixing Christmas cheer with spooky magic - handmade goods, unique finds, local vendors. Vendor fee: $75. How to apply: see the source post link for how to apply. Organizer: Casey House.\nFee: $75\nHours: 10:00 AM – 4:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1561447115282703/\nVenue confirmed: Dec 2026",
   "fees": "$75",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
