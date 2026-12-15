@@ -77,5 +77,6 @@ window.ORGANIZER_ICONS = [
   { match: 'wienerfest', name: 'Wienerfest', area: 'Burford' },
   { match: 'vendor to vendor markets', name: 'Vendor to Vendor Markets', area: 'Ingersoll',
     website: 'https://iron-maiden-weldworks.square.site/vendor-applications',
+    facebook: 'https://www.facebook.com/people/Vendor-to-Vendor-Markets/61597714794735/',
     icon: 'icons/vendor-to-vendor-markets.png', cardIcon: true }
 ];
