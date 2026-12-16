@@ -96,17 +96,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Imagine Cinemas Vendor Market",
-  "date": "2026-12-15",
-  "time": "5 p.m.–10 p.m.",
-  "location": "Imagine Cinemas, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "5th Annual Gloucester Night Market",
   "date": "2026-12-18",
   "time": "4 p.m.–8 p.m.",
@@ -274,7 +263,7 @@ window.EVENTS_REFRESH = [
   "city": "North Bay",
   "region": "Rest of Ontario",
   "description": "Christmas market in North Bay, listed on the Muskoka Markets & Events calendar (Muskoka Mom Market). Organizer: The Makers Market.\nListing type: Shopper event\nTheme: Christmas\nHours: 9:30 AM - 6:00 PM\nAdmission: Not stated\nSource: https://facebook.com/events/s/christmas-at-northgate-decembe/1385485253538186/",
-  "fees": "not published",
+  "fees": "Not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -340,7 +329,7 @@ window.EVENTS_REFRESH = [
   "city": "London",
   "region": "London & Area",
   "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "",
+  "fees": "Free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -598,7 +587,7 @@ window.EVENTS_REFRESH = [
   "city": "Sherkston",
   "region": "Niagara Region",
   "description": "Christmas Vendor Swap & Market at the Sherkston Community Centre — a festive day of Christmas shopping, networking, mutual support and holiday cheer for local small businesses, where vendors can showcase and sell their products while taking part in a vendor swap. Each participating vendor contributes a $10 fee plus 20 to 25 small gifts or items for the vendor goodie bags (handmade items, product samples, treats, candy, ornaments or other small goodies — the organizers would also love a business card and/or Christmas card). All contributions are collected into individual goodie bags, and each participating vendor receives one bag filled with surprises from fellow local businesses. Event hours were not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nVendor types wanted: Local small businesses and vendors of all types\nHow to apply: see the source post\nSource: https://facebook.com/groups/647247322686478/permalink/2360534324691094/",
-  "fees": "",
+  "fees": "$10 plus 20-25 small gift/item contributions for the vendor goodie bags",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -620,7 +609,7 @@ window.EVENTS_REFRESH = [
   "city": "London",
   "region": "London & Area",
   "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "",
+  "fees": "Free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -664,7 +653,7 @@ window.EVENTS_REFRESH = [
   "city": "London",
   "region": "London & Area",
   "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "",
+  "fees": "Free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -710,7 +699,7 @@ window.EVENTS_REFRESH = [
   "city": "London",
   "region": "London & Area",
   "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "",
+  "fees": "Free",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -877,7 +866,7 @@ window.EVENTS_REFRESH = [
   "location": "East Ferris Community Centre, 1267 Village Road, Astorville, ON",
   "city": "Astorville",
   "region": "Rest of Ontario",
-  "description": "January vendor market in Astorville by The Nameless Brand Inc. at the East Ferris Community Centre.\nListing type: Vendor call\nOrganizer: The Nameless Brand Inc.\nTheme: Winter\nHours: 10:00 AM - 2:00 PM\nHow-to-apply: https://forms.gle/C4p35Qze9gzp2DhH9\nContact: thenamelessbrandinc@gmail.com\nSource: https://facebook.com/groups/1684141845747864/permalink/2459501188211922/",
+  "description": "January vendor market in Astorville by The Nameless Brand Inc. at the East Ferris Community Centre.\nListing type: Vendor call\nOrganizer: The Nameless Brand Inc.\nTheme: Winter\nHours: 10:00 AM - 2:00 PM\nHow-to-apply: https://forms.gle/C4p35Qze9gzp2DhH9\nSource: https://facebook.com/groups/1684141845747864/permalink/2459501188211922/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -893,18 +882,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "4th Annual Winter Market — Robert Plante Greenhouses",
-  "date": "2027-01-23",
-  "endDate": "2027-01-24",
-  "time": "9 a.m.–4 p.m.",
-  "location": "Robert Plante Greenhouses, 4228 Navan Rd, Navan, ON K4B 1H9",
-  "city": "Navan",
-  "region": "Ottawa",
-  "description": "4th Annual Winter Market at Robert Plante Greenhouses in Navan — indoor market inside the heated greenhouses, approximately 150 local vendors (organizer figure). Vendor applications open until December 21, 2026; acceptance notifications by January 4, 2027.\n⚠️ Beware copycat invites: applications are NOT taken via info.robertplantegreenhouses@gmail.com. Apply only through the form linked from robertplantegreenhouses.com/markets.\nListing type: Vendor call\nOrganizer: Robert Plante Greenhouses\nFee: $95+HST/day\nHours: 9:00 AM - 4:00 PM daily\nHow to apply: https://form.jotform.com/263333442168254\nContact: info@robertplantegreenhouses.com\nSource: https://www.robertplantegreenhouses.com/markets",
-  "fees": "$95+HST/day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-01-23",
   "time": "Time not listed",
@@ -913,6 +890,18 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 10 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Weekly Saturday series, Jan 23 – Mar 20, 2027, plus a separate Easter weekend edition Sat Mar 27 & Sun Mar 28, 9 AM – 3 PM\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "4th Annual Winter Market — Robert Plante Greenhouses",
+  "date": "2027-01-23",
+  "endDate": "2027-01-24",
+  "time": "9 a.m.–4 p.m.",
+  "location": "Robert Plante Greenhouses, 4228 Navan Rd, Navan, ON K4B 1H9",
+  "city": "Navan",
+  "region": "Ottawa",
+  "description": "4th Annual Winter Market at Robert Plante Greenhouses in Navan — indoor market inside the heated greenhouses, approximately 150 local vendors (organizer figure). Vendor applications open until December 21, 2026; acceptance notifications by January 4, 2027.\n⚠️ Beware copycat invites: applications are NOT taken via email. Apply only through the form linked from robertplantegreenhouses.com/markets.\nListing type: Vendor call\nOrganizer: Robert Plante Greenhouses\nFee: $95+HST/day\nHours: 9:00 AM - 4:00 PM daily\nHow to apply: https://form.jotform.com/263333442168254\nSource: https://www.robertplantegreenhouses.com/markets",
+  "fees": "$95+HST/day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1016,6 +1005,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "2027 Oakville Chinese New Year Market",
+  "date": "2027-01-30",
+  "time": "2 p.m.–6 p.m.",
+  "location": "Lorvale Academy, 373 Wyecroft Rd, Oakville, ON",
+  "city": "Oakville",
+  "region": "Halton Region",
+  "description": "2027 Oakville Chinese New Year Market at Lorvale Academy — indoor event, free public admission, all vendors welcome regardless of cultural background (food, drinks, handmade crafts, gifts, clothing, accessories, games and activities). Organizer notes last year's event welcomed approximately 200 attendees, with extended market hours this year. Vendor applications subject to approval.\nListing type: Vendor call\nTheme: Chinese New Year\nHours: 2:00 PM - 6:00 PM\nVendor types wanted: Food, drinks, handmade crafts, gifts, clothing, accessories, games and activities\nHow-to-apply: DM Lorvale Academy on Facebook with a brief description or photos of what you sell or offer\nOrganizer: Lorvale Academy\nSource: https://facebook.com/groups/524928052267953/permalink/1643675537059860/\nNote: An earlier listing for this date/venue mentioned a $100 refundable security deposit on top of the fee — confirm current terms with the organizer.\nFee: $100 CAD",
+  "fees": "$100 CAD",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-01-30",
   "time": "Time not listed",
@@ -1080,17 +1080,6 @@ window.EVENTS_REFRESH = [
   "region": "York Region",
   "description": "New Year's Winter Market, Arts, Crafts & Food Festival 2027 is a two-day winter festival at the Markham Fairgrounds in Markham, one of four January weekends of the festival. Small businesses, makers, artisans, food vendors and creatives are invited to apply; vendor setup runs 8:00 AM - 10:00 AM each day ahead of the 10:00 AM opening. Applications are taken by email.\nListing type: Vendor call\nHours: Saturday 10:00 AM - 6:00 PM and Sunday 10:00 AM - 6:00 PM (Jan 30-31, 2027)\nVendor types wanted: Small businesses, makers, artisans, food vendors and creatives\nHow-to-apply: Email the organizer (address in the source post) to apply\nSource: https://facebook.com/groups/970891068753301/permalink/1018901557285585/\nFee: $65/$75/$85 booths; food trucks $100",
   "fees": "$65/$75/$85 booths; food trucks $100",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "2027 Oakville Chinese New Year Market",
-  "date": "2027-01-30",
-  "time": "2 p.m.–6 p.m.",
-  "location": "Lorvale Academy, 373 Wyecroft Rd, Oakville, ON",
-  "city": "Oakville",
-  "region": "Halton Region",
-  "description": "2027 Oakville Chinese New Year Market at Lorvale Academy — indoor event, free public admission, all vendors welcome regardless of cultural background (food, drinks, handmade crafts, gifts, clothing, accessories, games and activities). Organizer notes last year's event welcomed approximately 200 attendees, with extended market hours this year. Vendor applications subject to approval.\nListing type: Vendor call\nTheme: Chinese New Year\nHours: 2:00 PM - 6:00 PM\nVendor types wanted: Food, drinks, handmade crafts, gifts, clothing, accessories, games and activities\nHow-to-apply: DM Lorvale Academy on Facebook with a brief description or photos of what you sell or offer\nOrganizer: Lorvale Academy\nSource: https://facebook.com/groups/524928052267953/permalink/1643675537059860/\nNote: An earlier listing for this date/venue mentioned a $100 refundable security deposit on top of the fee — confirm current terms with the organizer.\nFee: $100 CAD",
-  "fees": "$100 CAD",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1359,6 +1348,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Junky Treasure Vintage Market",
+  "date": "2027-02-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Knox Presbyterian Church (Geneva Hall), 120 Lisgar St, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Vintage market in Geneva Hall at Knox Presbyterian Church, looking for vintage and antique resellers; clothing and decor welcome. Booths: 6x8 $65 (18 spots, preferably clothing racks only), 8x8 $75 (6 spots), 10x10 $85 (1 spot).\nListing type: Vendor call\nTheme: Vintage and antique market\nVendor types wanted: Vintage and antique resellers (clothing and decor welcome)\nFee: $65 (6x8 booth) / $75 (8x8) / $85 (10x10)\nHours: 10:00 AM - 4:00 PM\nHow to apply: Fill out the Google application form linked in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2302841020270024/",
+  "fees": "$65 (6x8 booth) / $75 (8x8) / $85 (10x10)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-02-20",
   "time": "9 a.m.–1 p.m.",
@@ -1525,7 +1525,7 @@ window.EVENTS_REFRESH = [
   "location": "East Lambton Community Complex, 61 Centennial Ave, Watford, ON",
   "city": "Watford",
   "region": "London & Area",
-  "description": "🍀🐰 Watford March Madness Vendor Market! 🐰🍀\n\nJoin us for a fun-filled Easter & St. Patrick’s Day market! Showcase your products, connect with the community, and be part of a great day of shopping local.\n\nBooths starting at just $60! Junior vendors and non-profits receive 50% off booth fees!\n\nSpaces are limited, so don't miss your chance to be part of the madness! 💚\nListing type: Organizer submission\nOrganizer: A-Z Events\nFee: $60\nHow-to-apply: https://forms.gle/5AYCQv79gwStfid39\nContact: azevents.swo@gmail.com\nSource: https://facebook.com/events/s/watford-march-madness/1145354244684901/\nTheme: Easter\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Upcycled & Vintage Clothing, Fashion & Apparel — Accessories, Fashion & Apparel — Children & Baby Apparel, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Jewelry — Upcycled/Vintage Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Skincare & Bath, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Baked Goods, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Confections, Cottage Food & Specialty Grocery — Beverages, Cottage Food & Specialty Grocery — Honey & Maple Products, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Commercial, Boutique & Resellers — Curated Vintage & Antiques, Commercial, Boutique & Resellers — Fair Trade Imports, Commercial, Boutique & Resellers — Direct Sales / MLM, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHours: 9:00 AM – 2:00 PM",
+  "description": "🍀🐰 Watford March Madness Vendor Market! 🐰🍀\n\nJoin us for a fun-filled Easter & St. Patrick’s Day market! Showcase your products, connect with the community, and be part of a great day of shopping local.\n\nBooths starting at just $60! Junior vendors and non-profits receive 50% off booth fees!\n\nSpaces are limited, so don't miss your chance to be part of the madness! 💚\nListing type: Organizer submission\nOrganizer: A-Z Events\nFee: $60\nHow-to-apply: https://forms.gle/5AYCQv79gwStfid39\nSource: https://facebook.com/events/s/watford-march-madness/1145354244684901/\nTheme: Easter\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Upcycled & Vintage Clothing, Fashion & Apparel — Accessories, Fashion & Apparel — Children & Baby Apparel, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Jewelry — Upcycled/Vintage Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Skincare & Bath, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Baked Goods, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Confections, Cottage Food & Specialty Grocery — Beverages, Cottage Food & Specialty Grocery — Honey & Maple Products, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Commercial, Boutique & Resellers — Curated Vintage & Antiques, Commercial, Boutique & Resellers — Fair Trade Imports, Commercial, Boutique & Resellers — Direct Sales / MLM, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHours: 9:00 AM – 2:00 PM",
   "fees": "$60",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1710,17 +1710,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Port Perry Market",
-  "date": "2027-03-14",
-  "time": "12 p.m.–4 p.m.",
-  "location": "The Latcham Centre, 121 Queen St, Port Perry",
-  "city": "Port Perry",
-  "region": "Durham Region",
-  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
-  "fees": "$50–$80 (range — confirm with organizer)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Petals & Pop-Ups Spring Market (Eleven Eleven Events)",
   "date": "2027-03-14",
   "time": "11 a.m.–4 p.m.",
@@ -1729,6 +1718,17 @@ window.EVENTS_REFRESH = [
   "region": "London & Area",
   "description": "Petals & Pop-Ups Spring Market by Eleven Eleven Events at the Best Western Lamplighter Inn in London. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Spring\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Port Perry Market",
+  "date": "2027-03-14",
+  "time": "12 p.m.–4 p.m.",
+  "location": "The Latcham Centre, 121 Queen St, Port Perry",
+  "city": "Port Perry",
+  "region": "Durham Region",
+  "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
+  "fees": "$50–$80 (range — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1761,7 +1761,7 @@ window.EVENTS_REFRESH = [
   "location": "Ailsa Craig Community Centre, 155 Annie Ada Shipley St, Ailsa Craig, ON",
   "city": "Ailsa Craig",
   "region": "Rest of Ontario",
-  "description": "Fifth annual Easter market at the Ailsa Craig Community Centre, by A-Z Events. Shop over 30 local vendors with handmade items, unique gifts, crafts, baked goods and more, in support of the Ailsa Craig Food Bank. Vendor spaces are $60, which includes a 6ft table and two chairs; larger spaces are also available along the side row. Set up starts at 7:15am.\nListing type: Vendor call\nOrganizer: A-Z Events\nTheme: Easter\nFee: $60 (6ft table and 2 chairs; larger spaces available)\nHours: 9:00 AM - 2:00 PM\nAdmission: Free\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Upcycled & Vintage Clothing, Fashion & Apparel — Accessories, Fashion & Apparel — Children & Baby Apparel, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Jewelry — Upcycled/Vintage Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Skincare & Bath, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Baked Goods, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Confections, Cottage Food & Specialty Grocery — Beverages, Cottage Food & Specialty Grocery — Honey & Maple Products, Ready-to-Eat Food & Food Trucks — Food Trucks & Trailers, Ready-to-Eat Food & Food Trucks — Pop-up Concessions, Ready-to-Eat Food & Food Trucks — Hot Food Booths, Ready-to-Eat Food & Food Trucks — Cold Refreshments, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Commercial, Boutique & Resellers — Curated Vintage & Antiques, Commercial, Boutique & Resellers — Fair Trade Imports, Commercial, Boutique & Resellers — Direct Sales / MLM, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSesemIzRN1E0Um3hHVUVmwyQuHOPlAAzEZFhIFCxbkrFc9CAg/viewform\nContact: azevents.swo@gmail.com\nSource: https://www.facebook.com/share/1Uokb7j2Uq/",
+  "description": "Fifth annual Easter market at the Ailsa Craig Community Centre, by A-Z Events. Shop over 30 local vendors with handmade items, unique gifts, crafts, baked goods and more, in support of the Ailsa Craig Food Bank. Vendor spaces are $60, which includes a 6ft table and two chairs; larger spaces are also available along the side row. Set up starts at 7:15am.\nListing type: Vendor call\nOrganizer: A-Z Events\nTheme: Easter\nFee: $60 (6ft table and 2 chairs; larger spaces available)\nHours: 9:00 AM - 2:00 PM\nAdmission: Free\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Upcycled & Vintage Clothing, Fashion & Apparel — Accessories, Fashion & Apparel — Children & Baby Apparel, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Jewelry — Upcycled/Vintage Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Skincare & Bath, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Baked Goods, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Confections, Cottage Food & Specialty Grocery — Beverages, Cottage Food & Specialty Grocery — Honey & Maple Products, Ready-to-Eat Food & Food Trucks — Food Trucks & Trailers, Ready-to-Eat Food & Food Trucks — Pop-up Concessions, Ready-to-Eat Food & Food Trucks — Hot Food Booths, Ready-to-Eat Food & Food Trucks — Cold Refreshments, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Commercial, Boutique & Resellers — Curated Vintage & Antiques, Commercial, Boutique & Resellers — Fair Trade Imports, Commercial, Boutique & Resellers — Direct Sales / MLM, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSesemIzRN1E0Um3hHVUVmwyQuHOPlAAzEZFhIFCxbkrFc9CAg/viewform\nSource: organizer\\'s Facebook post",
   "fees": "$60 (6ft table and 2 chairs; larger spaces available)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1838,7 +1838,7 @@ window.EVENTS_REFRESH = [
   "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
   "city": "Ingersoll",
   "region": "London & Area",
-  "description": "Easter vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets (Iron Maiden Weldworks). Limited spaces available; indoor event, tables and chairs included, set up at 9am.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Easter\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Glasswork, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Jewelry — Artisan & Costume Jewelry, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Honey & Maple Products, Ready-to-Eat Food & Food Trucks — Pop-up Concessions, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nContact: elapierre@ironmaidenweldworks.ca\nSource: https://facebook.com/groups/294630007646067/permalink/2787092505066459/",
+  "description": "Easter vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets (Iron Maiden Weldworks). Limited spaces available; indoor event, tables and chairs included, set up at 9am.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Easter\nFee: $30 a table or 2 for $50\nHours: 10:00 AM - 4:00 PM\nVendor types wanted: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Glasswork, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Jewelry — Artisan & Costume Jewelry, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Health, Beauty & Wellness — Cosmetics & Haircare, Health, Beauty & Wellness — Holistic Wellness, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Honey & Maple Products, Ready-to-Eat Food & Food Trucks — Pop-up Concessions, Kids & Toys — Handmade Toys, Kids & Toys — Games & Puzzles, Kids & Toys — Educational & Sensory Play Goods, Pet Products — Pet Treats & Food, Pet Products — Pet Accessories, Pet Products — Pet Toys & Grooming Products, Seasonal & Holiday — Spring/Easter Accents, Services & Interactive Booths — Face Painting & Henna Artists, Services & Interactive Booths — Caricature & Live Portrait Artists, Services & Interactive Booths — Tarot Card / Psychic Readings\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nSource: https://facebook.com/groups/294630007646067/permalink/2787092505066459/",
   "fees": "$30 a table or 2 for $50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2020,6 +2020,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eleven Eleven Spring Market (Woodstock)",
+  "date": "2027-04-17",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Woodstock Fairgrounds, 875 Nellis St, Woodstock, ON",
+  "city": "Woodstock",
+  "region": "London & Area",
+  "description": "Spring market by Eleven Eleven Events at Woodstock Fairgrounds. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Spring\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-04-17",
   "time": "9 a.m.–1 p.m.",
@@ -2033,23 +2044,12 @@ window.EVENTS_REFRESH = [
  {
   "title": "Toronto Knife Show 2027",
   "date": "2027-04-17",
-  "time": "9:00 AM - 4:00 PM",
+  "time": "9 a.m.–4 p.m.",
   "location": "Luxe Convention Centre, 5787 Hurontario St, Mississauga, ON L5R 4B4",
   "city": "Mississauga",
   "region": "Peel Region",
-  "description": "The Toronto Knife Show brings together knife makers, bladesmiths, collectors, enthusiasts, suppliers and craftspeople for a full day dedicated to knives and the people who make them.\n\nDiscover handcrafted knives, meet the makers behind them, browse tools and materials, and connect with a community that shares an appreciation for the craft.\n\nThe focus of the show is knives and knifemakers, with a limited number of complementary artists and craftspeople. Vendor fee includes 6ft table, 2 lunches, 2 chairs per table (additional chairs available upon request), table covering and skirt, name tags, buyer's draw cards, sponsor gifts and show fee receipt. Annual Spring Show.\nOrganizer: Toronto Knife Show\nFee: $300\nHours: 9:00 AM - 4:00 PM\nHow to apply: https://torontoknifeshow.ca\nContact: torontoknifeshow@gmail.com\nPayment: E-transfer to torontoknifeshow@gmail.com after submission is accepted.\nVendors expected: 700-1000\nVendor types: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Accessories, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Honey & Maple Products, Pet Products — Pet Accessories\nTags: Handmade, Custom, Knives, Culinary, Sportsman\nSource: https://torontoknifeshow.ca\nVenue confirmed: Dec 2026",
+  "description": "The Toronto Knife Show brings together knife makers, bladesmiths, collectors, enthusiasts, suppliers and craftspeople for a full day dedicated to knives and the people who make them.\n\nDiscover handcrafted knives, meet the makers behind them, browse tools and materials, and connect with a community that shares an appreciation for the craft.\n\nThe focus of the show is knives and knifemakers, with a limited number of complementary artists and craftspeople. Vendor fee includes 6ft table, 2 lunches, 2 chairs per table (additional chairs available upon request), table covering and skirt, name tags, buyer's draw cards, sponsor gifts and show fee receipt. Annual Spring Show.\nOrganizer: Toronto Knife Show\nFee: $300\nHours: 9:00 AM - 4:00 PM\nHow to apply: https://torontoknifeshow.ca\nPayment: E-transfer after submission is accepted (details from the organizer).\nVendors expected: 700-1000\nVendor types: Art & Design — Fine Art, Art & Design — Photography, Art & Design — Sculpture & Ceramics, Art & Design — Digital Art & Graphic Design, Handmade Crafts — Woodworking, Handmade Crafts — Glasswork, Handmade Crafts — Metalwork & Blacksmithing, Handmade Crafts — Leather Goods, Handmade Crafts — Textiles & Fiber Arts, Handmade Crafts — Paper Goods & Stationery, Fashion & Apparel — Handmade Clothing, Fashion & Apparel — Accessories, Jewelry — Fine Jewelry, Jewelry — Artisan & Costume Jewelry, Home & Living — Candles & Home Fragrance, Home & Living — Home Decor, Home & Living — Kitchen & Dining, Home & Living — Garden & Plants, Cottage Food & Specialty Grocery — Preserves & Condiments, Cottage Food & Specialty Grocery — Honey & Maple Products, Pet Products — Pet Accessories\nTags: Handmade, Custom, Knives, Culinary, Sportsman\nSource: https://torontoknifeshow.ca\nVenue confirmed: Dec 2026",
   "fees": "$300",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Eleven Eleven Spring Market (Woodstock)",
-  "date": "2027-04-17",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Woodstock Fairgrounds, 875 Nellis St, Woodstock, ON",
-  "city": "Woodstock",
-  "region": "London & Area",
-  "description": "Spring market by Eleven Eleven Events at Woodstock Fairgrounds. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Spring\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2104,7 +2104,7 @@ window.EVENTS_REFRESH = [
   "city": "Sudbury",
   "region": "Rest of Ontario",
   "description": "Spring Craft Show (Foire artisanale printaniere) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday, April 24, 2027, 10:00 AM - 4:00 PM. Vendor fee not published in the post.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Spring craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
-  "fees": "",
+  "fees": "not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2220,6 +2220,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Mother's Day Drop In and Vendor Show — Little Hobby Hill Farm",
+  "date": "2027-05-08",
+  "time": "11 a.m.–2 p.m.",
+  "location": "Little Hobby Hill Farm, 333624 Plank Line, Salford, ON",
+  "city": "Salford",
+  "region": "London & Area",
+  "description": "Annual Mother's Day Drop In and Vendor Show at Little Hobby Hill Farm in Salford. Vendors of all kinds wanted.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 11:00 AM - 2:00 PM\nHow-to-apply: see the source post\nOrganizer: Little Hobby Hill Farm\nSource: https://facebook.com/groups/524928052267953/permalink/1642463940514353/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Mother's Day Market at Port of Whitby Marina",
   "date": "2027-05-08",
   "time": "10 a.m.–4 p.m.",
@@ -2248,19 +2259,8 @@ window.EVENTS_REFRESH = [
   "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
   "city": "Ingersoll",
   "region": "London & Area",
-  "description": "Mother's Day vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Mother's Day\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nContact: elapierre@ironmaidenweldworks.ca",
+  "description": "Mother's Day vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Mother's Day\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications",
   "fees": "$30/table or 2/$50",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Mother's Day Drop In and Vendor Show — Little Hobby Hill Farm",
-  "date": "2027-05-08",
-  "time": "11 a.m.–2 p.m.",
-  "location": "Little Hobby Hill Farm, 333624 Plank Line, Salford, ON",
-  "city": "Salford",
-  "region": "London & Area",
-  "description": "Annual Mother's Day Drop In and Vendor Show at Little Hobby Hill Farm in Salford. Vendors of all kinds wanted.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 11:00 AM - 2:00 PM\nHow-to-apply: Email littlehobbyhillfarm@gmail.com to inquire and register\nContact: littlehobbyhillfarm@gmail.com\nOrganizer: Little Hobby Hill Farm\nSource: https://facebook.com/groups/524928052267953/permalink/1642463940514353/",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2286,17 +2286,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Mother's Day Vendor Market (Braffs Events)",
-  "date": "2027-05-09",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Union Community Centre, 6068 Bell St, Union, ON",
-  "city": "Union",
-  "region": "London & Area",
-  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Mother's Day Market (Eleven Eleven Events)",
   "date": "2027-05-09",
   "time": "11 a.m.–4 p.m.",
@@ -2304,6 +2293,17 @@ window.EVENTS_REFRESH = [
   "city": "London",
   "region": "London & Area",
   "description": "Mother's Day Market by Eleven Eleven Events at the Best Western Lamplighter Inn in London. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Mother's Day Vendor Market (Braffs Events)",
+  "date": "2027-05-09",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Union Community Centre, 6068 Bell St, Union, ON",
+  "city": "Union",
+  "region": "London & Area",
+  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3112,7 +3112,7 @@ window.EVENTS_REFRESH = [
   "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
   "city": "Ingersoll",
   "region": "London & Area",
-  "description": "Halloween vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets. Limited spaces available.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Halloween\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nContact: elapierre@ironmaidenweldworks.ca",
+  "description": "Halloween vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets. Limited spaces available.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Halloween\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications",
   "fees": "$30/table or 2/$50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3191,7 +3191,7 @@ window.EVENTS_REFRESH = [
   "city": "Sudbury",
   "region": "Rest of Ontario",
   "description": "Christmas Craft Show (Foire artisanale de Noel) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday-Sunday, November 20-21, 2027. Hours and vendor fee not published in the post.\nListing type: Vendor call\nTheme: Christmas craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
-  "fees": "",
+  "fees": "not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3302,17 +3302,6 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Junky Treasure Vintage Market",
-  "date": "2027-02-20",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Knox Presbyterian Church (Geneva Hall), 120 Lisgar St, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Vintage market in Geneva Hall at Knox Presbyterian Church, looking for vintage and antique resellers; clothing and decor welcome. Booths: 6x8 $65 (18 spots, preferably clothing racks only), 8x8 $75 (6 spots), 10x10 $85 (1 spot).\nListing type: Vendor call\nTheme: Vintage and antique market\nVendor types wanted: Vintage and antique resellers (clothing and decor welcome)\nFee: $65 (6x8 booth) / $75 (8x8) / $85 (10x10)\nHours: 10:00 AM - 4:00 PM\nHow to apply: Fill out the Google application form linked in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2302841020270024/",
-  "fees": "$65 (6x8 booth) / $75 (8x8) / $85 (10x10)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
