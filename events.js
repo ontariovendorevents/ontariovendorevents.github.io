@@ -2220,6 +2220,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Rooted in Love Market",
+  "date": "2027-05-08",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
+  "city": "Ingersoll",
+  "region": "London & Area",
+  "description": "Mother's Day vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Mother's Day\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nContact: elapierre@ironmaidenweldworks.ca",
+  "fees": "$30/table or 2/$50",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bloom & Browse Mother's Day Market",
   "date": "2027-05-09",
   "time": "10 a.m.–4 p.m.",
@@ -3048,6 +3059,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ghouls and Goods Market",
+  "date": "2027-10-23",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
+  "city": "Ingersoll",
+  "region": "London & Area",
+  "description": "Halloween vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets. Limited spaces available.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Halloween\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications\nContact: elapierre@ironmaidenweldworks.ca",
+  "fees": "$30/table or 2/$50",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
