@@ -3303,5 +3303,16 @@ window.EVENTS_REFRESH = [
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Junky Treasure Vintage Market",
+  "date": "2027-02-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Knox Presbyterian Church (Geneva Hall), 120 Lisgar St, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Vintage market in Geneva Hall at Knox Presbyterian Church, looking for vintage and antique resellers; clothing and decor welcome. Booths: 6x8 $65 (18 spots, preferably clothing racks only), 8x8 $75 (6 spots), 10x10 $85 (1 spot).\nListing type: Vendor call\nTheme: Vintage and antique market\nVendor types wanted: Vintage and antique resellers (clothing and decor welcome)\nFee: $65 (6x8 booth) / $75 (8x8) / $85 (10x10)\nHours: 10:00 AM - 4:00 PM\nHow to apply: Fill out the Google application form linked in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2302841020270024/",
+  "fees": "$65 (6x8 booth) / $75 (8x8) / $85 (10x10)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
