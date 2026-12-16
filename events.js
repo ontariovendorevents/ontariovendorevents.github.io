@@ -1083,14 +1083,14 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Oakville Indoor Community Market (Lorvale Academy)",
+  "title": "2027 Oakville Chinese New Year Market",
   "date": "2027-01-30",
-  "time": "4 p.m.–6 p.m.",
+  "time": "2 p.m.–6 p.m.",
   "location": "Lorvale Academy, 373 Wyecroft Rd, Oakville, ON",
   "city": "Oakville",
   "region": "Halton Region",
-  "description": "Indoor community market at Lorvale Academy in Oakville — free admission for the public. The vendor fee is $100 plus a $100 refundable security deposit; the full $200 is payable upfront via e-Transfer, and the $100 security deposit will be returned within 7 days after the event, provided the refund conditions are met.\nListing type: Vendor call\nTheme: Community market\nHours: 4:00 PM - 6:00 PM\nVendor types wanted: Food, drinks, handmade crafts, gifts, clothing, accessories, games and activities\nHow to apply: see the source post\nSource: https://facebook.com/groups/145130302589219/permalink/2652655228503368/",
-  "fees": "$100 + $100 refundable security deposit — full $200 payable upfront by e-Transfer, deposit returned within 7 days after the event if refund conditions are met",
+  "description": "2027 Oakville Chinese New Year Market at Lorvale Academy — indoor event, free public admission, all vendors welcome regardless of cultural background (food, drinks, handmade crafts, gifts, clothing, accessories, games and activities). Organizer notes last year's event welcomed approximately 200 attendees, with extended market hours this year. Vendor applications subject to approval.\nListing type: Vendor call\nTheme: Chinese New Year\nHours: 2:00 PM - 6:00 PM\nVendor types wanted: Food, drinks, handmade crafts, gifts, clothing, accessories, games and activities\nHow-to-apply: DM Lorvale Academy on Facebook with a brief description or photos of what you sell or offer\nOrganizer: Lorvale Academy\nSource: https://facebook.com/groups/524928052267953/permalink/1643675537059860/\nNote: An earlier listing for this date/venue mentioned a $100 refundable security deposit on top of the fee — confirm current terms with the organizer.\nFee: $100 CAD",
+  "fees": "$100 CAD",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1721,6 +1721,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Petals & Pop-Ups Spring Market (Eleven Eleven Events)",
+  "date": "2027-03-14",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Best Western Lamplighter Inn, 591 Wellington Rd, London, ON",
+  "city": "London",
+  "region": "London & Area",
+  "description": "Petals & Pop-Ups Spring Market by Eleven Eleven Events at the Best Western Lamplighter Inn in London. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Spring\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-03-20",
   "time": "Time not listed",
@@ -2031,6 +2042,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Eleven Eleven Spring Market (Woodstock)",
+  "date": "2027-04-17",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Woodstock Fairgrounds, 875 Nellis St, Woodstock, ON",
+  "city": "Woodstock",
+  "region": "London & Area",
+  "description": "Spring market by Eleven Eleven Events at Woodstock Fairgrounds. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Spring\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FanCon Niagara",
   "date": "2027-04-24",
   "time": "10 a.m.–4 p.m.",
@@ -2231,6 +2253,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Mother's Day Drop In and Vendor Show — Little Hobby Hill Farm",
+  "date": "2027-05-08",
+  "time": "11 a.m.–2 p.m.",
+  "location": "Little Hobby Hill Farm, 333624 Plank Line, Salford, ON",
+  "city": "Salford",
+  "region": "London & Area",
+  "description": "Annual Mother's Day Drop In and Vendor Show at Little Hobby Hill Farm in Salford. Vendors of all kinds wanted.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 11:00 AM - 2:00 PM\nHow-to-apply: Email littlehobbyhillfarm@gmail.com to inquire and register\nContact: littlehobbyhillfarm@gmail.com\nOrganizer: Little Hobby Hill Farm\nSource: https://facebook.com/groups/524928052267953/permalink/1642463940514353/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bloom & Browse Mother's Day Market",
   "date": "2027-05-09",
   "time": "10 a.m.–4 p.m.",
@@ -2260,6 +2293,17 @@ window.EVENTS_REFRESH = [
   "city": "Union",
   "region": "London & Area",
   "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Mother's Day Market (Eleven Eleven Events)",
+  "date": "2027-05-09",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Best Western Lamplighter Inn, 591 Wellington Rd, London, ON",
+  "city": "London",
+  "region": "London & Area",
+  "description": "Mother's Day Market by Eleven Eleven Events at the Best Western Lamplighter Inn in London. Organizer lists 80+ vendors.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 11:00 AM - 4:00 PM\nHow-to-apply: Applications via www.elevenelevenevents.ca (organizer said applications would be released the week of Dec 15, 2026)\nOrganizer: Eleven Eleven Events\nSource: https://facebook.com/groups/939823287500506/permalink/1716325706516923/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
