@@ -2907,6 +2907,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Summer Send-Off Market",
+  "date": "2027-09-04",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Ingersoll Pipe Band Hall, 108 Wonham St S, Ingersoll, ON",
+  "city": "Ingersoll",
+  "region": "London & Area",
+  "description": "Summer send-off vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Summer\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications",
+  "fees": "$30/table or 2/$50",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Sunday Market at Watson Farms",
   "date": "2027-09-05",
   "time": "10 a.m.–3 p.m.",
