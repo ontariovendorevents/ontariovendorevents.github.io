@@ -3314,5 +3314,16 @@ window.EVENTS_REFRESH = [
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ajax Buttertart Festival",
+  "date": "2027-03-27",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Ajax Community Centre (HMS Room), 75 Centennial Rd, Ajax, ON L1S 4S4",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Ajax's first Buttertart Festival, hosted by Ajax Markets, in the HMS Room at Ajax Community Centre. Butter tarts, baked goods, food, artisans and more.\nListing type: Vendor call\nOrganizer: Ajax Markets\nTheme: Buttertart festival\nVendor types wanted: Butter tart bakers, baked goods, food vendors, artisans\nHours: 10:00 AM - 4:00 PM\nHow to apply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nApply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nContact: ajaxmarkets@gmail.com\nSource: https://www.facebook.com/61574565750480/posts/122187886280818858/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
