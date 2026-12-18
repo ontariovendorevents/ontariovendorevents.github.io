@@ -3325,5 +3325,39 @@ window.EVENTS_REFRESH = [
   "description": "Ajax's first Buttertart Festival, hosted by Ajax Markets, in the HMS Room at Ajax Community Centre. Butter tarts, baked goods, food, artisans and more.\nListing type: Vendor call\nOrganizer: Ajax Markets\nTheme: Buttertart festival\nVendor types wanted: Butter tart bakers, baked goods, food vendors, artisans\nHours: 10:00 AM - 4:00 PM\nHow to apply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nApply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nContact: ajaxmarkets@gmail.com\nSource: https://www.facebook.com/61574565750480/posts/122187886280818858/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Treasure Trail Pop-Up Christmas Market",
+  "date": "2026-12-19",
+  "endDate": "2026-12-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Treasure Trail, 1407 Main St N, Callander, ON",
+  "city": "Callander",
+  "region": "Rest of Ontario",
+  "description": "Pop-up Christmas market at Treasure Trail in Callander, Saturday and Sunday, 10 AM-4 PM both days. A few vendor spaces were still available when posted Dec 17.\nListing type: Vendor call\nTheme: Christmas market\nVendor types wanted: Market vendors\nFee: $25 per table\nHours: 10:00 AM - 4:00 PM both days\nHow to apply: Email the organizer to secure a spot (see source post)\nSource: https://facebook.com/groups/928779888431857/permalink/1641432113833294/",
+  "fees": "$25 per table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Fall In Love With Gluten Free Market",
+  "date": "2027-02-06",
+  "time": "11 a.m.–3 p.m.",
+  "location": "48 Shearer St, Kemptville, ON",
+  "city": "Kemptville",
+  "region": "Rest of Ontario",
+  "description": "100% gluten-free market in Kemptville, hosted by Nonna's Block Homestyle Foods. Spots were filling up when posted, with a few vendor spaces still open.\nListing type: Vendor call\nTheme: Gluten-free market\nVendor types wanted: Gluten-free food and product vendors\nHours: 11:00 AM - 3:00 PM\nHow to apply: Message the organizer through the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2304042236816569/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "JV Events Retro Expo",
+  "date": "2027-02-21",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Masonic Hall, 132 Foster Ave, Belleville, ON",
+  "city": "Belleville",
+  "region": "Kingston & Area",
+  "description": "Retro expo presented by JV Events: comic books, action figures, cards and household goods, with a meet and greet. Admission $5, kids under 10 free. Additional vendor spaces and sponsorships available.\nListing type: Vendor call\nTheme: Retro / collectibles expo\nVendor types wanted: Comics, action figures, cards, household goods\nHours: 10:00 AM - 3:00 PM\nHow to apply: Contact JV Events through the source post\nSource: https://facebook.com/groups/324696529374001/permalink/1693851842458456/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
