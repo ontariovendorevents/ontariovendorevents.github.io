@@ -744,7 +744,7 @@ window.EVENTS_REFRESH = [
   "location": "Peterborough Lions Club Community Centre, 347 Burnham St, Peterborough, ON",
   "city": "Peterborough",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nFee: $55 per table (additional table $15, 2 chairs included)",
+  "description": "⚠️ Venue booking not yet confirmed — verify with the venue/organizer before paying any booth fee.\nValentine's pop-up market at the Peterborough Lions Club Community Centre with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series, which continues in Norwood on Jan 16, 23 and 30.\nListing type: Vendor market\nTheme: Valentine's Day\nAdmission: Free\nHours: 10:00 AM - 5:00 PM\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nFee: $55 per table (additional table $15, 2 chairs included)",
   "fees": "$55 per table (additional table $15, 2 chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
