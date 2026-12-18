@@ -513,6 +513,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Treasure Trail Pop-Up Christmas Market",
+  "date": "2026-12-19",
+  "endDate": "2026-12-20",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Treasure Trail, 1407 Main St N, Callander, ON",
+  "city": "Callander",
+  "region": "Rest of Ontario",
+  "description": "Pop-up Christmas market at Treasure Trail in Callander, Saturday and Sunday, 10 AM-4 PM both days. A few vendor spaces were still available when posted Dec 17.\nListing type: Vendor call\nTheme: Christmas market\nVendor types wanted: Market vendors\nFee: $25 per table\nHours: 10:00 AM - 4:00 PM both days\nHow to apply: Email the organizer to secure a spot (see source post)\nSource: https://facebook.com/groups/928779888431857/permalink/1641432113833294/",
+  "fees": "$25 per table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "WinterFest Hamilton",
   "date": "2026-12-19",
   "endDate": "2026-12-20",
@@ -1127,6 +1139,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Fall In Love With Gluten Free Market",
+  "date": "2027-02-06",
+  "time": "11 a.m.–3 p.m.",
+  "location": "48 Shearer St, Kemptville, ON",
+  "city": "Kemptville",
+  "region": "Rest of Ontario",
+  "description": "100% gluten-free market in Kemptville, hosted by Nonna's Block Homestyle Foods. Spots were filling up when posted, with a few vendor spaces still open.\nListing type: Vendor call\nTheme: Gluten-free market\nVendor types wanted: Gluten-free food and product vendors\nHours: 11:00 AM - 3:00 PM\nHow to apply: Message the organizer through the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2304042236816569/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Love & Local Market",
   "date": "2027-02-06",
   "time": "12 p.m.–5 p.m.",
@@ -1389,6 +1412,17 @@ window.EVENTS_REFRESH = [
   "city": "Mississauga",
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "JV Events Retro Expo",
+  "date": "2027-02-21",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Masonic Hall, 132 Foster Ave, Belleville, ON",
+  "city": "Belleville",
+  "region": "Kingston & Area",
+  "description": "Retro expo presented by JV Events: comic books, action figures, cards and household goods, with a meet and greet. Admission $5, kids under 10 free. Additional vendor spaces and sponsorships available.\nListing type: Vendor call\nTheme: Retro / collectibles expo\nVendor types wanted: Comics, action figures, cards, household goods\nHours: 10:00 AM - 3:00 PM\nHow to apply: Contact JV Events through the source post\nSource: https://facebook.com/groups/324696529374001/permalink/1693851842458456/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1851,6 +1885,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 9 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Easter weekend edition of the Winona Gardens winter market series (the weekly Saturday run, Jan 23 – Mar 20, runs 10 AM – 3 PM)\nListing type: Vendor call\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Ajax Buttertart Festival",
+  "date": "2027-03-27",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Ajax Community Centre (HMS Room), 75 Centennial Rd, Ajax, ON L1S 4S4",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Ajax's first Buttertart Festival, hosted by the organizer, in the HMS Room at Ajax Community Centre. Butter tarts, baked goods, food, artisans and more.\nListing type: Vendor call\nOrganizer: Ajax Markets\nTheme: Buttertart festival\nVendor types wanted: Butter tart bakers, baked goods, food vendors, artisans\nHours: 10:00 AM - 4:00 PM\nHow to apply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nApply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nSource: organizer\\'s Facebook post",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3313,51 +3358,6 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ajax Buttertart Festival",
-  "date": "2027-03-27",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Ajax Community Centre (HMS Room), 75 Centennial Rd, Ajax, ON L1S 4S4",
-  "city": "Ajax",
-  "region": "Durham Region",
-  "description": "Ajax's first Buttertart Festival, hosted by Ajax Markets, in the HMS Room at Ajax Community Centre. Butter tarts, baked goods, food, artisans and more.\nListing type: Vendor call\nOrganizer: Ajax Markets\nTheme: Buttertart festival\nVendor types wanted: Butter tart bakers, baked goods, food vendors, artisans\nHours: 10:00 AM - 4:00 PM\nHow to apply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nApply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nContact: ajaxmarkets@gmail.com\nSource: https://www.facebook.com/61574565750480/posts/122187886280818858/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Treasure Trail Pop-Up Christmas Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Treasure Trail, 1407 Main St N, Callander, ON",
-  "city": "Callander",
-  "region": "Rest of Ontario",
-  "description": "Pop-up Christmas market at Treasure Trail in Callander, Saturday and Sunday, 10 AM-4 PM both days. A few vendor spaces were still available when posted Dec 17.\nListing type: Vendor call\nTheme: Christmas market\nVendor types wanted: Market vendors\nFee: $25 per table\nHours: 10:00 AM - 4:00 PM both days\nHow to apply: Email the organizer to secure a spot (see source post)\nSource: https://facebook.com/groups/928779888431857/permalink/1641432113833294/",
-  "fees": "$25 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Fall In Love With Gluten Free Market",
-  "date": "2027-02-06",
-  "time": "11 a.m.–3 p.m.",
-  "location": "48 Shearer St, Kemptville, ON",
-  "city": "Kemptville",
-  "region": "Rest of Ontario",
-  "description": "100% gluten-free market in Kemptville, hosted by Nonna's Block Homestyle Foods. Spots were filling up when posted, with a few vendor spaces still open.\nListing type: Vendor call\nTheme: Gluten-free market\nVendor types wanted: Gluten-free food and product vendors\nHours: 11:00 AM - 3:00 PM\nHow to apply: Message the organizer through the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2304042236816569/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "JV Events Retro Expo",
-  "date": "2027-02-21",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Masonic Hall, 132 Foster Ave, Belleville, ON",
-  "city": "Belleville",
-  "region": "Kingston & Area",
-  "description": "Retro expo presented by JV Events: comic books, action figures, cards and household goods, with a meet and greet. Admission $5, kids under 10 free. Additional vendor spaces and sponsorships available.\nListing type: Vendor call\nTheme: Retro / collectibles expo\nVendor types wanted: Comics, action figures, cards, household goods\nHours: 10:00 AM - 3:00 PM\nHow to apply: Contact JV Events through the source post\nSource: https://facebook.com/groups/324696529374001/permalink/1693851842458456/",
-  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
