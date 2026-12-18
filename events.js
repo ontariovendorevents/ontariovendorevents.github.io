@@ -3359,5 +3359,17 @@ window.EVENTS_REFRESH = [
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "VOW MART Booth Rental (Woodside Square Mall)",
+  "date": "2026-12-18",
+  "endDate": "2027-03-18",
+  "time": "Time not listed",
+  "location": "Woodside Square Mall, 1571 Sandhurst Circle, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Ongoing booth rental inside VOW MART at Woodside Square Mall (Finch/McCowan), Toronto — this is an ongoing rental opportunity, not a single dated market. Listed Dec 18, 2026 to Mar 18, 2027 (maximum rental term).\nStandard Booth (4x8 ft): $60/week trial or $300/month.\nVIP Shelf Booth: $120/week or $600/month.\nRental term: 1-month minimum, 3-month maximum.\nListing type: Vendor call\nOrganizer: VOW MART\nFee: $300/month standard ($60/week trial); VIP shelf $120/week or $600/month\nHow to apply: Contact the VOW MART in-store team at Woodside Square Mall\nContact: VOW MART in-store team\nSource: https://www.facebook.com/groups/970891068753301/permalink/1036586852183722/",
+  "fees": "$300/month standard ($60/week trial); VIP shelf $120/week or $600/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
