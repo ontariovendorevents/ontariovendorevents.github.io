@@ -1235,8 +1235,8 @@ window.EVENTS_REFRESH = [
   "location": "Kingston Shrine Club, 3260 Princess St, Kingston, ON",
   "city": "Kingston",
   "region": "Kingston & Area",
-  "description": "Made with Love Market — a vendor market presented by RJ Vendor Events at the Kingston Shrine Club. Vendor setup runs 7:30–9:00 AM. Registration is open.\nTheme: TBD\nFee: $50 per table\nHow to apply: see the source post\nHours: 9:00 AM – 3:00 PM\nSource: https://facebook.com/groups/3489789037828435/permalink/3610410265766311/",
-  "fees": "",
+  "description": "Vendor market presented by RJ Vendor Events at the Kingston Shrine Club. Vendor setup runs 7:30–9:00 AM. Registration is open.\nTheme: TBD\nHours: 9:00 AM – 3:00 PM\nOrganizer: RJ Vendor Events\nFee: $50 per table\nHow to apply: Email rjvendorevents@gmail.com — include your business name and photos of your work (or PM RJ Vendor Events)\nSource: https://facebook.com/groups/3489789037828435/permalink/3610410265766311/\nSource: https://facebook.com/groups/3489789037828435/permalink/3708783802595623/",
+  "fees": "$50 per table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1876,8 +1876,8 @@ window.EVENTS_REFRESH = [
   "location": "Kingston Shrine Club, 3260 Princess St, Kingston, ON",
   "city": "Kingston",
   "region": "Kingston & Area",
-  "description": "Hop Into Spring Market — a spring vendor market presented by RJ Vendor Events at the Kingston Shrine Club. Vendor setup runs 8:00–9:00 AM.\nTheme: Spring\nFee: $50 per table\nHow to apply: see the source post\nHours: 9:00 AM – 3:00 PM\nSource: https://facebook.com/groups/3489789037828435/permalink/3610410265766311/",
-  "fees": "",
+  "description": "Spring vendor market presented by RJ Vendor Events at the Kingston Shrine Club. Vendor setup runs 8:00–9:00 AM.\nTheme: Spring\nHours: 9:00 AM – 3:00 PM\nOrganizer: RJ Vendor Events\nFee: $50 per table\nHow to apply: PM or email RJ Vendor Events to reserve your spot (rjvendorevents@gmail.com)\nSource: https://facebook.com/groups/3489789037828435/permalink/3610410265766311/\nSource: https://facebook.com/groups/3489789037828435/permalink/3708783802595623/",
+  "fees": "$50 per table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
