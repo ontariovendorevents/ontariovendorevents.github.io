@@ -1522,6 +1522,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Woodstock Pet Expo",
+  "date": "2027-03-05",
+  "endDate": "2027-03-06",
+  "time": "Time not listed",
+  "location": "Woodstock Fairgrounds, 875 Nellis St, Woodstock, ON",
+  "city": "Woodstock",
+  "region": "London & Area",
+  "description": "4th Annual Woodstock Pet Expo by KB Events Canada, indoors at Woodstock Fairgrounds.\nHours: Friday Mar 5, 2027, 5-8 PM; Saturday Mar 6, 2027, 10 AM-4 PM.\nVendor spaces include 1 8ft table and 2 chairs; electricity $15/day extra. Vendors must sign up for both days.\nListing type: Vendor market\nOrganizer: KB Events Canada\nFee: $125/day 10x10 indoor; $200/day double booth 20x10; $125/day food truck; both days required\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSfVmEnZVMX6AZWAYZndFfTusE5h8CtVGKL44gPrj5t9SKk8ew/viewform?usp=header\nContact: kb.eventscanada@gmail.com\nSource: https://www.kbeventscanada.com/vendor-portal",
+  "fees": "$125/day 10x10 indoor; $200/day double booth 20x10; $125/day food truck; both days required",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-03-06",
   "time": "Time not listed",
@@ -2110,6 +2122,18 @@ window.EVENTS_REFRESH = [
   "region": "Simcoe County",
   "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Paris Poutine & Mac n Cheese Fest",
+  "date": "2027-04-17",
+  "endDate": "2027-04-18",
+  "time": "Time not listed",
+  "location": "Paris Fairgrounds, 139 Silver St, Paris, ON",
+  "city": "Paris",
+  "region": "Rest of Ontario",
+  "description": "Paris Poutine & Mac n Cheese Fest by KB Events Canada at Paris Fairgrounds. Vendors/artisans indoors; food vendors in the front parking lot (separate food application form linked from the vendor portal).\nHours: Saturday Apr 17 and Sunday Apr 18, 2027, 11 AM-4 PM both days.\nIndoor vendor spaces include 1 8ft table and 2 chairs; electricity $15/day extra. Vendors must sign up for both days.\nListing type: Vendor market\nOrganizer: KB Events Canada\nFee: $125/day 8x8 indoor; $200/day double booth 8x16; food vendors $150-$300/day outdoors; both days required\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSe1S_Sl4XMJcZeB6o9CrO0K3UYsG6_mGoygs__mQrvP8dorsA/viewform?usp=header\nContact: kb.eventscanada@gmail.com\nSource: https://www.kbeventscanada.com/vendor-portal",
+  "fees": "$125/day 8x8 indoor; $200/day double booth 8x16; food vendors $150-$300/day outdoors; both days required",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
