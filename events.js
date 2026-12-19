@@ -1180,7 +1180,7 @@ window.EVENTS_REFRESH = [
   "location": "Port of Whitby Marina, 301 Watson St W, Whitby, ON",
   "city": "Whitby",
   "region": "Durham Region",
-  "description": "Winter Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Winter\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow-to-apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/",
+  "description": "Winter Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Winter\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow to apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/\nOrganizer: Willow & Wildflower Events\nFee: $85\nPayment: Vendor payment made through a special link the organizer sends.\nVendor notes: Curated market; handmade/hand-crafted focus, only 1-2 vendors who do not hand make their products.",
   "fees": "$85",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1866,7 +1866,7 @@ window.EVENTS_REFRESH = [
   "location": "Port of Whitby Marina, 301 Watson St W, Whitby, ON",
   "city": "Whitby",
   "region": "Durham Region",
-  "description": "Easter Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Easter\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow-to-apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/",
+  "description": "Easter Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Easter\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow to apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/\nOrganizer: Willow & Wildflower Events\nFee: $85\nPayment: Vendor payment made through a special link the organizer sends.\nVendor notes: Curated market; handmade/hand-crafted focus, only 1-2 vendors who do not hand make their products.",
   "fees": "$85",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2332,7 +2332,7 @@ window.EVENTS_REFRESH = [
   "location": "Port of Whitby Marina, 301 Watson St W, Whitby, ON",
   "city": "Whitby",
   "region": "Durham Region",
-  "description": "Mother's Day Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow-to-apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/",
+  "description": "Mother's Day Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Mother's Day\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow to apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/\nOrganizer: Willow & Wildflower Events\nFee: $85\nPayment: Vendor payment made through a special link the organizer sends.\nVendor notes: Curated market; handmade/hand-crafted focus, only 1-2 vendors who do not hand make their products.",
   "fees": "$85",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2641,7 +2641,7 @@ window.EVENTS_REFRESH = [
   "location": "Port of Whitby Marina, 301 Watson St W, Whitby, ON",
   "city": "Whitby",
   "region": "Durham Region",
-  "description": "June Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Summer\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow-to-apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/",
+  "description": "June Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Summer\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow to apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/\nOrganizer: Willow & Wildflower Events\nFee: $85\nPayment: Vendor payment made through a special link the organizer sends.\nVendor notes: Curated market; handmade/hand-crafted focus, only 1-2 vendors who do not hand make their products.",
   "fees": "$85",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
