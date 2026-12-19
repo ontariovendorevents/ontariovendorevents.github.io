@@ -1218,6 +1218,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "The Maker's Market: The Valentine's Edit",
+  "date": "2027-02-06",
+  "time": "Time not listed",
+  "location": "Callander Community Centre, 1984 Swale St, Callander, ON",
+  "city": "Callander",
+  "region": "Rest of Ontario",
+  "description": "Valentine's market by The Maker's Market Inc. at Callander Community Centre, local makers and handmade goods.\nHours: Saturday Feb 6, 2027, 10 AM-2 PM.\nListing type: Vendor market\nOrganizer: The Maker's Market Inc.\nHow to apply: https://www.themakersmarketnorthbay.ca\nContact: info@themakersmarketnorthbay.ca\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid02bmubRuT7YrLyh3a2EPuN6M3KNY6e2wN8DyotCL1Bv7iMWnp1CAGzjW6uxBNkc3AWl&id=61579646339103",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Pokemon and other TCG Market",
   "date": "2027-02-07",
   "time": "11 a.m.–5 p.m.",
@@ -1314,6 +1325,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "The Maker's Market: Made with Love",
+  "date": "2027-02-13",
+  "time": "Time not listed",
+  "location": "Northgate Shopping Centre, 1500 Fisher St, North Bay, ON",
+  "city": "North Bay",
+  "region": "Rest of Ontario",
+  "description": "Made with Love Valentine's market by The Maker's Market Inc. at Northgate Shopping Centre, local makers and handmade goods.\nHours: Saturday Feb 13, 2027, 10 AM-6 PM.\nListing type: Vendor market\nOrganizer: The Maker's Market Inc.\nHow to apply: https://www.themakersmarketnorthbay.ca\nContact: info@themakersmarketnorthbay.ca\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid02bmubRuT7YrLyh3a2EPuN6M3KNY6e2wN8DyotCL1Bv7iMWnp1CAGzjW6uxBNkc3AWl&id=61579646339103",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1528,6 +1550,17 @@ window.EVENTS_REFRESH = [
   "region": "Ottawa",
   "description": "Ramadan & Eid Expos 2027 at the Nepean Sportsplex in Ottawa (Hall A&B, Gate 3) — a three-date shopping expo series for Ramadan and Eid: Sat Jan 23, Sat Feb 27 and Sat Mar 6, 2027. Middle vendor spots are open. Every spot includes a 6-foot table, two chairs, a tablecloth and Wi-Fi. Free entry and free parking for guests.\nListing type: Vendor call\nHours: 11:00 AM - 9:00 PM\nTheme: Ramadan & Eid shopping expo\nHow-to-apply: Register via the Google Forms link in the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2293661207854672/\nFee: $220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
   "fees": "$220 (1 day); $400 (2 days); $580 (all 3 days) — early bird until Dec 15",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "The CanGeek Collectors Market",
+  "date": "2027-02-27",
+  "time": "Time not listed",
+  "location": "Burrows Hall Community Centre, 1081 Progress Ave, Scarborough, ON",
+  "city": "Scarborough",
+  "region": "Toronto",
+  "description": "Collectibles market: cards, comics, toys, board and video games, Funko POPs, arts and crafts. Free admission.\nHours: Saturday Feb 27, 2027, 11 AM-4 PM.\nAdmission: Free.\nListing type: Vendor market\nOrganizer: CanGeek Games and Collectibles\nFee: $70 (provide your own table); $80 (table rental)\nHow to apply: https://cangeek.com/cangeekcollectorsmarket\nSource: https://www.facebook.com/reel/1152369037499928/",
+  "fees": "$70 (provide your own table); $80 (table rental)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2733,6 +2766,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Toronto Outdoor Art Fair",
+  "date": "2027-07-09",
+  "endDate": "2027-07-11",
+  "time": "Time not listed",
+  "location": "Nathan Phillips Square, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "66th Toronto Outdoor Art Fair (TOAF66), juried outdoor and online art fair at Nathan Phillips Square. Call for Artists open; deadline Monday March 8, 2027, 1 PM ET. Application fee $50 regular / $30 student, late fee $50 additional from March 1, 2027.\nListing type: Vendor market\nOrganizer: Toronto Outdoor Art Fair\nFee: $875 regular 10x10 booth; $545 student; $1,040 prime; plus $50 application fee ($30 student)\nHow to apply: https://toaf.ca/call-for-artists/\nSource: https://toaf.ca/what-does-it-cost/",
+  "fees": "$875 regular 10x10 booth; $545 student; $1,040 prime; plus $50 application fee ($30 student)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-07-10",
   "time": "9 a.m.–3 p.m.",
@@ -3052,6 +3097,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Whiskey & Walnut Courtice Sunday Market at Sir Monty's in Courtice — the market runs on the first Sundays of June through October 2027. Vendor applications are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Sunday market\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $45 per date or $200 for all 5 dates / $80 food truck",
   "fees": "$45 per date or $200 for all 5 dates / $80 food truck",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Labour Day Local Luau",
+  "date": "2027-09-06",
+  "time": "Time not listed",
+  "location": "Purple Hill Country Hall, 20903 Purple Hill Rd, Thorndale, ON",
+  "city": "Thorndale",
+  "region": "Rest of Ontario",
+  "description": "3rd Annual Labour Day Local Luau by Eleven Eleven Events, family-friendly artisan market with food trucks, live entertainment and pony rides.\nHours: Monday Sep 6, 2027, 10 AM-3 PM.\nListing type: Vendor market\nOrganizer: Eleven Eleven Events\nFee: $80 outdoor 10x10; $120 indoor 6 ft table; $80 upstairs indoor; $150 10x10 booth; $25 kidpreneur\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSc9tibdpMEn92rGx2UC6TSWbfQ8rWzrUp9z1fZBaIEuFD50-w/viewform?usp=header\nSource: https://elevenelevenevents.ca",
+  "fees": "$80 outdoor 10x10; $120 indoor 6 ft table; $80 upstairs indoor; $150 10x10 booth; $25 kidpreneur",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
