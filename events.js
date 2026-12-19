@@ -234,6 +234,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "VOW MART Booth Rental (Woodside Square Mall)",
+  "date": "2026-12-18",
+  "endDate": "2027-03-18",
+  "time": "Time not listed",
+  "location": "Woodside Square Mall, 1571 Sandhurst Circle, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Ongoing booth rental inside VOW MART at Woodside Square Mall (Finch/McCowan), Toronto — this is an ongoing rental opportunity, not a single dated market. Listed Dec 18, 2026 to Mar 18, 2027 (maximum rental term).\nStandard Booth (4x8 ft): $60/week trial or $300/month.\nVIP Shelf Booth: $120/week or $600/month.\nRental term: 1-month minimum, 3-month maximum.\nListing type: Vendor call\nOrganizer: VOW MART\nFee: $300/month standard ($60/week trial); VIP shelf $120/week or $600/month\nHow to apply: Contact the VOW MART in-store team at Woodside Square Mall\nContact: VOW MART in-store team\nSource: https://www.facebook.com/groups/970891068753301/permalink/1036586852183722/",
+  "fees": "$300/month standard ($60/week trial); VIP shelf $120/week or $600/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Astorville Christmas Market",
   "date": "2026-12-19",
   "time": "10 a.m.–2 p.m.",
@@ -1117,6 +1129,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Ancaster Chili, Chocolate & Cinnamon Fest",
+  "date": "2027-02-05",
+  "endDate": "2027-02-06",
+  "time": "6 p.m.–3 p.m.",
+  "location": "Ancaster Fairgrounds, 630 Trinity Road S, Jerseyville, ON",
+  "city": "Jerseyville",
+  "region": "Hamilton",
+  "description": "Chili, Chocolate & Cinnamon Fest at the Ancaster Winter Market, presented by ALL Canadian Events at Ancaster Fairgrounds.\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Winter market / food festival\nVendor types wanted: Artisans, food/drink vendors, chili vendors\nHours: Fri Feb 5, 6:00 PM - 9:00 PM; Sat Feb 6, 11:00 AM - 3:00 PM\nFee: $250 artisan table / $293 food-drink table (both days)\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
+  "fees": "$250 artisan table / $293 food-drink table (both days)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-02-06",
   "time": "Time not listed",
@@ -1484,6 +1508,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Paris Chocolate & Wine Fest",
+  "date": "2027-02-27",
+  "endDate": "2027-02-28",
+  "time": "Time not listed",
+  "location": "Paris Fairgrounds, 139 Silver St, Paris, ON",
+  "city": "Paris",
+  "region": "Rest of Ontario",
+  "description": "3rd Annual Paris Chocolate & Wine Fest by KB Events Canada, indoors at Paris Fairgrounds. Chocolate, wine, specialty treats, vendors and artisans.\nHours: Saturday Feb 27, 2027, 11 AM-4 PM; Sunday Feb 28, 2027, 11 AM-3 PM.\nAdmission: $5 for the weekend; children 12 and under free.\nTickets: https://www.kbeventscanada.com/events/paris-chocolate-wine-fest\nVendor spaces include 1 8ft table and 2 chairs; electricity $15/day extra. Vendors must sign up for both days.\nListing type: Vendor market\nOrganizer: KB Events Canada\nFee: $125/day (8x8 ft); $200/day double booth (16x8 ft); both days required; wineries 50% off\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdnceCgw3xDZKCs0tBmvIaK12KmKcJbcpicJ3klZO-Ub0B7vw/viewform?usp=header\nContact: kb.eventscanada@gmail.com\nSource: https://www.kbeventscanada.com/events/paris-chocolate-wine-fest",
+  "fees": "$125/day (8x8 ft); $200/day double booth (16x8 ft); both days required; wineries 50% off",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Ramadan & Eid Expos 2027",
   "date": "2027-02-27",
   "time": "11 a.m.–9 p.m.",
@@ -1594,6 +1630,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "London ButterTart Festival & Winter Market",
+  "date": "2027-03-06",
+  "time": "11 a.m.–4 p.m.",
+  "location": "Westmount Shopping Centre (Old Sears Store), 785 Wonderland Rd S, London, ON N6K 3C2",
+  "city": "London",
+  "region": "London & Area",
+  "description": "London ButterTart Festival & Winter Market presented by ALL Canadian Events at Westmount Shopping Centre (old Sears store).\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Buttertart festival / winter market\nVendor types wanted: Butter tart bakers, food vendors, artisans\nHours: 11:00 AM - 4:00 PM\nFee: $185 table\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
+  "fees": "$185 table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1730,6 +1777,18 @@ window.EVENTS_REFRESH = [
   "region": "Simcoe County",
   "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Paris Winter Carnival Market",
+  "date": "2027-03-13",
+  "endDate": "2027-03-14",
+  "time": "11 a.m.–3 p.m.",
+  "location": "Paris Fairgrounds, 139 Silver Street, Paris, ON N3L 1V5",
+  "city": "Paris",
+  "region": "Rest of Ontario",
+  "description": "Paris Winter Carnival Market presented by ALL Canadian Events, indoors at Paris Fairgrounds.\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Winter carnival market\nVendor types wanted: Artisans, makers, bakers, food vendors\nHours: Sat Mar 13 and Sun Mar 14, 11:00 AM - 3:00 PM\nFee: $290 standard indoor (both days)\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
+  "fees": "$290 standard indoor (both days)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2416,6 +2475,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Paris ButterTart Festival & Spring Market",
+  "date": "2027-05-22",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Paris Fairgrounds, 139 Silver Street, Paris, ON N3L 1V5",
+  "city": "Paris",
+  "region": "Rest of Ontario",
+  "description": "Paris ButterTart Festival & Spring Market presented by ALL Canadian Events at Paris Fairgrounds.\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Buttertart festival / spring market\nVendor types wanted: Butter tart bakers, food vendors, food trucks, artisans\nHours: 10:00 AM - 4:00 PM\nFee: $180 outdoor 10x10 / $230 food truck\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
+  "fees": "$180 outdoor 10x10 / $230 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3358,64 +3428,6 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)",
   "fees": "$50 (includes table + 2 chairs)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "VOW MART Booth Rental (Woodside Square Mall)",
-  "date": "2026-12-18",
-  "endDate": "2027-03-18",
-  "time": "Time not listed",
-  "location": "Woodside Square Mall, 1571 Sandhurst Circle, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Ongoing booth rental inside VOW MART at Woodside Square Mall (Finch/McCowan), Toronto — this is an ongoing rental opportunity, not a single dated market. Listed Dec 18, 2026 to Mar 18, 2027 (maximum rental term).\nStandard Booth (4x8 ft): $60/week trial or $300/month.\nVIP Shelf Booth: $120/week or $600/month.\nRental term: 1-month minimum, 3-month maximum.\nListing type: Vendor call\nOrganizer: VOW MART\nFee: $300/month standard ($60/week trial); VIP shelf $120/week or $600/month\nHow to apply: Contact the VOW MART in-store team at Woodside Square Mall\nContact: VOW MART in-store team\nSource: https://www.facebook.com/groups/970891068753301/permalink/1036586852183722/",
-  "fees": "$300/month standard ($60/week trial); VIP shelf $120/week or $600/month",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ancaster Chili, Chocolate & Cinnamon Fest",
-  "date": "2027-02-05",
-  "endDate": "2027-02-06",
-  "time": "6 p.m.–3 p.m.",
-  "location": "Ancaster Fairgrounds, 630 Trinity Road S, Jerseyville, ON",
-  "city": "Jerseyville",
-  "region": "Hamilton",
-  "description": "Chili, Chocolate & Cinnamon Fest at the Ancaster Winter Market, presented by ALL Canadian Events at Ancaster Fairgrounds.\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Winter market / food festival\nVendor types wanted: Artisans, food/drink vendors, chili vendors\nHours: Fri Feb 5, 6:00 PM - 9:00 PM; Sat Feb 6, 11:00 AM - 3:00 PM\nFee: $250 artisan table / $293 food-drink table (both days)\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
-  "fees": "$250 artisan table / $293 food-drink table (both days)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "London ButterTart Festival & Winter Market",
-  "date": "2027-03-06",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Westmount Shopping Centre (Old Sears Store), 785 Wonderland Rd S, London, ON N6K 3C2",
-  "city": "London",
-  "region": "London & Area",
-  "description": "London ButterTart Festival & Winter Market presented by ALL Canadian Events at Westmount Shopping Centre (old Sears store).\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Buttertart festival / winter market\nVendor types wanted: Butter tart bakers, food vendors, artisans\nHours: 11:00 AM - 4:00 PM\nFee: $185 table\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
-  "fees": "$185 table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Paris Winter Carnival Market",
-  "date": "2027-03-13",
-  "endDate": "2027-03-14",
-  "time": "11 a.m.–3 p.m.",
-  "location": "Paris Fairgrounds, 139 Silver Street, Paris, ON N3L 1V5",
-  "city": "Paris",
-  "region": "Rest of Ontario",
-  "description": "Paris Winter Carnival Market presented by ALL Canadian Events, indoors at Paris Fairgrounds.\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Winter carnival market\nVendor types wanted: Artisans, makers, bakers, food vendors\nHours: Sat Mar 13 and Sun Mar 14, 11:00 AM - 3:00 PM\nFee: $290 standard indoor (both days)\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
-  "fees": "$290 standard indoor (both days)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Paris ButterTart Festival & Spring Market",
-  "date": "2027-05-22",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Paris Fairgrounds, 139 Silver Street, Paris, ON N3L 1V5",
-  "city": "Paris",
-  "region": "Rest of Ontario",
-  "description": "Paris ButterTart Festival & Spring Market presented by ALL Canadian Events at Paris Fairgrounds.\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Buttertart festival / spring market\nVendor types wanted: Butter tart bakers, food vendors, food trucks, artisans\nHours: 10:00 AM - 4:00 PM\nFee: $180 outdoor 10x10 / $230 food truck\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nContact: info@allcanadianevents.com\nSource: https://allcanadianevents.com/applications/",
-  "fees": "$180 outdoor 10x10 / $230 food truck",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  }
 ];
