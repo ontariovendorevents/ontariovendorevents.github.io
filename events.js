@@ -1894,8 +1894,8 @@ window.EVENTS_REFRESH = [
   "location": "Ajax Community Centre (HMS Room), 75 Centennial Rd, Ajax, ON L1S 4S4",
   "city": "Ajax",
   "region": "Durham Region",
-  "description": "Ajax's first Buttertart Festival, hosted by the organizer, in the HMS Room at Ajax Community Centre. Butter tarts, baked goods, food, artisans and more.\nListing type: Vendor call\nOrganizer: Ajax Markets\nTheme: Buttertart festival\nVendor types wanted: Butter tart bakers, baked goods, food vendors, artisans\nHours: 10:00 AM - 4:00 PM\nHow to apply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nApply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nSource: organizer\\'s Facebook post",
-  "fees": "",
+  "description": "Ajax's first Buttertart Festival, hosted by the organizer, in the HMS Room at Ajax Community Centre. Butter tarts, baked goods, food, artisans and more.\nListing type: Vendor call\nOrganizer: Ajax Markets\nTheme: Buttertart festival\nVendor types wanted: Butter tart bakers, baked goods, food vendors, artisans\nHours: 10:00 AM - 4:00 PM\nHow to apply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nApply: https://forms.gle/sAUg2wAN3Kyjy9XVA\nSource: organizer\\'s Facebook post\nFee: $100",
+  "fees": "$100",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
