@@ -520,6 +520,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "2027 Summer Camp Fair",
+  "date": "2027-01-10",
+  "time": "Time not listed",
+  "location": "Guelph Farmers' Market, 2 Gordon Street, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "2027 Summer Camp Fair by Cool Aunt Creatives at Guelph Farmers' Market, Guelph. Free entry.\nHours: Sunday Jan 10, 2027, 10 AM-2 PM.\nVendor applications via organizer site. Payments via Square only; organizer does not accept e-transfer (organizer anti-scam note).\nVendor fee not published on organizer vendor-information page checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Cool Aunt Creatives\nHow to apply: https://coolauntcreatives.com/vendor-information\nSource: https://coolauntcreatives.com/events-calendar",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "CM Valentine's Pop-Up Market Event (Norwood)",
   "date": "2027-01-16",
   "time": "10 a.m.–5 p.m.",
@@ -877,6 +888,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Hillside Inside Craft Market",
+  "date": "2027-02-06",
+  "time": "Time not listed",
+  "location": "Royal City Mission, 50 Quebec Street, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Hillside Inside Craft Market by Hillside Festival at Royal City Mission, Guelph, part of Hillside Inside Feb 5-7, 2027.\nHours: Saturday Feb 6, 2027, 11 AM-5 PM.\nCraft vendor applications closed Dec 11, 2026.\nListing type: Vendor market\nOrganizer: Hillside Festival\nFee: $40 table\nHow to apply: Applications closed Dec 11, 2026 — see organizer site\nSource: https://ontariofestivals.ca/event/hillside-inside-2027-guelph-on/",
+  "fees": "$40 table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Love & Local Market",
   "date": "2027-02-06",
   "time": "12 p.m.–5 p.m.",
@@ -951,6 +973,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Winter Market at the Port of Whitby Marina — part of Willow & Wildflower Events' 2027 Marina Series of curated indoor markets for local makers, artisans, creatives and small businesses. Vendor fee is $85 for a 6 ft table space (vendors bring their own table and display); multi-date bundles are available across the series.\nListing type: Vendor call\nTheme: Winter\nHours: 10:00 AM - 4:00 PM\nAdmission: not stated\nHow to apply: https://forms.gle/BQatgwvKENngHgKaA\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28750763474594807/\nOrganizer: Willow & Wildflower Events\nFee: $85\nPayment: Vendor payment made through a special link the organizer sends.\nVendor notes: Curated market; handmade/hand-crafted focus, only 1-2 vendors who do not hand make their products.",
   "fees": "$85",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Guelph Sweet Treats & Dessert Festival",
+  "date": "2027-02-11",
+  "time": "Time not listed",
+  "location": "University Centre, University of Guelph, Reynolds Walk, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Guelph Sweet Treats & Dessert Festival at University Centre, University of Guelph. First-ever festival.\nHours: Thursday Feb 11, 2027, 10 AM-5 PM.\nVendor applications ran Dec 1-18, 2026, with acceptances in January 2027.\nVendor fee not published checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: University Centre Services\nHow to apply: https://guelphsweettreatsfestival.com/\nSource: https://guelphsweettreatsfestival.com/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1184,6 +1217,17 @@ window.EVENTS_REFRESH = [
   "city": "Mississauga",
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Luna Witches Market (Guelph)",
+  "date": "2027-02-26",
+  "time": "Time not listed",
+  "location": "Royal Canadian Legion Branch 234, 57 Watson Parkway South, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Luna Witches Market by Luna Events Canada at Royal Canadian Legion Branch 234, Guelph.\nHours: Friday Feb 26, 2027, 6-10 PM.\nVendor applications open. Do not send payment until official approval email (organizer instruction).\nVendor fee not published on organizer applications page checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Luna Events Canada\nHow to apply: https://www.lunaeventscanada.ca/vendor-applications-2027\nSource: https://www.lunaeventscanada.ca/vendor-applications-2027",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1793,6 +1837,18 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 9 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Easter weekend edition of the Winona Gardens winter market series (the weekly Saturday run, Jan 23 – Mar 20, runs 10 AM – 3 PM)\nListing type: Vendor call\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Signs of Spring Craft Show",
+  "date": "2027-04-02",
+  "endDate": "2027-04-03",
+  "time": "Time not listed",
+  "location": "University Centre, University of Guelph, 50 Stone Road East, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Signs of Spring Craft Show at University Centre, University of Guelph. Free admission.\nHours: Friday Apr 2 and Saturday Apr 3, 2027, 10 AM-7 PM both days.\nVendor applications open January 2027; 2027 vendor fee not yet published checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: University Centre Services\nHow to apply: https://www.signsofspring.ca/\nSource: https://www.signsofspring.ca/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2640,6 +2696,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Midsummer Witches Market (Guelph)",
+  "date": "2027-07-24",
+  "time": "Time not listed",
+  "location": "Royal Canadian Legion Branch 234, 57 Watson Parkway South, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Midsummer Witches Market by Luna Events Canada at Royal Canadian Legion Branch 234, Guelph.\nHours: Saturday Jul 24, 2027, 4-9 PM.\nVendor applications open. Do not send payment until official approval email (organizer instruction).\nVendor fee not published on organizer applications page checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Luna Events Canada\nHow to apply: https://www.lunaeventscanada.ca/vendor-applications-2027\nSource: https://www.lunaeventscanada.ca/vendor-applications-2027",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Weekend Market at Watson Farms",
   "date": "2027-07-24",
   "time": "10 a.m.–4 p.m.",
@@ -3058,6 +3125,17 @@ window.EVENTS_REFRESH = [
   "region": "London & Area",
   "description": "Halloween vendor market in Ingersoll at Ingersoll Pipe Band Hall, by Vendor to Vendor Markets. Limited spaces available.\nListing type: Vendor call\nOrganizer: Vendor to Vendor Markets\nTheme: Halloween\nFee: $30/table or 2/$50\nHours: 10:00 AM - 4:00 PM\nHow-to-apply: https://iron-maiden-weldworks.square.site/vendor-applications",
   "fees": "$30/table or 2/$50",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Halloween Market — Night of the Vampire (Guelph)",
+  "date": "2027-10-23",
+  "time": "Time not listed",
+  "location": "Royal Canadian Legion Branch 234, 57 Watson Parkway South, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Halloween Market — Night of the Vampire by Luna Events Canada at Royal Canadian Legion Branch 234, Guelph.\nHours: Saturday Oct 23, 2027, 4-9 PM.\nVendor applications open. Do not send payment until official approval email (organizer instruction).\nVendor fee not published on organizer applications page checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Luna Events Canada\nHow to apply: https://www.lunaeventscanada.ca/vendor-applications-2027\nSource: https://www.lunaeventscanada.ca/vendor-applications-2027",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
