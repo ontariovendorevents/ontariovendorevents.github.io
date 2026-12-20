@@ -274,6 +274,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Bowmanville Christmas Shopping Extravaganza",
+  "date": "2026-12-20",
+  "time": "Time not listed",
+  "location": "Garnet B. Rickard Recreation Complex, 2440 Durham Regional Hwy 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Bowmanville Christmas Shopping Extravaganza at Garnet B. Rickard Recreation Complex, Bowmanville. Admission 2 dollars.\nHours: Sunday Dec 20, 2026, 10 AM-2 PM.\nVendor fee not published in organizer post checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Marigold\nHow to apply: Contact organizer (see source post)\nSource: Facebook post shared by Paul Dec 20, 2026",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Christmas Around the World 2026",
   "date": "2026-12-20",
   "time": "Time not listed",
