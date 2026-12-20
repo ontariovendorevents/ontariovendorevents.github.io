@@ -1453,6 +1453,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "GTA Eid Festival 2027",
+  "date": "2027-02-27",
+  "endDate": "2027-02-28",
+  "time": "Time not listed",
+  "location": "Capitol Banquet Centre - Starlight Hall, 6435 Dixie Rd, Mississauga, ON",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "GTA Eid Festival 2027 (Shan-e-Ramadan) at Capitol Banquet Centre, Starlight Hall, Mississauga. Six-day Eid shopping festival across Feb 27-28 and Mar 6-9, 2027; shopping stalls, food vendors, henna art and family entertainment. Free entry and free parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 20, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: GTA Eid Festival Canada / AWM\nHow to apply: Contact organizer for stall bookings (see source post)\nContact: Asianwomenteam@gmail.com\nSource: https://facebook.com/groups/145130302589219/permalink/2710231896079034/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-02-27",
   "time": "9 a.m.–1 p.m.",
@@ -1609,6 +1621,18 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "GTA Eid Festival 2027",
+  "date": "2027-03-06",
+  "endDate": "2027-03-09",
+  "time": "Time not listed",
+  "location": "Capitol Banquet Centre - Starlight Hall, 6435 Dixie Rd, Mississauga, ON",
+  "city": "Mississauga",
+  "region": "Peel Region",
+  "description": "GTA Eid Festival 2027 (Ronaq-e-Chand Raat) at Capitol Banquet Centre, Starlight Hall, Mississauga. Six-day Eid shopping festival across Feb 27-28 and Mar 6-9, 2027; shopping stalls, food vendors, henna art and family entertainment. Free entry and free parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 20, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: GTA Eid Festival Canada / AWM\nHow to apply: Contact organizer for stall bookings (see source post)\nContact: Asianwomenteam@gmail.com\nSource: https://facebook.com/groups/145130302589219/permalink/2710231896079034/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1779,6 +1803,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Rodney's Country Market Easter Market",
+  "date": "2027-03-13",
+  "time": "Time not listed",
+  "location": "Rodney's Country Market, 20662 Marsh Line, Rodney, ON N0L 2C0",
+  "city": "Rodney",
+  "region": "London & Area",
+  "description": "Rodney's Country Market Easter Market: local vendors and handmade goods, Easter Bunny, Easter egg hunt, farm animals and kids zone. Free admission and free parking.\nHours: Saturday Mar 13, 2027, 12 PM-4 PM.\nVendor fee not published in organizer post checked Dec 20, 2026; message organizer for vendor details.\nListing type: Vendor market\nOrganizer: Rodney's Country Market\nHow to apply: Message Rodney's Country Market on Facebook\nSource: https://facebook.com/groups/548551389577347/permalink/1817039356061871/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
