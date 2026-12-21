@@ -48,18 +48,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Hope's Christmas Tree Farm Holiday Market",
-  "date": "2026-11-14",
-  "endDate": "2026-12-19",
-  "time": "Time not listed",
-  "location": "Hope's Christmas Tree Farm, 1962 Durham Regional Road 3, Hampton, ON",
-  "city": "Hampton",
-  "region": "Durham Region",
-  "description": "The holiday market at Hope's Christmas Tree Farm in Hampton (Becca's Barn), running November 14 - December 19: Thursdays and Fridays 4:00 - 8:00 PM, Saturdays and Sundays 9:00 AM - 5:00 PM. Christmas trees, local gifts and treats in the farm's restored barn.\nListing type: Event\nTheme: Christmas\nHours: Thu/Fri 4:00 PM - 8:00 PM, Sat/Sun 9:00 AM - 5:00 PM\nSource: https://www.hopeschristmastreefarm.com/christmas-market",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Grateful Market Christmas Market",
   "date": "2026-12-10",
   "endDate": "2026-12-23",
@@ -180,29 +168,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Garry's Garden Gallery Christmas Market",
-  "date": "2026-12-19",
-  "time": "Time not listed",
-  "location": "Garry's Garden Gallery, 5 Commerce Rd, Lindsay, ON K9V 5Y3",
-  "city": "Lindsay",
-  "region": "Kawarthas and Peterborough",
-  "description": "Vendor call: Christmas market in Garry's Garden Gallery's covered, heated greenhouse.\n\nTheme: Christmas / holiday season\nTags: holiday, christmas, greenhouse, weekend\nHours: not published (Saturday & Sunday markets)\nFee: not published (TBD)\nVendor types wanted: makers, artisans & local vendors; handcrafted goods\nHow to apply: https://garrysgardengallery.com/pages/christmas-market-vendor-application (also via link in their Instagram bio)\nSource: https://facebook.com/groups/1746193395565570/permalink/3483982515119974/\nNote: Nov 13-15 kickoff weekend is full for vendors.\n\n",
-  "fees": "Not published (TBD)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Last Minute Holiday Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Revival Art Store and Gallery, 1165 Cannon Street East, Hamilton, ON",
-  "city": "Hamilton",
-  "region": "Hamilton",
-  "description": "Last-minute holiday pop-up market in Hamilton with handmade crafts and gifts, holiday decor, fashion and accessories, and food and treats. Free admission. Note: the organizer's event listing said vendor spaces were full — verify any vendor call directly with the organizer before paying anyone.\nListing type: Vendor call\nOrganizer: Handmade Hamilton\nTheme: Christmas / holiday season\nHours: 11:00 AM - 4:00 PM daily\nAdmission: Free\nSource: https://facebook.com/groups/970891068753301/permalink/1031781022664305/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "OctoZone Christmas Market",
   "date": "2026-12-19",
   "endDate": "2026-12-20",
@@ -227,60 +192,13 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Tomodachi Winter Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "10 a.m.–4 p.m.",
-  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Treasure Trail Pop-Up Christmas Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Treasure Trail, 1407 Main St N, Callander, ON",
-  "city": "Callander",
-  "region": "Rest of Ontario",
-  "description": "Pop-up Christmas market at Treasure Trail in Callander, Saturday and Sunday, 10 AM-4 PM both days. A few vendor spaces were still available when posted Dec 17.\nListing type: Vendor call\nTheme: Christmas market\nVendor types wanted: Market vendors\nFee: $25 per table\nHours: 10:00 AM - 4:00 PM both days\nHow to apply: Email the organizer to secure a spot (see source post)\nSource: https://facebook.com/groups/928779888431857/permalink/1641432113833294/",
-  "fees": "$25 per table",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "WinterFest Hamilton",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Lime Ridge Mall, Hamilton, ON",
-  "city": "Hamilton",
-  "region": "Hamilton",
-  "description": "Winter market run at Lime Ridge Mall in Hamilton by Street Eats Market; runs Saturdays and Sundays, Nov 21 to Dec 20, 2026, 12 to 8 PM.\nListing type: Vendor call\nHow to apply: apply online at www.streeteatsmarket.com; vendor applications end November 1, 2026\nSource: https://www.instagram.com/reel/Dexh6wyRhMO/\nVenue confirmed: Dec 2026",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "5th Annual ChristmasFest 2026",
-  "date": "2026-12-20",
-  "time": "11 a.m.–4:30 p.m.",
-  "location": "Ancaster Fairgrounds, 630 Trinity Road South, Ancaster, ON",
-  "city": "Ancaster",
-  "region": "Hamilton",
-  "description": "5th annual holiday festival vendor call from This Great City Business Network — local businesses, artisans, makers, food vendors and retailers, free admission for shoppers, family event at the Ancaster Fairgrounds. Vendor fee: not published — contact organizer. How to apply: vendor application at https://www.thisgreatcity.ca/christmasfest-2026-vendor-application/ (organizer states: WE DO NOT DO E-TRANSFER). Organizer: This Great City Business Network.\nHours: 11:00 AM – 4:30 PM\nAdmission: Free\nSource: https://facebook.com/groups/ontariovendorandartisanmarkets/permalink/28102412052763289/",
-  "fees": "Not published — contact organizer",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Bowmanville Christmas Shopping Extravaganza",
   "date": "2026-12-20",
   "time": "Time not listed",
   "location": "Garnet B. Rickard Recreation Complex, 2440 Durham Regional Hwy 2, Bowmanville, ON",
   "city": "Bowmanville",
   "region": "Durham Region",
-  "description": "Bowmanville Christmas Shopping Extravaganza at Garnet B. Rickard Recreation Complex, Bowmanville. Admission 2 dollars.\nHours: Sunday Dec 20, 2026, 10 AM-2 PM.\nVendor fee not published in organizer post checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Marigold\nHow to apply: Contact organizer (see source post)\nSource: Facebook post shared by Paul Dec 20, 2026",
+  "description": "Bowmanville Christmas Shopping Extravaganza at Garnet B. Rickard Recreation Complex, Bowmanville. Admission 2 dollars.\nHours: Sunday Dec 20, 2026, 10 AM-2 PM.\nVendor fee not published in organizer post checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Marigold\nHow to apply: Contact the organizer (see source post)\nSource: Facebook post shared Dec 20, 2026",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -296,17 +214,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Christmas Fair – Season 5",
-  "date": "2026-12-20",
-  "time": "10 a.m.–7 p.m.",
-  "location": "Historic Bell Building Courtyard, 80 Birmingham St, Etobicoke, ON",
-  "city": "Etobicoke",
-  "region": "Toronto",
-  "description": "Christmas Fair – Season 5 at the Historic Bell Building Courtyard in Etobicoke — an outdoor Christmas fair (enclosed courtyard, snow or shine) with Santa and his elf on site 1:00–6:00 PM both days. Vendor fee is $500 for both days: each 10x10 ft booth is shared by two vendors, and each vendor gets a 6x3 ft table and 2 chairs; no electricity is provided (bring battery-operated lighting), and no pork or alcohol products. A discount code (BELL, valid until November 15, 2026) is in the organizer's post.\nListing type: Vendor call\nTheme: Christmas\nHours: 10:00 AM - 7:00 PM\nAdmission: Free (free tickets: christmasfair.ca)\nAttractions: Santa and his elf 1:00–6:00 PM, free family photo with Santa, free gifts for children, face painting, magic show at 5:00 PM, Christmas scavenger hunt\nHow-to-apply: https://christmasfair.ca\nSource: https://facebook.com/groups/301597270450798/permalink/2139896653287508/",
-  "fees": "$500",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Christmas Vendor Swap & Market",
   "date": "2026-12-20",
   "time": "Time not listed",
@@ -315,61 +222,6 @@ window.EVENTS_REFRESH = [
   "region": "Niagara Region",
   "description": "Christmas Vendor Swap & Market at the Sherkston Community Centre — a festive day of Christmas shopping, networking, mutual support and holiday cheer for local small businesses, where vendors can showcase and sell their products while taking part in a vendor swap. Each participating vendor contributes a $10 fee plus 20 to 25 small gifts or items for the vendor goodie bags (handmade items, product samples, treats, candy, ornaments or other small goodies — the organizers would also love a business card and/or Christmas card). All contributions are collected into individual goodie bags, and each participating vendor receives one bag filled with surprises from fellow local businesses. Event hours were not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nVendor types wanted: Local small businesses and vendors of all types\nHow to apply: see the source post\nSource: https://facebook.com/groups/647247322686478/permalink/2360534324691094/",
   "fees": "$10 plus 20-25 small gift/item contributions for the vendor goodie bags",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Evergreen Winter Market",
-  "date": "2026-12-20",
-  "time": "11 a.m.–5 p.m.",
-  "location": "Evergreen Brick Works, 550 Bayview Ave, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Evergreen Brick Works' Sunday winter market — the Ontario Vintage & Artisan Market plus food court vendors in the pavilions.\nHours: Sundays, 11:00 AM – 5:00 PM\nAdmission: pay-what-you-can (organizer suggests $5/person or $20/family)\nAttractions: Winter Garden with fire pits and s'mores (Nov 29 & Dec 6), Winter Lounge live performances, Art Hive, festive workshops, public skating Dec 20 (weather permitting)\nNote: vendor fee not published — vendor inquiries go to the market operators directly\nSource: https://www.evergreen.ca",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Imagine Cinemas Vendor Market",
-  "date": "2026-12-20",
-  "time": "5 p.m.–10 p.m.",
-  "location": "Imagine Cinemas, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "Free",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Markets Ontario Holiday Pop-Up",
-  "date": "2026-12-20",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Markets Ontario, 62 King Street West, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Holiday pop-up market with local vendors inside Markets Ontario, a permanent artisan marketplace in Bowmanville with 150+ local handmade artisans and an in-store cafe. The holiday pop-ups run every Friday, Saturday and Sunday leading up to Christmas. Store holiday hours: Sunday-Thursday 9 AM-5 PM, Friday and Saturday 9 AM-6 PM. Vendor application details were not published in the announcement.\nListing type: Shopper event\nHours: 10:00 AM - 3:00 PM\nSource: organizer's Facebook post",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "North Pole Holiday Market",
-  "date": "2026-12-20",
-  "time": "12 p.m.–8 p.m.",
-  "location": "Brooklin Pub & Grill, 15 Baldwin St, Whitby, ON",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "All Things Holiday's North Pole Holiday Market returns as '12 Days of Christmas', a boutique outdoor holiday pop-up on the patio at Brooklin Pub & Grill in Brooklin (Whitby). Local vendors sell handcrafted goods and seasonal treats from alpine-style Boutique Maker Huts. The series runs Fridays 5-8 PM and Saturdays & Sundays 12-8 PM, November 27 to December 20, 2026; this entry is one market day.\nListing type: Shopper event\nHours: Sunday 12:00 PM - 8:00 PM\nAdmission: Free\nAttractions: The Crystal Capsule (Santa's Snow Globe) heated dome, photos with Santa and a 360 photo booth (a fee applies to the Santa experience), Santa's Cafe with hot chocolate and s'mores kits, cozy fire bowls, Christmas movies on the outdoor screen\nHow-to-apply: No vendor call has been published by the organizer; vendor inquiries go through the organizer's Instagram profile (linked as the source)\nOrganizer: All Things Holiday\nSource: https://www.instagram.com/p/Dfvm2dmDP6v/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "The Holiday Collective",
-  "date": "2026-12-20",
-  "time": "10 a.m.–3 p.m.",
-  "location": "Legion, 1570 Marentette Ave, Windsor, ON",
-  "city": "Windsor",
-  "region": "Windsor-Essex",
-  "description": "The Holiday Collective — a Christmas market in Windsor looking for local makers and small businesses to join. Spots are limited.\nTheme: Christmas\nHours: 10:00 AM – 3:00 PM\nVendor types wanted: Local makers and small businesses\nHow to apply: https://forms.gle/h2tm9BkpyMzv7njY7\nSource: https://facebook.com/groups/222210128370316/permalink/2173059686618674/",
-  "fees": "Not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -971,7 +823,7 @@ window.EVENTS_REFRESH = [
   "location": "Willow Tree Event Centre, 571 Metcalfe St E, Strathroy, ON",
   "city": "Strathroy",
   "region": "London & Area",
-  "description": "Strathroy Vintage & Antique Market at Willow Tree Event Centre, Strathroy. Vintage and antique vendors. Admission $7, kids under 14 free.\nHours: Saturday Feb 6, 2027, 11 AM-3 PM.\nVendor fee not published in organizer post checked Dec 21, 2026; vendor spots available, contact organizer.\nListing type: Vendor market\nOrganizer: Strathroy Vintage\nHow to apply: Email organizer for vendor spots\nContact: strathroyvintage@gmail.com\nSource: https://www.facebook.com/groups/145130302589219/permalink/2710742082694682/",
+  "description": "Strathroy Vintage & Antique Market at Willow Tree Event Centre, Strathroy. Vintage and antique vendors. Admission $7, kids under 14 free.\nHours: Saturday Feb 6, 2027, 11 AM-3 PM.\nVendor fee not published in organizer post checked Dec 21, 2026; vendor spots available, contact organizer.\nListing type: Vendor market\nOrganizer: Strathroy Vintage\nHow to apply: Email organizer for vendor spots\nSource: https://www.facebook.com/groups/145130302589219/permalink/2710742082694682/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1215,7 +1067,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Convention Centre, 2901 Markham Rd, Scarborough, ON",
   "city": "Scarborough",
   "region": "Toronto",
-  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM @shahzadaeidbazaar on Instagram or email organizer\nContact: shahzadaeidbazaar@gmail.com\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
+  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM on Instagram or email organizer\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1364,7 +1216,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Convention Centre, 2901 Markham Rd, Scarborough, ON",
   "city": "Scarborough",
   "region": "Toronto",
-  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM @shahzadaeidbazaar on Instagram or email organizer\nContact: shahzadaeidbazaar@gmail.com\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
+  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM on Instagram or email organizer\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1411,7 +1263,7 @@ window.EVENTS_REFRESH = [
   "location": "Markham Convention Centre, 2901 Markham Rd, Scarborough, ON",
   "city": "Scarborough",
   "region": "Toronto",
-  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM @shahzadaeidbazaar on Instagram or email organizer\nContact: shahzadaeidbazaar@gmail.com\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
+  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM on Instagram or email organizer\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1705,7 +1557,7 @@ window.EVENTS_REFRESH = [
   "location": "Atlas Tube Recreation Centre, 447 Renaud Line, Belle River, ON",
   "city": "Belle River",
   "region": "Windsor-Essex",
-  "description": "Spring Market at Atlas Tube Recreation Centre (Renaud Room), Belle River, hosted by Janine's Jewelry - Craft & Gift Shows. Handmade products from local crafters, artists, authors and artisans. Free admission.\nHours: Saturday Mar 13, 2027, 10 AM-4 PM.\nVendor fee not published in organizer post checked Dec 21, 2026; email organizer for vendor inquiries. Beware copycat invites - organizer states she is the only admin for this event.\nListing type: Vendor market\nOrganizer: Janine's Jewelry - Craft & Gift Shows\nHow to apply: Email organizer for vendor inquiries\nContact: Jewelry.by.Janine@hotmail.com\nSource: https://www.facebook.com/groups/2448949438740575/permalink/4243025912666243/",
+  "description": "Spring Market at Atlas Tube Recreation Centre (Renaud Room), Belle River, hosted by Janine's Jewelry - Craft & Gift Shows. Handmade products from local crafters, artists, authors and artisans. Free admission.\nHours: Saturday Mar 13, 2027, 10 AM-4 PM.\nVendor fee not published in organizer post checked Dec 21, 2026; email organizer for vendor inquiries. Beware copycat invites - organizer states she is the only admin for this event.\nListing type: Vendor market\nOrganizer: Janine's Jewelry - Craft & Gift Shows\nHow to apply: Email organizer for vendor inquiries\nSource: https://www.facebook.com/groups/2448949438740575/permalink/4243025912666243/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
