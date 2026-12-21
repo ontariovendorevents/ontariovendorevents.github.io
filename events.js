@@ -943,6 +943,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Strathroy Vintage & Antique Market",
+  "date": "2027-02-06",
+  "time": "Time not listed",
+  "location": "Willow Tree Event Centre, 571 Metcalfe St E, Strathroy, ON",
+  "city": "Strathroy",
+  "region": "London & Area",
+  "description": "Strathroy Vintage & Antique Market at Willow Tree Event Centre, Strathroy. Vintage and antique vendors. Admission $7, kids under 14 free.\nHours: Saturday Feb 6, 2027, 11 AM-3 PM.\nVendor fee not published in organizer post checked Dec 21, 2026; vendor spots available, contact organizer.\nListing type: Vendor market\nOrganizer: Strathroy Vintage\nHow to apply: Email organizer for vendor spots\nContact: strathroyvintage@gmail.com\nSource: https://www.facebook.com/groups/145130302589219/permalink/2710742082694682/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "The Maker's Market: The Valentine's Edit",
   "date": "2027-02-06",
   "time": "Time not listed",
@@ -1175,6 +1186,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Shahzada Eid Bazaar 2027",
+  "date": "2027-02-20",
+  "endDate": "2027-02-21",
+  "time": "Time not listed",
+  "location": "Markham Convention Centre, 2901 Markham Rd, Scarborough, ON",
+  "city": "Scarborough",
+  "region": "Toronto",
+  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM @shahzadaeidbazaar on Instagram or email organizer\nContact: shahzadaeidbazaar@gmail.com\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "The Collector's Corner (RJ Vendor Events)",
   "date": "2027-02-20",
   "time": "9 a.m.–3 p.m.",
@@ -1312,6 +1335,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Shahzada Eid Bazaar 2027",
+  "date": "2027-02-27",
+  "endDate": "2027-02-28",
+  "time": "Time not listed",
+  "location": "Markham Convention Centre, 2901 Markham Rd, Scarborough, ON",
+  "city": "Scarborough",
+  "region": "Toronto",
+  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM @shahzadaeidbazaar on Instagram or email organizer\nContact: shahzadaeidbazaar@gmail.com\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "The CanGeek Collectors Market",
   "date": "2027-02-27",
   "time": "Time not listed",
@@ -1343,6 +1378,18 @@ window.EVENTS_REFRESH = [
   "city": "Mississauga",
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Shahzada Eid Bazaar 2027",
+  "date": "2027-03-05",
+  "endDate": "2027-03-09",
+  "time": "Time not listed",
+  "location": "Markham Convention Centre, 2901 Markham Rd, Scarborough, ON",
+  "city": "Scarborough",
+  "region": "Toronto",
+  "description": "Shahzada Eid Bazaar 2027 at Markham Convention Centre, Scarborough. Nine days across Feb 20-21, Feb 27-28 and Mar 5-9, 2027; multibrand clothing, jewellery, home decor, food and treats. Free entry and parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 21, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: Shahzada Eid Bazaar\nHow to apply: DM @shahzadaeidbazaar on Instagram or email organizer\nContact: shahzadaeidbazaar@gmail.com\nSource: https://www.facebook.com/groups/1393839412375835/permalink/1765137201912719/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1626,6 +1673,17 @@ window.EVENTS_REFRESH = [
   "city": "Rodney",
   "region": "London & Area",
   "description": "Rodney's Country Market Easter Market: local vendors and handmade goods, Easter Bunny, Easter egg hunt, farm animals and kids zone. Free admission and free parking.\nHours: Saturday Mar 13, 2027, 12 PM-4 PM.\nVendor fee not published in organizer post checked Dec 20, 2026; message organizer for vendor details.\nListing type: Vendor market\nOrganizer: Rodney's Country Market\nHow to apply: Message Rodney's Country Market on Facebook\nSource: https://facebook.com/groups/548551389577347/permalink/1817039356061871/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Spring Market - Belle River",
+  "date": "2027-03-13",
+  "time": "Time not listed",
+  "location": "Atlas Tube Recreation Centre, 447 Renaud Line, Belle River, ON",
+  "city": "Belle River",
+  "region": "Windsor-Essex",
+  "description": "Spring Market at Atlas Tube Recreation Centre (Renaud Room), Belle River, hosted by Janine's Jewelry - Craft & Gift Shows. Handmade products from local crafters, artists, authors and artisans. Free admission.\nHours: Saturday Mar 13, 2027, 10 AM-4 PM.\nVendor fee not published in organizer post checked Dec 21, 2026; email organizer for vendor inquiries. Beware copycat invites - organizer states she is the only admin for this event.\nListing type: Vendor market\nOrganizer: Janine's Jewelry - Craft & Gift Shows\nHow to apply: Email organizer for vendor inquiries\nContact: Jewelry.by.Janine@hotmail.com\nSource: https://www.facebook.com/groups/2448949438740575/permalink/4243025912666243/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
