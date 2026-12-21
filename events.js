@@ -843,6 +843,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Shop Bazaar",
+  "date": "2027-01-31",
+  "time": "Time not listed",
+  "location": "Royal Canadian Legion Branch 17, 3 Ormond St South, Thorold, ON",
+  "city": "Thorold",
+  "region": "Niagara Region",
+  "description": "Shop Bazaar - support small business - at Royal Canadian Legion Branch 17, Thorold, upstairs and downstairs.\nHours: Sunday Jan 31, 2027, 10 AM-5 PM.\nVendor tables $25 each plus a donation item worth $15 or more for the raffle table. All spots must be paid by Jan 16, 2027. Organizer asks vendors what items they will bring so duplicates can be spaced out.\nListing type: Vendor market\nOrganizer: Royal Canadian Legion Branch 17 (Thorold)\nFee: $25 per table + $15-or-more-value raffle item donation\nHow to apply: Email organizer (see source post)\nSource: https://facebook.com/groups/647247322686478/permalink/2414128815998311/",
+  "fees": "$25 per table + $15-or-more-value raffle item donation",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Ancaster Chili, Chocolate & Cinnamon Fest",
   "date": "2027-02-05",
   "endDate": "2027-02-06",
@@ -863,6 +874,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Fee: not stated by organizer\nHours: 10 AM – 3 PM\nHow to apply: https://forms.gle/EcdYjatRFRZvkSBB7\nNotes: Weekly Saturday series, Jan 23 – Mar 20, 2027, plus a separate Easter weekend edition Sat Mar 27 & Sun Mar 28, 9 AM – 3 PM\nSource: https://facebook.com/groups/1190141658320918/permalink/1968636250471451/",
   "fees": "not stated by organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Atlas Tube Pop Up Show",
+  "date": "2027-02-06",
+  "time": "Time not listed",
+  "location": "Atlas Tube Centre, Lakeshore, ON",
+  "city": "Lakeshore",
+  "region": "Windsor-Essex",
+  "description": "Atlas Tube Pop Up Show by Showroom Markets at Atlas Tube Centre, Lakeshore, featuring the New Happy Bottoms Sale Event. Only 9 vendor spaces left when posted Dec 19, 2026.\nHours: Saturday Feb 6, 2027, 11 AM-3 PM (also Sun Apr 25, 2027).\nVendor types wanted: jewellery and fashion accessories, candles/wax melts/home fragrance, boutique clothing/handbags/fashion, skincare/beauty/self-care, home decor/gifts/lifestyle, handmade creations, wellness and specialty products.\nListing type: Vendor market\nOrganizer: Showroom Markets\nFee: $32 vendor space\nHow to apply: Message Showroom Markets or book online at showroommarkets.com (Book and Pay tab) - see source post\nSource: https://facebook.com/groups/2320917288223463/permalink/4617966448518524/",
+  "fees": "$32 vendor space",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2010,6 +2032,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "West & Valley Vinyl Record Fair",
+  "date": "2027-04-11",
+  "time": "Time not listed",
+  "location": "Stittsville Legion, Stittsville, ON",
+  "city": "Stittsville",
+  "region": "Ottawa",
+  "description": "West & Valley Vinyl Record Fair, presented by North Power Vinyl, at Stittsville Legion. New and used vinyl records and CDs. Limited vendor spaces available.\nHours: Sunday Apr 11, 2027, 10 AM-3 PM.\nVendor fee not published in organizer post checked Dec 21, 2026.\nListing type: Vendor market\nOrganizer: North Power Vinyl\nHow to apply: Email organizer (see source post)\nSource: https://facebook.com/groups/377595892794556/permalink/2308189486401844/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bowmanville Butter Tarts & More!",
   "date": "2027-04-17",
   "time": "10 a.m.–4 p.m.",
@@ -2118,6 +2151,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Spring Craft Show (Foire artisanale printaniere) at Ecole secondaire Macdonald-Cartier in Sudbury, Saturday, April 24, 2027, 10:00 AM - 4:00 PM. Vendor fee not published in the post.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Spring craft show\nVendor types wanted: Craft and artisan vendors\nHow-to-apply: Contact the organizer by email to apply (see the source post)\nSource: https://facebook.com/groups/693533067412562/permalink/29231710836501404/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Atlas Tube Pop Up Show",
+  "date": "2027-04-25",
+  "time": "Time not listed",
+  "location": "Atlas Tube Centre, Lakeshore, ON",
+  "city": "Lakeshore",
+  "region": "Windsor-Essex",
+  "description": "Atlas Tube Pop Up Show by Showroom Markets at Atlas Tube Centre, Lakeshore, featuring the New Happy Bottoms Sale Event. Only 9 vendor spaces left when posted Dec 19, 2026.\nHours: Sunday Apr 25, 2027, 11 AM-3 PM (also Sat Feb 6, 2027).\nVendor types wanted: jewellery and fashion accessories, candles/wax melts/home fragrance, boutique clothing/handbags/fashion, skincare/beauty/self-care, home decor/gifts/lifestyle, handmade creations, wellness and specialty products.\nListing type: Vendor market\nOrganizer: Showroom Markets\nFee: $32 vendor space\nHow to apply: Message Showroom Markets or book online at showroommarkets.com (Book and Pay tab) - see source post\nSource: https://facebook.com/groups/2320917288223463/permalink/4617966448518524/",
+  "fees": "$32 vendor space",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
