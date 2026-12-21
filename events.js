@@ -361,17 +361,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "PlantFest Ontario",
-  "date": "2027-01-09",
-  "time": "11 a.m.–4 p.m.",
-  "location": "Heydenshore Pavilion, 589 Water St, Whitby, ON",
-  "city": "Whitby",
-  "region": "Durham Region",
-  "description": "PlantFest Ontario is a one-day plant festival and vendor market at Heydenshore Pavilion in Whitby. Vendor applications are taken through an online form; no vendor fee has been published. The source flyer does not print a year; 2027 is implied because the flyer lists the show on a Saturday and January 9, 2027 falls on a Saturday.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 4:00 PM\nHow-to-apply: Apply through the online form at https://tally.so/r/dbNqAV\nOrganizer: PlantFest Ontario\nSource: https://facebook.com/groups/524928052267953/permalink/1625644928862921/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "2027 Summer Camp Fair",
   "date": "2027-01-10",
   "time": "Time not listed",
