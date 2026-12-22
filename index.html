@@ -1478,7 +1478,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 21, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v55 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 21, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v56 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1499,6 +1499,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v56 — Dec 21, 2026</h3><ul><li>Menu sections no longer stick to the homepage: opening Organizer Directory, Scam Check or Rate a Market from the menu shows just that one, and tapping its header to close it puts it away again, leaving the homepage clean.</li></ul></section>
         <section class="changelog-entry"><h3>v55 — Dec 21, 2026</h3><ul><li>Simpler homepage, app-style: a logo and hamburger menu at the top now hold the Organizer Directory, Scam Check, Vendor Groups, Vendor Guides, Rate a Market, Submit an Event, full calendar, Android app and Ko-fi links. The homepage itself is just the intro, search, Vendor/Shopper/Organizer view and the events, with region, city, fee, collections and date filters tucked behind one Filter button. Everything works the same — it just lives in the menu now.</li></ul></section>
         <section class="changelog-entry"><h3>v54 — Dec 21, 2026</h3><ul><li>New: <a href="vendor-groups/">Vendor groups worth joining</a> — 54 curated Facebook groups where Ontario vendor calls land, Ontario-wide plus by region, with member counts checked Dec 21, 2026. A group post is not proof an event is real, so the page leads with the verify-before-you-pay warning and a Scam Check link; groups are not run by Ontario Vendor Events except where noted, and listing is not an endorsement.</li></ul></section>
         <section class="changelog-entry"><h3>v53 — Dec 21, 2026</h3><ul><li>New: bright red &ldquo;Venue declined to confirm — verify before paying&rdquo; badge. When a facility outright declines to confirm a booking to Ontario Vendor Events, the listing carries this dated red pill (the mirror of the green venue-confirmed badge) and the details explain when we asked. A venue declining to confirm is not proof an event isn&rsquo;t booked — but always verify with the venue or organizer before paying a booth fee. No badge still simply means we haven&rsquo;t confirmed with that venue yet.</li></ul></section>
@@ -2782,8 +2783,28 @@
       document.body.classList.add('filters-collapsed');
       var menuBtn=document.getElementById('menu-btn'), siteMenu=document.getElementById('site-menu');
       if(menuBtn&&siteMenu){menuBtn.addEventListener('click',function(){var open=siteMenu.hidden;siteMenu.hidden=!open;menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');});}
+      // v56: menu bands never stick to the homepage. Only one band
+      // shows at a time, and tapping its header to close the panel
+      // hides the whole band again (Paul Dec 21, 2026 screenshot).
+      function hideBand(band){
+        if(!band)return;
+        var toggle=band.querySelector('button.signup-toggle');
+        var panel=toggle?document.getElementById(toggle.getAttribute('aria-controls')):null;
+        if(panel)panel.hidden=true;
+        if(toggle)toggle.setAttribute('aria-expanded','false');
+        band.hidden=true;
+      }
+      Array.prototype.forEach.call(document.querySelectorAll('.signup-band'),function(band){
+        var toggle=band.querySelector('button.signup-toggle');
+        if(!toggle)return;
+        toggle.addEventListener('click',function(){
+          var panel=document.getElementById(toggle.getAttribute('aria-controls'));
+          if(panel&&panel.hidden)band.hidden=true;
+        });
+      });
       Array.prototype.forEach.call(document.querySelectorAll('[data-open-band]'),function(btn){btn.addEventListener('click',function(){
         var band=document.getElementById('band-'+btn.dataset.openBand); if(!band)return;
+        Array.prototype.forEach.call(document.querySelectorAll('.signup-band'),function(other){if(other!==band)hideBand(other);});
         band.hidden=false;
         var toggle=band.querySelector('.signup-toggle'); var panel=toggle?document.getElementById(toggle.getAttribute('aria-controls')):null;
         if(toggle&&panel&&panel.hidden)toggle.click();
