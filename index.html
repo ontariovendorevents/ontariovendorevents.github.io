@@ -127,6 +127,24 @@
       padding: 48px 0 64px;
     }
 
+
+    /* v55 hamburger revamp */
+    .site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:4px 0 18px}
+    .site-brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:1.05rem}
+    .site-brand img{width:40px;height:40px;border-radius:10px}
+    .menu-btn{min-width:48px;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+    .site-menu{display:grid;gap:8px;margin:0 0 22px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)}
+    .site-menu a,.site-menu button{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--ink);font-weight:700;text-decoration:none;text-align:left;cursor:pointer}
+    .site-menu a:hover,.site-menu button:hover{border-color:var(--brand);color:var(--brand)}
+    .intro{grid-template-columns:minmax(0,1fr);padding-bottom:20px}
+    .intro-actions,.app-banner{display:none !important}
+    .page{padding-top:22px}
+    .filter-toggle{width:100%;min-height:48px;margin:12px 0;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--ink);font-weight:800;cursor:pointer}
+    body.filters-collapsed .filters{grid-template-columns:minmax(0,1fr)}
+    body.filters-collapsed .filters .control:not(.search-control),
+    body.filters-collapsed #collection-chips,
+    body.filters-collapsed .date-filters{display:none !important}
+    .toolbar{margin:18px 0 24px}
     .intro {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
@@ -1212,6 +1230,21 @@
 </head>
 <body>
   <main class="page">
+    <header class="site-header">
+      <a class="site-brand" href="./" aria-label="Ontario Vendor Events home"><img src="icon-192.png" alt="" width="40" height="40" /><span>Ontario Vendor Events</span></a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">&#9776;</button>
+    </header>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu" hidden>
+      <button type="button" data-open-band="directory">Organizer Directory <span aria-hidden="true">&rsaquo;</span></button>
+      <button type="button" data-open-band="scam">Scam Check — verify before you pay <span aria-hidden="true">&rsaquo;</span></button>
+      <a href="vendor-groups/">Vendor Groups (54 Facebook groups) <span aria-hidden="true">&rsaquo;</span></a>
+      <a href="guides/">Vendor Guides <span aria-hidden="true">&rsaquo;</span></a>
+      <button type="button" data-open-band="review">Rate a Market <span aria-hidden="true">&rsaquo;</span></button>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">Submit an Event <span aria-hidden="true">&nearr;</span></a>
+      <a href="https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com" target="_blank" rel="noopener noreferrer">Open Full Calendar <span aria-hidden="true">&nearr;</span></a>
+      <a href="https://play.google.com/store/apps/details?id=com.ontariovendorevents.app" target="_blank" rel="noopener noreferrer">Get the Android App <span aria-hidden="true">&nearr;</span></a>
+      <a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer">Support on Ko-fi <span aria-hidden="true">&nearr;</span></a>
+    </nav>
     <section class="intro" aria-labelledby="page-title">
       <div>
         <h1 id="page-title">Find your next local market.</h1>
@@ -1240,6 +1273,7 @@
         </div>
         <span class="role-hint" id="role-hint">Fees, deadlines and how to apply — the seller's view.</span>
       </div>
+      <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false">Filter &#9662;</button>
       <div class="filters">
         <label class="control search-control">
           <span class="field-label">Search</span>
@@ -1277,7 +1311,7 @@
         </div>
       </div>
       <div class="quick-filters collections-row" id="collection-chips" role="group" aria-label="Collections" hidden></div>
-      <div class="quick-filters" role="group" aria-label="Date range">
+      <div class="quick-filters date-filters" role="group" aria-label="Date range">
         <button class="chip" type="button" data-range="all" aria-pressed="true">All dates</button>
         <button class="chip" type="button" data-range="weekend" aria-pressed="false">This weekend</button>
         <div class="specific-date" id="specific-date-wrap">
@@ -1296,7 +1330,7 @@
       </div>
     </section>
 
-    <section class="signup-band" aria-label="Rate a market you attended">
+    <section class="signup-band" id="band-review" aria-label="Rate a market you attended" hidden>
       <button class="signup-toggle" id="review-toggle" type="button" aria-expanded="false" aria-controls="review-panel">Rate a market you attended</button>
       <div class="review-panel" id="review-panel" hidden>
         <p>Vendored or shopped at a market listed here? Rate it — two minutes, right on this page. Scores are published as summaries only, and only once a market has a few reviews. Your name and email never appear.</p>
@@ -1325,7 +1359,7 @@
       </div>
     </section>
 
-    <section class="signup-band" aria-label="Organizer directory">
+    <section class="signup-band" id="band-directory" aria-label="Organizer directory" hidden>
       <button class="signup-toggle" id="directory-toggle" type="button" aria-expanded="false" aria-controls="directory-panel">Organizer directory</button>
       <div class="directory-panel" id="directory-panel" hidden>
         <p>A card for every market organizer we list — their home area, website and socials where they've published them, and how many markets they have coming up, busiest first. Tap a card to see just that organizer's upcoming markets below. The app carries the same directory, from the same organizer list, so the two agree.</p>
@@ -1334,7 +1368,7 @@
       </div>
     </section>
 
-    <section class="signup-band" aria-label="Scam Check">
+    <section class="signup-band" id="band-scam" aria-label="Scam Check" hidden>
       <button class="signup-toggle" id="scam-toggle" type="button" aria-expanded="false" aria-controls="scam-panel">Scam Check — verify before you pay</button>
       <div class="scam-panel" id="scam-panel" hidden>
         <p>Before you e-transfer a booth fee, check it. Paste the email, form link, handle, or name you were contacted through — we list only operations verified with evidence. The app carries the same Scam Check, from the same list, so the two agree.</p>
@@ -1362,7 +1396,7 @@
       </div>
     </section>
 
-    <section class="signup-band" aria-label="Vendor groups worth joining">
+    <section class="signup-band" id="band-groups" aria-label="Vendor groups worth joining" hidden>
       <a class="signup-toggle" href="vendor-groups/" style="display:block;text-decoration:none;text-align:center">Vendor groups worth joining (54 Facebook groups)</a>
     </section>
 
@@ -1428,10 +1462,10 @@
       <details><summary>What does each listing show?</summary><p>The date, time and location, the vendor fee when the organizer publishes one, application deadlines, and how to apply — with a link back to the original post so you can confirm the details yourself.</p></details>
       <details><summary>Who is it for, and what does it cost?</summary><p>Shoppers looking for markets to visit, and vendors looking for shows to sell at. Browsing is free for everyone, and organizers can submit an event for free.</p></details>
       <details><summary>What are the Vendor, Shopper and Organizer views?</summary><p>Three ways to read the same calendar, switched at the top of the filters. Vendor view shows fees and how to apply; Shopper view hides the vendor details and leads with times, places and admission; Organizer view adds the listing tools for the people running the markets. The page remembers your pick on this device.</p></details>
-      <details><summary>Can I review a market I attended?</summary><p>Yes — use “Rate a market you attended” just under the search filters on this page. Vendors and shoppers get their own short form, right on the page. Scores are published as summaries only once a market has a few reviews, and names and emails never appear.</p></details>
+      <details><summary>Can I review a market I attended?</summary><p>Yes — use “Rate a Market” in the menu at the top of this page. Vendors and shoppers get their own short form, right on the page. Scores are published as summaries only once a market has a few reviews, and names and emails never appear.</p></details>
       <details><summary>How often is it updated?</summary><p>The page refreshes from the calendar every morning, and new vendor calls are added most days as organizers post them.</p></details>
-      <details><summary>What is the organizer directory?</summary><p>A free card for every market organizer we list — their logo, home area, website and socials, and how many markets they have coming up — in the “Organizer directory” band just under the search filters, in every view, and in the app too. Tap a card to see just that organizer's upcoming markets. Organizers join when they submit an event and say yes to being listed; contact emails are never published unless the organizer says so.</p></details>
-      <details><summary>What is Scam Check?</summary><p>Our verified list of fake market operations and impersonations, in the “Scam Check” band just under the search filters, in every view, and in the app too. Paste the email, form link, handle, or name you were contacted through before you pay a booth fee. Every entry is verified with evidence before listing; “not listed” never means legitimate, so a no-match result shows a check-before-you-pay list. Suspected fakes can be reported right in the band — reports are reviewed and nothing is published without verification. New to this? Read our guide: <a href="guides/how-to-spot-a-fake-vendor-market-ontario/">How to spot a fake vendor market in Ontario (before you pay)</a>.</p></details>
+      <details><summary>What is the organizer directory?</summary><p>A free card for every market organizer we list — their logo, home area, website and socials, and how many markets they have coming up — under “Organizer Directory” in the menu at the top of this page, in every view, and in the app too. Tap a card to see just that organizer's upcoming markets. Organizers join when they submit an event and say yes to being listed; contact emails are never published unless the organizer says so.</p></details>
+      <details><summary>What is Scam Check?</summary><p>Our verified list of fake market operations and impersonations, under “Scam Check” in the menu at the top of this page, in every view, and in the app too. Paste the email, form link, handle, or name you were contacted through before you pay a booth fee. Every entry is verified with evidence before listing; “not listed” never means legitimate, so a no-match result shows a check-before-you-pay list. Suspected fakes can be reported right in the band — reports are reviewed and nothing is published without verification. New to this? Read our guide: <a href="guides/how-to-spot-a-fake-vendor-market-ontario/">How to spot a fake vendor market in Ontario (before you pay)</a>.</p></details>
       <details><summary>I'm an organizer — how do I get my event listed?</summary><p>Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">event submission form</a> — it's free, and every submission is reviewed before it appears. The form's optional directory section also puts your card in the organizer directory.</p></details>
       <details><summary>Is there an app?</summary><p>Yes — Ontario Vendor Events is now on Google Play for Android: <a href="https://play.google.com/store/apps/details?id=com.ontariovendorevents.app" target="_blank" rel="noopener noreferrer">get the app</a>. It shows the same markets as this page, with saved markets and new-event alerts on your phone. On an iPhone? This page is the same calendar — everything the app shows lives right here, and the Ontario Vendor Events Facebook community has the day-to-day posts.</p></details>
       <details><summary>Can I add this calendar to my home screen?</summary><p>Yes — it behaves like an app once added. On iPhone, open this page in Safari, tap the Share button, then “Add to Home Screen”. On Android, open it in Chrome, tap the ⋮ menu, then “Install app” (or “Add to Home screen”). You'll get an “OVE Events” icon that opens the calendar full-screen, with no browser bars.</p></details>
@@ -1444,7 +1478,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 21, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v54 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 21, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v55 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1465,6 +1499,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v55 — Dec 21, 2026</h3><ul><li>Simpler homepage, app-style: a logo and hamburger menu at the top now hold the Organizer Directory, Scam Check, Vendor Groups, Vendor Guides, Rate a Market, Submit an Event, full calendar, Android app and Ko-fi links. The homepage itself is just the intro, search, Vendor/Shopper/Organizer view and the events, with region, city, fee, collections and date filters tucked behind one Filter button. Everything works the same — it just lives in the menu now.</li></ul></section>
         <section class="changelog-entry"><h3>v54 — Dec 21, 2026</h3><ul><li>New: <a href="vendor-groups/">Vendor groups worth joining</a> — 54 curated Facebook groups where Ontario vendor calls land, Ontario-wide plus by region, with member counts checked Dec 21, 2026. A group post is not proof an event is real, so the page leads with the verify-before-you-pay warning and a Scam Check link; groups are not run by Ontario Vendor Events except where noted, and listing is not an endorsement.</li></ul></section>
         <section class="changelog-entry"><h3>v53 — Dec 21, 2026</h3><ul><li>New: bright red &ldquo;Venue declined to confirm — verify before paying&rdquo; badge. When a facility outright declines to confirm a booking to Ontario Vendor Events, the listing carries this dated red pill (the mirror of the green venue-confirmed badge) and the details explain when we asked. A venue declining to confirm is not proof an event isn&rsquo;t booked — but always verify with the venue or organizer before paying a booth fee. No badge still simply means we haven&rsquo;t confirmed with that venue yet.</li></ul></section>
         <section class="changelog-entry"><h3>v52 — Dec 19, 2026</h3><ul><li>New: vendor guides. The first guide — <a href="guides/how-to-spot-a-fake-vendor-market-ontario/">How to spot a fake vendor market in Ontario (before you pay)</a> — walks through the warning signs behind our verified Scam Check cases: unsolicited direct invites, lookalike email addresses, fake application forms and e-transfer pressure. Find it under the new “Vendor guides” button at the top of the page, or at <a href="guides/">/guides/</a>.</li></ul></section>
@@ -2742,6 +2777,21 @@
         button.addEventListener('click', function () { setRole(button.dataset.role); });
       });
 
+
+      // v55 hamburger menu + collapsed filters
+      document.body.classList.add('filters-collapsed');
+      var menuBtn=document.getElementById('menu-btn'), siteMenu=document.getElementById('site-menu');
+      if(menuBtn&&siteMenu){menuBtn.addEventListener('click',function(){var open=siteMenu.hidden;siteMenu.hidden=!open;menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');});}
+      Array.prototype.forEach.call(document.querySelectorAll('[data-open-band]'),function(btn){btn.addEventListener('click',function(){
+        var band=document.getElementById('band-'+btn.dataset.openBand); if(!band)return;
+        band.hidden=false;
+        var toggle=band.querySelector('.signup-toggle'); var panel=toggle?document.getElementById(toggle.getAttribute('aria-controls')):null;
+        if(toggle&&panel&&panel.hidden)toggle.click();
+        if(siteMenu)siteMenu.hidden=true; if(menuBtn)menuBtn.setAttribute('aria-expanded','false');
+        band.scrollIntoView({behavior:'smooth',block:'start'});
+      });});
+      var filterToggle=document.getElementById('filter-toggle');
+      if(filterToggle){filterToggle.addEventListener('click',function(){var collapsed=document.body.classList.toggle('filters-collapsed');filterToggle.setAttribute('aria-expanded',collapsed?'false':'true');filterToggle.innerHTML=collapsed?'Filter &#9662;':'Hide filters &#9652;';});}
       syncRoleUI();
       syncSpecificDate();
       renderCards();
