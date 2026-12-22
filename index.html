@@ -669,7 +669,7 @@
     .directory-panel > p { color: var(--muted); max-width: 720px; }
     .directory-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
       gap: 12px;
       margin: 14px 0 6px;
     }
@@ -699,7 +699,7 @@
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       background: var(--brand);
-      color: #fff;
+      color: var(--bg);
       font-weight: 800;
       font-size: 1.05rem;
       letter-spacing: .02em;
@@ -733,24 +733,24 @@
     /* Scam Check (v49) */
     .scam-panel { padding: 4px clamp(14px, 2vw, 20px) clamp(14px, 2vw, 18px); }
     .scam-panel > p { color: var(--muted); max-width: 720px; }
-    .scam-search { width: 100%; max-width: 720px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); margin: 6px 0 12px; }
-    .scam-results { display: grid; gap: 12px; max-width: 860px; }
-    .scam-card { border: 1px solid #d8a7a0; border-left: 6px solid #b3402f; border-radius: 14px; background: #fdf1ee; padding: 16px; }
+    .scam-search { width: 100%; max-width: 720px; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); margin: 6px 0 12px; }
+    .scam-results { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; max-width: 860px; }
+    .scam-card { border: 1px solid #d8a7a0; border-left: 6px solid #b3402f; border-radius: 14px; background: #fdf1ee; color: #2b1712; padding: 16px; min-width: 0; overflow-wrap: anywhere; }
     .scam-card h3 { margin: 0 0 4px; color: #7c2718; }
     .scam-meta { color: #8a4a3d; font-size: .9rem; font-weight: 700; }
     .scam-avoid { font-weight: 800; margin: 8px 0 4px; }
-    .scam-card p { margin: 6px 0; color: var(--ink); max-width: none; }
+    .scam-card p { margin: 6px 0; color: #2b1712; max-width: none; overflow-wrap: anywhere; }
     .scam-nomatch { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 16px; max-width: 860px; }
     .scam-nomatch h3 { margin: 0 0 6px; }
     .scam-nomatch ol { margin: 8px 0 0; padding-left: 22px; }
     .scam-nomatch li { margin: 5px 0; }
     .scam-browse-head { margin: 18px 0 10px; }
     .scam-disclaimer { color: var(--muted); font-size: .92rem; max-width: 860px; }
-    .rv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 12px 0; }
+    .rv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 12px; margin: 12px 0; }
     .rv-field label { display: block; font-weight: 700; font-size: .92rem; margin-bottom: 5px; }
     .rv-field input, .rv-field select, .rv-field textarea {
       width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
-      background: #fff; color: var(--ink);
+      background: var(--surface); color: var(--ink); box-sizing: border-box;
     }
     .rv-field textarea { min-height: 64px; resize: vertical; }
     .rv-wide { grid-column: 1 / -1; }
@@ -1478,7 +1478,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 21, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v56 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 21, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v57 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1499,6 +1499,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v57 — Dec 21, 2026</h3><ul><li>Scam Check cards are readable in dark mode again (dark text on the pale warning cards, long email addresses wrap instead of running off the screen); same dark-mode/overflow sweep applied to the directory, rate-a-market form and vendor-groups page.</li></ul></section>
         <section class="changelog-entry"><h3>v56 — Dec 21, 2026</h3><ul><li>Menu sections no longer stick to the homepage: opening Organizer Directory, Scam Check or Rate a Market from the menu shows just that one, and tapping its header to close it puts it away again, leaving the homepage clean.</li></ul></section>
         <section class="changelog-entry"><h3>v55 — Dec 21, 2026</h3><ul><li>Simpler homepage, app-style: a logo and hamburger menu at the top now hold the Organizer Directory, Scam Check, Vendor Groups, Vendor Guides, Rate a Market, Submit an Event, full calendar, Android app and Ko-fi links. The homepage itself is just the intro, search, Vendor/Shopper/Organizer view and the events, with region, city, fee, collections and date filters tucked behind one Filter button. Everything works the same — it just lives in the menu now.</li></ul></section>
         <section class="changelog-entry"><h3>v54 — Dec 21, 2026</h3><ul><li>New: <a href="vendor-groups/">Vendor groups worth joining</a> — 54 curated Facebook groups where Ontario vendor calls land, Ontario-wide plus by region, with member counts checked Dec 21, 2026. A group post is not proof an event is real, so the page leads with the verify-before-you-pay warning and a Scam Check link; groups are not run by Ontario Vendor Events except where noted, and listing is not an endorsement.</li></ul></section>
