@@ -60,18 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Holiday Fair in the Square",
-  "date": "2026-12-10",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Sankofa Square, 1 Dundas St E, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "A holiday fair in Sankofa Square (formerly Yonge-Dundas Square) — artisan marketplace, Santa's workshop, fireside lounge, food trucks and rides, in support of Epilepsy Toronto.\nHours: Mon–Fri 4:00 PM – 10:00 PM; Sat–Sun 12:00 PM – 10:00 PM\nAdmission: Free (donations to Epilepsy Toronto appreciated)\nNote: the fair is recruiting vendors for 2026 — apply through the fair's website; vendor fee not published\nHow-to-apply: https://fairinthesquare.ca/\nSource: https://fairinthesquare.ca/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "WINTERISTA Christmas Market & Fair (Toronto)",
   "date": "2026-12-10",
   "endDate": "2026-12-23",
@@ -84,78 +72,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Friday Harbour Holiday Market",
-  "date": "2026-12-18",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "The Promenade, Friday Harbour Resort, 3999 Friday Drive, Innisfil, ON",
-  "city": "Innisfil",
-  "region": "Simcoe County",
-  "description": "Friday Harbour Resort's Holiday Market — a Vendor Village of local makers in chalet-style cabins along the Promenade.\nHours: Fri 5:00 PM – 8:00 PM; Sat 12:00 PM – 8:00 PM; Sun 12:00 PM – 6:00 PM\nAdmission: Free (complimentary admission and parking)\nAttractions: 40-foot Christmas tree (lighting Sat Nov 28 at 5:00 PM with fireworks), Santa's Workshop and meet Santa & the Elves, roaming carolers and elves, Frosty's Food Cabin & Rudolph's Lounge, warming lounges, Holiday Toy Drive through Dec 20\nNote: the resort's 'Join the Holiday Market' call seeks makers and small brands for 2026; vendor fee not published\nHow-to-apply: https://www.fridayharbour.com/events\nSource: https://www.fridayharbour.com/events",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Holly Jolly Holiday Market",
-  "date": "2026-12-18",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Covent Garden Market, 130 King Street, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "London's Holly Jolly Holiday Market at Covent Garden Market — artisan vendors on Rotary Square outdoors and the upstairs mezzanine.\nHours: Fri 4:00 PM – 10:00 PM; Sat 10:00 AM – 9:00 PM; Sun 10:00 AM – 5:00 PM\nAdmission: not stated\nAttractions: horse-drawn carriage rides, photos with Santa, carousel, Ferris wheel, live music, kids' crafts\nNote: vendor fee not published\nSource: https://www.londontourism.ca/events/holly-jolly-holiday-market",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Ottawa Christmas Market",
-  "date": "2026-12-18",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Aberdeen Plaza, Lansdowne Park, 1000 Exhibition Way, Ottawa, ON",
-  "city": "Ottawa",
-  "region": "Ottawa",
-  "description": "Ottawa's big outdoor Christmas market — 60+ local vendors in wooden chalets at Aberdeen Plaza, Lansdowne Park.\nHours: Fri 5:00 PM – 10:00 PM; Sat 10:00 AM – 10:00 PM; Sun 10:00 AM – 8:00 PM\nAdmission: not stated\nAttractions: Twinkle Tunnel light walk, skating rink, Santa's Village, Blitzen's Bar, fire pits, live entertainment on two stages\nNote: vendor fee and application details not published on the organizer's site\nSource: https://ottawachristmasmarket.com/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Stone Road Mall Christmas Market",
-  "date": "2026-12-18",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Stone Road Mall, Guelph, ON",
-  "city": "Guelph",
-  "region": "Rest of Ontario",
-  "description": "Christmas market inside Stone Road Mall in Guelph, held over four weekends of the season (Nov 27–29, Dec 4–6, Dec 11–13 and Dec 18–20). Vendor tables are booked by the day.\nTheme: Christmas\nDates: Fri Dec 18 – Sun Dec 20, 2026\nHours: Not stated\nAdmission: Not stated\nSource: https://facebook.com/groups/609827307950034/permalink/1462449326021157/\nFee: $125/day",
-  "fees": "$125/day",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "The Merry Market at 100 Kellogg Lane",
-  "date": "2026-12-18",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "100 Kellogg Lane, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "The Merry Market at 100 Kellogg Lane (The Factory) — London's big indoor holiday market, in its 7th year.\nHours: Fri & Sat 11:00 AM – 9:00 PM; Sun 11:00 AM – 6:00 PM\nAdmission: Free\nAttractions: the 35-ft Kellogg tree with surprise tree-lighting performances, elaborate photo ops, live performances, the Prosecco Pit\nNote: vendor fee not published\nSource: https://100kellogglane.com/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Toronto Botanical Garden Holiday EcoMarket (Dec 18–20)",
-  "date": "2026-12-18",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Toronto Botanical Garden's annual Holiday EcoMarket — a sustainable, nature-inspired, relaxed shopping experience with 100+ eco-minded local vendors across the Visitor Centre and outdoor courtyards, an indoor food court, outdoor bonfires with free marshmallow roasting, and free drop-in family crafting on Saturday and Sunday. A different mix of vendors each weekend; the market also runs Nov 20–22, 2026 (separate listing). TBG members get early access on Fridays, 12:00 PM – 2:00 PM.\n\nHours: Fri 2:00 PM – 6:00 PM; Sat–Sun 10:00 AM – 4:00 PM\nAdmission: Free\nFee: Indoor 6ft space from $170 + HST (single day) / $485 + HST (full weekend); outdoor 10x10 space $110 + HST (single day) / $305 + HST (full weekend); 15-AMP power +$45 + HST (per the organizer's application form; vendors are accepted for one weekend only)\nSource: https://torontobotanicalgarden.ca/enjoy/events-at-the-garden/",
-  "fees": "Indoor 6ft from $170 + HST/day, $485 + HST/weekend; outdoor 10x10 $110 + HST/day, $305 + HST/weekend; power +$45 + HST",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "VOW MART Booth Rental (Woodside Square Mall)",
   "date": "2026-12-18",
   "endDate": "2027-03-18",
@@ -165,63 +81,6 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "Ongoing booth rental inside VOW MART at Woodside Square Mall (Finch/McCowan), Toronto — this is an ongoing rental opportunity, not a single dated market. Listed Dec 18, 2026 to Mar 18, 2027 (maximum rental term).\nStandard Booth (4x8 ft): $60/week trial or $300/month.\nVIP Shelf Booth: $120/week or $600/month.\nRental term: 1-month minimum, 3-month maximum.\nListing type: Vendor call\nOrganizer: VOW MART\nFee: $300/month standard ($60/week trial); VIP shelf $120/week or $600/month\nHow to apply: Contact the VOW MART in-store team at Woodside Square Mall\nSource: https://www.facebook.com/groups/970891068753301/permalink/1036586852183722/",
   "fees": "$300/month standard ($60/week trial); VIP shelf $120/week or $600/month",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "OctoZone Christmas Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "11 a.m.–12 a.m.",
-  "location": "247 Yonge Street, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "The OctoZone Christmas Market runs for two days inside a large indoor arcade venue at Yonge & Dundas in downtown Toronto, steps from the Eaton Centre. The market is looking for artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers and small businesses; single-day and full-weekend bookings are available and spaces are limited.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 12:00 AM and Sunday 11:00 AM - 12:00 AM (Dec 19-20, 2026)\nTheme: Christmas\nVendor types wanted: Artists, makers, hobby shops, collectible sellers, trinket shops, holiday gift sellers, small businesses\nHow-to-apply: Apply through the organizer's online form: https://forms.gle/UiJCuNUpCxo1HJGF7\nOrganizer: OctoZone\nSource: https://facebook.com/groups/524928052267953/permalink/1623926282368119/\nFee: $70/day regular ($120 both days); $100/day corner ($180 both days); $150/day entrance ($260 both days)",
-  "fees": "$70/day regular ($120 both days); $100/day corner ($180 both days); $150/day entrance ($260 both days)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Santa's Creations Winter Market",
-  "date": "2026-12-19",
-  "endDate": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Langham Square (2nd Floor), 8339 Kennedy Road, Markham, ON",
-  "city": "Markham",
-  "region": "York Region",
-  "description": "Winter market hosted by the Bittersweet Makers & Entrepreneurs Association, a nonprofit supporting small businesses and local entrepreneurs. Past markets by this host have welcomed approximately 6,000-7,000 visitors. First-time vendors welcome; Christmas-themed products are not required.\nListing type: Vendor call\nHours: 12:00 PM - 6:00 PM\nApplication deadline: December 12, 2026\nTheme: Christmas / winter\nVendor types wanted: Small businesses, handmade creators, artists and entrepreneurs\nHow-to-apply: https://forms.gle/TsuNUosHtx1bmgrv5\nSource: https://facebook.com/groups/524928052267953/permalink/1615883309839083/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Bowmanville Christmas Shopping Extravaganza",
-  "date": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Garnet B. Rickard Recreation Complex, 2440 Durham Regional Hwy 2, Bowmanville, ON",
-  "city": "Bowmanville",
-  "region": "Durham Region",
-  "description": "Bowmanville Christmas Shopping Extravaganza at Garnet B. Rickard Recreation Complex, Bowmanville. Admission 2 dollars.\nHours: Sunday Dec 20, 2026, 10 AM-2 PM.\nVendor fee not published in organizer post checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Marigold\nHow to apply: Contact the organizer (see source post)\nSource: Facebook post shared Dec 20, 2026",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas Around the World 2026",
-  "date": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Portuguese Cultural Centre of Kingston, 959 Division Street, Kingston, ON",
-  "city": "Kingston",
-  "region": "Kingston & Area",
-  "description": "Christmas Around the World 2026 in Kingston — a second, December date for this market (also listed Saturday November 14): makers, artisans, food vendors and small businesses, with cultural entertainment.\nListing type: Vendor call\nHours: Not published\nHow-to-apply: https://tinyurl.com/kingstonBooths\nSource: https://facebook.com/groups/732585956822792/permalink/28874706218850722/",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "Christmas Vendor Swap & Market",
-  "date": "2026-12-20",
-  "time": "Time not listed",
-  "location": "Sherkston Community Centre, Sherkston, ON",
-  "city": "Sherkston",
-  "region": "Niagara Region",
-  "description": "Christmas Vendor Swap & Market at the Sherkston Community Centre — a festive day of Christmas shopping, networking, mutual support and holiday cheer for local small businesses, where vendors can showcase and sell their products while taking part in a vendor swap. Each participating vendor contributes a $10 fee plus 20 to 25 small gifts or items for the vendor goodie bags (handmade items, product samples, treats, candy, ornaments or other small goodies — the organizers would also love a business card and/or Christmas card). All contributions are collected into individual goodie bags, and each participating vendor receives one bag filled with surprises from fellow local businesses. Event hours were not stated in the post.\nListing type: Vendor call\nTheme: Christmas\nVendor types wanted: Local small businesses and vendors of all types\nHow to apply: see the source post\nSource: https://facebook.com/groups/647247322686478/permalink/2360534324691094/",
-  "fees": "$10 plus 20-25 small gift/item contributions for the vendor goodie bags",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
