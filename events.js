@@ -309,6 +309,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Mingle Market",
+  "date": "2027-01-22",
+  "time": "Time not listed",
+  "location": "Blackburn Brewery, 8001 Blackburn Parkway, Niagara Falls, ON",
+  "city": "Niagara Falls",
+  "region": "Niagara Region",
+  "description": "Mingle Market at Blackburn Brewery, Niagara Falls.\nHours: Friday Jan 22, 2027, 6-9:30 PM. Indoor 6-ft or 8-ft vendor spaces, tables provided; limited electricity spots first come, first served. Upper-level spaces require stairs. Free entry / RSVP per event poster. Application form checked Dec 23, 2026 confirms $80/$90 fees; form lists 5-9:30 PM and a different street number, while source post and venue address are 6-9:30 PM at 8001 Blackburn Parkway.\nListing type: Vendor market\nTheme: Singles mingle market; evening market\nVendor types wanted: local vendors and makers; no food trucks or alcohol sales\nOrganizer: Blackburn Brewery x The Giving Grove Events\nFee: $80 for 6-ft space / $90 for 8-ft space\nHow to apply: Apply here: https://forms.gle/2mdNfhV6DyQxVRm96\nSource: https://facebook.com/groups/524928052267953/permalink/1650214723072608/",
+  "fees": "$80 for 6-ft space / $90 for 8-ft space",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-01-23",
   "time": "Time not listed",
@@ -928,6 +939,18 @@ window.EVENTS_REFRESH = [
   "city": "Orillia",
   "region": "Simcoe County",
   "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Scarborough Ramadan Market 2027",
+  "date": "2027-02-20",
+  "endDate": "2027-02-21",
+  "time": "Time not listed",
+  "location": "Grand Cinnamon Banquet Hall, 3895 McNicoll Avenue, Scarborough, ON",
+  "city": "Scarborough",
+  "region": "Toronto",
+  "description": "Scarborough Ramadan Market 2027 at Grand Cinnamon Banquet Hall.\nHours: Saturday Feb 20 and Sunday Feb 21, 2027, 11 AM-11 PM. Multicultural vendors, clothing, perfume, jewellery and halal food, with free kids face painting and henna, mega giveaways and a prayer area. Vendor fee was not stated in the organizer post checked Dec 23, 2026.\nListing type: Vendor market\nTheme: Ramadan market; multicultural market\nVendor types wanted: clothing, perfume, jewellery, halal food and multicultural vendors\nOrganizer: Durham Divas Events\nHow to apply: Contact Durham Divas Events through the source post for sponsorship and stall booking\nSource: https://facebook.com/groups/1013767978664673/permalink/40872299389051371/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
