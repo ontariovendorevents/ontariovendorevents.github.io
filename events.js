@@ -521,6 +521,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Ottawa Mystic Market — Imbolc",
+  "date": "2027-01-30",
+  "endDate": "2027-01-31",
+  "time": "Time not listed",
+  "location": "Next Door Market & Event Space, 955A Gladstone Ave, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ottawa Mystic Market — Imbolc, the first Ottawa Mystic Market of 2027, at Next Door Market & Event Space, Ottawa.\nHours: Saturday Jan 30 and Sunday Jan 31, 2027, 11 AM-5 PM both days.\nOrganizer calendar/event page checked Dec 23, 2026: https://nextdoorottawa.ca/calendar and https://nextdoorottawa.ca/events-list/omm-imbolc. Vendor applications are closed on the organizer event page. Tables and chairs are the vendor responsibility; no MLM vendors.\nListing type: Vendor market\nTheme: Imbolc; metaphysical / witchy market\nVendor types wanted: crystals, psychics, tarot, books, handmade items, spells/candles/supplies, home decor, clothing and accessories, taxidermy and oddities, treats\nOrganizer: Next Door Market & Event Space / Ottawa Mystic Market\nFee: $230 + tax 10x10 full weekend ($130 + tax Sat only / $100 + tax Sun only); $160 + tax 6x5 ft full weekend ($90 + tax Sat only / $70 + tax Sun only)\nHow to apply: See the source post / organizer event page (vendor applications closed when checked Dec 23, 2026)\nSource: https://facebook.com/groups/377595892794556/permalink/2309758532911606/",
+  "fees": "$230 + tax 10x10 full weekend ($130 + tax Sat only / $100 + tax Sun only); $160 + tax 6x5 ft full weekend ($90 + tax Sat only / $70 + tax Sun only)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Winter Collector Expo (RJ Vendor Events)",
   "date": "2027-01-30",
   "time": "9 a.m.–3 p.m.",
@@ -783,6 +795,18 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Romance: Indie Lit Market",
+  "date": "2027-02-13",
+  "endDate": "2027-02-14",
+  "time": "Time not listed",
+  "location": "Next Door Market & Event Space, 955A Gladstone Ave, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Romance: Indie Lit Market at Next Door Market & Event Space, Ottawa, hosted by Ottawa Romance Writers. A Valentine’s weekend celebration of romance literature and indie authors, from sweet romance to spicy reads, fantasy love stories to contemporary favourites.\nHours: Saturday Feb 13 and Sunday Feb 14, 2027, 11 AM-5 PM both days.\nOrganizer calendar/event page checked Dec 23, 2026: https://nextdoorottawa.ca/calendar and https://nextdoorottawa.ca/events-list/romance-indie-lit. Vendor applications are open. Tables and chairs are the vendor responsibility; no MLM vendors.\nListing type: Vendor market\nTheme: Valentine’s weekend romance literature / indie authors\nVendor types wanted: indie romance authors and romance-literature vendors\nOrganizer: Next Door Market & Event Space, hosted by Ottawa Romance Writers\nFee: $230 + tax 10x10 full weekend ($130 + tax Sat only / $100 + tax Sun only); $160 + tax 6x5 ft full weekend ($90 + tax Sat only / $70 + tax Sun only)\nHow to apply: See the source post / organizer event page\nSource: https://nextdoorottawa.ca/events-list/romance-indie-lit",
+  "fees": "$230 + tax 10x10 full weekend ($130 + tax Sat only / $100 + tax Sun only); $160 + tax 6x5 ft full weekend ($90 + tax Sat only / $70 + tax Sun only)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1895,6 +1919,17 @@ window.EVENTS_REFRESH = [
   "city": "Orillia",
   "region": "Simcoe County",
   "description": "Indoor winter farmers' market season at the Orillia Public Library. The Orillia Farmers' Market winter season runs Saturdays from January 9 to May 15, 2027, with growers, makers and bakers offering coffee, fresh produce, mushrooms, prepared meals and other local products. Vendor applications are open for the winter season. Organizer note: legitimate market emails come only from the town of Orillia domain, never from Gmail - beware of impersonators.\nListing type: Vendor market\nHours: 9:00 AM - 1:00 PM\nHow-to-apply: https://forms.orillia.ca/Orillia-Farmers-Market/Winter-Vendor-Application-Form\nSource: organizer's Facebook post",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Powassan Maple Syrup Festival",
+  "date": "2027-05-01",
+  "time": "Time not listed",
+  "location": "250 Clark St., Powassan, ON P0H 1Z0",
+  "city": "Powassan",
+  "region": "Rest of Ontario",
+  "description": "Powassan Maple Syrup Festival in Powassan, with pancake breakfasts, lumberjacks, kids zone, live music, bean lunch, sugar bush visits and about 170 vendors. Vendors wanted.\nHours: Saturday May 1, 2027, 9 AM-4 PM.\nAddress from the festival Facebook page supplied by Paul Dec 23, 2026: 250 Clark St., Powassan, ON P0H 1Z0. Off-site parking; follow the signs. Please leave pets at home.\nVendor fee not published in the source post checked Dec 23, 2026.\nListing type: Vendor market\nTheme: Maple syrup festival\nVendor types wanted: vendors wanted; about 170 vendors\nOrganizer: Powassan Maple Syrup Festival\nHow to apply: See the source post\nSource: https://facebook.com/groups/928779888431857/permalink/1645439403432565/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
