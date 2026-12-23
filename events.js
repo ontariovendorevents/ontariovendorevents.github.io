@@ -84,17 +84,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Imagine Cinemas Vendor Market",
-  "date": "2026-12-22",
-  "time": "5 p.m.–10 p.m.",
-  "location": "Imagine Cinemas, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "Free",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Friday Harbour Holiday Market",
   "date": "2026-12-25",
   "endDate": "2026-12-27",
