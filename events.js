@@ -865,6 +865,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Ottawa Mystic Market — Next Door at Night",
+  "date": "2027-02-18",
+  "time": "Time not listed",
+  "location": "Next Door Market & Event Space, 955A Gladstone Ave, Ottawa, ON",
+  "city": "Ottawa",
+  "region": "Ottawa",
+  "description": "Ottawa Mystic Market — Next Door at Night, an evening metaphysical marketplace at Next Door Market & Event Space, Ottawa.\nHours: Thursday Feb 18, 2027, 5-10 PM.\nOrganizer calendar/event page checked Dec 23, 2026: https://nextdoorottawa.ca/calendar and https://nextdoorottawa.ca/events-list/omm-at-night-feb. Vendor applications are open. Tables and chairs are the vendor responsibility; no MLM vendors.\nListing type: Vendor market\nTheme: Night market; metaphysical / witchy market\nVendor types wanted: tarot readers, psychics and intuitive healers, crystals, candles, spells and ritual tools, handmade goods, art, witchy decor, vintage and oddities\nOrganizer: Next Door Market & Event Space / Ottawa Mystic Market\nFee: $75 + tax 10x10 booth; $60 + tax 6-ft table\nHow to apply: See the source post / organizer event page\nSource: https://nextdoorottawa.ca/events-list/omm-at-night-feb",
+  "fees": "$75 + tax 10x10 booth; $60 + tax 6-ft table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-02-20",
   "time": "Time not listed",
