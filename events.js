@@ -48,18 +48,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Grateful Market Christmas Market",
-  "date": "2026-12-10",
-  "endDate": "2026-12-23",
-  "time": "2 p.m.–10 p.m.",
-  "location": "Motorista Studio, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "14-day Christmas Market & Fair hosted by The Grateful Market at Motorista Studio in Toronto, with a curated artisan market, live music and entertainment, sponsor activations and a community fundraiser. Vendors choose the dates that work for them.\nVendor fee: $75/day (limited-time early bird rate)\nListing type: Vendor call\nHours: 2:00 PM - 10:00 PM daily\nHow to apply: https://forms.gle/RMfzbD5DdvmtqYSF6\nOrganizer: The Grateful Market\nSource: https://facebook.com/groups/145130302589219/permalink/2643889592713265/",
-  "fees": "$75/day (early bird)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "WINTERISTA Christmas Market & Fair (Toronto)",
   "date": "2026-12-10",
   "endDate": "2026-12-23",
@@ -1963,7 +1951,7 @@ window.EVENTS_REFRESH = [
   "location": "250 Clark St., Powassan, ON P0H 1Z0",
   "city": "Powassan",
   "region": "Rest of Ontario",
-  "description": "Powassan Maple Syrup Festival in Powassan, with pancake breakfasts, lumberjacks, kids zone, live music, bean lunch, sugar bush visits and about 170 vendors. Vendors wanted.\nHours: Saturday May 1, 2027, 9 AM-4 PM.\nAddress from the festival Facebook page supplied by Paul Dec 23, 2026: 250 Clark St., Powassan, ON P0H 1Z0. Off-site parking; follow the signs. Please leave pets at home.\nVendor fee not published in the source post checked Dec 23, 2026.\nListing type: Vendor market\nTheme: Maple syrup festival\nVendor types wanted: vendors wanted; about 170 vendors\nOrganizer: Powassan Maple Syrup Festival\nHow to apply: See the source post\nSource: https://facebook.com/groups/928779888431857/permalink/1645439403432565/",
+  "description": "Powassan Maple Syrup Festival in Powassan, with pancake breakfasts, lumberjacks, kids zone, live music, bean lunch, sugar bush visits and about 170 vendors. Vendors wanted.\nHours: Saturday May 1, 2027, 9 AM-4 PM.\nAddress: 250 Clark St., Powassan, ON P0H 1Z0. Off-site parking; follow the signs. Please leave pets at home.\nVendor fee not published in the source post checked Dec 23, 2026.\nListing type: Vendor market\nTheme: Maple syrup festival\nVendor types wanted: vendors wanted; about 170 vendors\nOrganizer: Powassan Maple Syrup Festival\nHow to apply: See the source post\nSource: https://facebook.com/groups/928779888431857/permalink/1645439403432565/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
