@@ -1,17 +1,5 @@
 window.EVENTS_REFRESH = [
  {
-  "title": "Santa's Cottage Christmas Barn Market",
-  "date": "2026-11-01",
-  "endDate": "2026-12-23",
-  "time": "Time not listed",
-  "location": "Santa's Cottage, 4405 Ritson Rd N, Oshawa, ON",
-  "city": "Oshawa",
-  "region": "Durham Region",
-  "description": "Santa's Cottage Christmas Barn Market in Oshawa: a season-long barn market running November 1 - December 23. Market hours: Tuesday - Thursday 3:00 PM - 8:00 PM, Friday - Sunday 9:00 AM - 5:00 PM. Free entry.\nListing type: Event\nTheme: Christmas\nHours: Tue-Thu 3:00 PM - 8:00 PM, Fri-Sun 9:00 AM - 5:00 PM\nSource: https://www.santascottage.ca/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Distillery Winter Village",
   "date": "2026-11-12",
   "endDate": "2027-01-03",
@@ -45,18 +33,6 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Elora's destination Christmas market, presented by Kat Florence — designer cedar chalets selling artisan goods, gourmet foods, fashion, home accessories and local art along the market lanes behind the Elora Mews, entered through the Hallway of Lights on Mill Street West.\nHours: Wed–Sun, 12:00 PM – 8:00 PM (closed Mon–Tue); Dec 24 & 25, 12:00 PM – 5:00 PM; also open Dec 31 & Jan 1\nAdmission: Free (organizer states free all season, all ages)\nAttractions: 88,000+ twinkling lights, plein-air fire tables, festive food and drink pop-ups, live music, classic Christmas matinees at the Gorge Cinema\nNote: no vendor booth fee — the organizer buys makers' pieces outright; no public application, contact the market directly\nSource: https://elorachristmasmarket.com/",
   "fees": "No booth fee",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
-  "title": "WINTERISTA Christmas Market & Fair (Toronto)",
-  "date": "2026-12-10",
-  "endDate": "2026-12-23",
-  "time": "2 p.m.–12 a.m.",
-  "location": "Motorista Studio, 25 Commercial Road, Unit 9, Toronto, ON M4G 1Z3",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "WINTERISTA Christmas Market & Fair returns for its 2nd year at Motorista Studio in Toronto, presented by The Grateful Market in partnership with Motorista Studio. A 14-day Christmas market and fair running daily Thu Dec 10 - Wed Dec 23, 2026, with 50 vendors daily, entertainment and holiday experiences. Vendor booths are approximately 8 x 6 ft (about 45 sq ft); vendors bring their own 6 ft table, chairs and display equipment. Free vendor and attendee parking. Power is available with reservation and premium booth bookings. Multi-day vendors can leave items overnight when staying consecutive days. Organizer flyer lists 2 PM-midnight; registration page lists market hours 2-10 PM.\nListing type: Vendor call\nHours: 2:00 PM - 12:00 AM daily\nTheme: Christmas\nAdmission: Free (family-friendly public event)\nAttractions: Entertainment and holiday experiences\nVendor types wanted: Local makers, creators and small businesses\nHow-to-apply: https://www.eventbrite.com/e/winterista-2026-christmas-market-fair-vendor-registration-tickets-2004249468112 (also winterista.ca)\nOrganizer: The Grateful Market, in partnership with Motorista Studio\nSource: https://www.eventbrite.com/e/winterista-2026-christmas-market-fair-vendor-registration-tickets-2004249468112",
-  "fees": "$75 per day (early-bird rate)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -326,7 +302,7 @@ window.EVENTS_REFRESH = [
   "location": "Robert Plante Greenhouses, 4228 Navan Rd, Navan, ON K4B 1H9",
   "city": "Navan",
   "region": "Ottawa",
-  "description": "4th Annual Winter Market at Robert Plante Greenhouses in Navan — indoor market inside the heated greenhouses, approximately 150 local vendors (organizer figure). Vendor applications open until December 21, 2026; acceptance notifications by January 4, 2027.\n⚠️ Beware copycat invites: applications are NOT taken via info.robertplantegreenhouses@gmail.com. Apply only through the form linked from robertplantegreenhouses.com/markets.\nListing type: Vendor call\nOrganizer: Robert Plante Greenhouses\nFee: $95+HST/day\nHours: 9:00 AM - 4:00 PM daily\nHow to apply: https://form.jotform.com/263333442168254\nSource: https://www.robertplantegreenhouses.com/markets",
+  "description": "4th Annual Winter Market at Robert Plante Greenhouses in Navan — indoor market inside the heated greenhouses, approximately 150 local vendors (organizer figure). Vendor applications open until December 21, 2026; acceptance notifications by January 4, 2027.\n⚠️ Beware copycat invites: applications are NOT taken via email. Apply only through the form linked from robertplantegreenhouses.com/markets.\nListing type: Vendor call\nOrganizer: Robert Plante Greenhouses\nFee: $95+HST/day\nHours: 9:00 AM - 4:00 PM daily\nHow to apply: https://form.jotform.com/263333442168254\nSource: https://www.robertplantegreenhouses.com/markets",
   "fees": "$95+HST/day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -426,7 +402,7 @@ window.EVENTS_REFRESH = [
   "location": "Meridian Community Centre, 100 Meridian Way, Fonthill, ON",
   "city": "Fonthill",
   "region": "Niagara Region",
-  "description": "Monthly trading card show — calling all card collectors, Pokemon fans, sports card lovers, and TCG addicts. Buy, sell, trade, hunt for your next big pull, or just talk cards. Organizer: Toploaders Anonymous. Note: submitted on the organizer's behalf.\nFee: $75\nSource: organizer's Facebook post",
+  "description": "Monthly trading card show — calling all card collectors, Pokemon fans, sports card lovers, and TCG addicts. Buy, sell, trade, hunt for your next big pull, or just talk cards. Organizer: Toploaders Anonymous. Note: submitted on the organizer's behalf.\nFee: $75\nSource: organizer\\'s Facebook post",
   "fees": "$75",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1053,7 +1029,7 @@ window.EVENTS_REFRESH = [
   "location": "Capitol Banquet Centre - Starlight Hall, 6435 Dixie Rd, Mississauga, ON",
   "city": "Mississauga",
   "region": "Peel Region",
-  "description": "GTA Eid Festival 2027 (Ronaq-e-Chand Raat) at Capitol Banquet Centre, Starlight Hall, Mississauga. Six-day Eid shopping festival across Feb 27-28 and Mar 6-9, 2027; shopping stalls, food vendors, henna art and family entertainment. Free entry and free parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 20, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: GTA Eid Festival Canada / AWM\nHow to apply: Contact the organizer for stall bookings (see source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2710231896079034/",
+  "description": "GTA Eid Festival 2027 (Shan-e-Ramadan) at Capitol Banquet Centre, Starlight Hall, Mississauga. Six-day Eid shopping festival across Feb 27-28 and Mar 6-9, 2027; shopping stalls, food vendors, henna art and family entertainment. Free entry and free parking.\nHours: 12 PM-midnight.\nVendor fee not published in organizer post checked Dec 20, 2026; contact organizer for stall booking.\nListing type: Vendor market\nOrganizer: GTA Eid Festival Canada / AWM\nHow to apply: Contact the organizer for stall bookings (see source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2710231896079034/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
