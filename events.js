@@ -2164,6 +2164,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "179th Leamington Fair",
+  "date": "2027-05-27",
+  "endDate": "2027-05-30",
+  "time": "Time not listed",
+  "location": "Leamington Fairgrounds, 194 Erie St N, Leamington, ON N8H 3A4",
+  "city": "Leamington",
+  "region": "Windsor-Essex",
+  "description": "The 179th Leamington Fair runs four days at the Leamington Fairgrounds, May 27-30, 2027. Vendor applications are open for artisans, crafters, food vendors and local businesses; booths include the selected size and hydro if requested. Daily hours vary, no earlier than 9 AM and no later than 11 PM. Application and payment deadline: April 30, 2027.\nListing type: Vendor market\nTheme: County fair; vendor alley\nVendor types wanted: artisans, crafters, food vendors and food trucks, local businesses, handmade goods, direct sales\nOrganizer: Leamington District Agricultural Society\nFee: $110-$750 depending on booth size (food trucks/trailers at the upper range)\nExpected attendance (organizer-submitted): 10,000+\nHow to apply: Apply by email via the vendor page: https://ldasfair.weebly.com/vendors.html\nSource: https://www.facebook.com/share/r/1FVznQrYRn/",
+  "fees": "$110-$750 depending on booth size (food trucks/trailers at the upper range)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-05-29",
   "time": "9 a.m.–3 p.m.",
@@ -2355,12 +2367,12 @@ window.EVENTS_REFRESH = [
   "title": "Wienerfest Home County Festival 2027",
   "date": "2027-06-26",
   "endDate": "2027-06-27",
-  "time": "10 a.m.–12 a.m.",
+  "time": "9:30 a.m.–4 p.m.",
   "location": "Burford Fairgrounds, 6 Park Ave, Burford, ON",
   "city": "Burford",
   "region": "Rest of Ontario",
-  "description": "Wienerfest Home County Festival comes to the Burford Fairgrounds in Burford for two days in June 2027. Vendor applications are taken by email; no vendor fee has been published, and the festival hours have not yet been published by the organizer, so the 10:00 AM - 4:00 PM times shown are placeholders until the schedule is confirmed.\nListing type: Vendor call\nHours: Saturday and Sunday (Jun 26-27, 2027); hours not yet published by the organizer\nHow-to-apply: Email the organizer (address in the source post) for vendor details\nOrganizer: Wienerfest\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
-  "fees": "",
+  "description": "Wienerfest Home County Festival returns to the Burford Fairgrounds June 26-27, 2027, 9:30 AM-4:00 PM both days. A dog-friendly festival with wiener dog races and contests, a free lure course to try, and 50+ vendors to shop. Vendor spaces are 10x10 outside ($55) or inside ($60); application deadline June 1, 2027.\nListing type: Vendor market\nTheme: Dachshund festival; pet festival\nVendor types wanted: pet treats and food, pet accessories, handmade crafts, clothing, direct sales, face painting\nOrganizer: Wienerfest\nFee: $55 outside / $60 inside\nExpected attendance (organizer-submitted): 3,000\nHow to apply: Apply by email via www.wienerfest.ca (Instagram @wienerfestburford)\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
+  "fees": "$55 outside / $60 inside",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
