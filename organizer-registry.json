@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-25",
   "organizers": [
     {
       "name": "Marie Bestie",
@@ -347,12 +347,23 @@
       "name": "Wienerfest",
       "match": "wienerfest",
       "area": "Burford",
-      "website": "",
+      "website": "https://www.wienerfest.ca",
+      "facebook": "",
+      "instagram": "https://www.instagram.com/wienerfestburford",
+      "tiktok": "",
+      "icon": "icons/wienerfest.png",
+      "cardIcon": true
+    },
+    {
+      "name": "Leamington District Agricultural Society",
+      "match": "leamington district agricultural society",
+      "area": "Leamington",
+      "website": "https://ldasfair.weebly.com/vendors.html",
       "facebook": "",
       "instagram": "",
       "tiktok": "",
       "icon": "",
-      "cardIcon": false
+      "cardIcon": true
     },
     {
       "name": "Vendor to Vendor Markets",
