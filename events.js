@@ -835,8 +835,8 @@ window.EVENTS_REFRESH = [
   "location": "Society Clubhouse, Toronto, ON",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "Queer Valentine's market at Society Clubhouse in Toronto. Vendor applications are open for makers, artists, creatives and small businesses - jewellery, art, clothing, candles, baked goods and handmade gifts. Vendors are selected on availability, product variety and market fit; selected vendors are contacted with confirmation and payment details.\nListing type: Vendor market\nTheme: Valentine's Day\nVendor types wanted: Makers, artists, creatives, small businesses\nHours: 11:00 AM - 5:00 PM\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSekIShnt6CzAzvfcUUPxgDsPjAqHPsNsJ2FOelwhtrnUSwidw/viewform?usp=dialog\nSource: https://facebook.com/groups/524928052267953/permalink/1637150484379032/",
-  "fees": "",
+  "description": "Queer Valentine's market at Society Clubhouse in Toronto. Vendor applications are open for makers, artists, creatives and small businesses - jewellery, art, clothing, candles, baked goods and handmade gifts. Vendors are selected on availability, product variety and market fit; selected vendors are contacted with confirmation and payment details.\nListing type: Vendor market\nTheme: Valentine's Day\nVendor types wanted: Makers, artists, creatives, small businesses\nHours: 11:00 AM - 5:00 PM\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSekIShnt6CzAzvfcUUPxgDsPjAqHPsNsJ2FOelwhtrnUSwidw/viewform?usp=dialog\nSource: https://facebook.com/groups/524928052267953/permalink/1637150484379032/\nOrganizer: Meliora Meraki\nFee: $100 half table (shared with another vendor); $150 full table (bring your own table up to 6 ft); other space for food vendors/tarot readers etc. — confirm with organizer",
+  "fees": "$100 half table (shared with another vendor); $150 full table (bring your own table up to 6 ft); other space for food vendors/tarot readers etc. — confirm with organizer",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
