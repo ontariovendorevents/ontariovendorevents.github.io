@@ -60,17 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Kreate Market Boxing Day Market — STACKT Market",
-  "date": "2026-12-26",
-  "time": "12 p.m.–8 p.m.",
-  "location": "STACKT Market, 28 Bathurst Street, Toronto, ON M5V 0C6",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "An indoor Boxing Day holiday market inside the Horseshoe at STACKT Market in downtown Toronto, with 20+ local vendors. Expect local artisans and small businesses, handmade products, fashion, jewellery and accessories, and candles, artwork and home decor. Vendor applications are open through the organizer's website.\nListing type: Vendor call\nHours: 12:00 PM - 8:00 PM\nHow-to-apply: Applications through the organizer's official website - see the Source link\nSource: https://www.kreatemarket.ca/event-details/stackt-market-kreate-market-boxing-day-dec-26\nFee: $250 (6x4 space only, table not included; admin fees extra)",
-  "fees": "$250 (6x4 space only, table not included; admin fees extra)",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Tomodachi Winter Market",
   "date": "2026-12-26",
   "endDate": "2026-12-27",
@@ -2171,7 +2160,7 @@ window.EVENTS_REFRESH = [
   "location": "Leamington Fairgrounds, 194 Erie St N, Leamington, ON N8H 3A4",
   "city": "Leamington",
   "region": "Windsor-Essex",
-  "description": "The 179th Leamington Fair runs four days at the Leamington Fairgrounds, May 27-30, 2027. Vendor applications are open for artisans, crafters, food vendors and local businesses; booths include the selected size and hydro if requested. Daily hours vary, no earlier than 9 AM and no later than 11 PM. Application and payment deadline: April 30, 2027.\nListing type: Vendor market\nTheme: County fair; vendor alley\nVendor types wanted: artisans, crafters, food vendors and food trucks, local businesses, handmade goods, direct sales\nOrganizer: Leamington District Agricultural Society\nFee: $110-$750 depending on booth size (food trucks/trailers at the upper range)\nExpected attendance (organizer-submitted): 10,000+\nHow to apply: Apply by email via the vendor page: https://ldasfair.weebly.com/vendors.html\nSource: https://www.facebook.com/share/r/1FVznQrYRn/",
+  "description": "The 179th Leamington Fair runs four days at the Leamington Fairgrounds, May 27-30, 2027. Vendor applications are open for artisans, crafters, food vendors and local businesses; booths include the selected size and hydro if requested. Daily hours vary, no earlier than 9 AM and no later than 11 PM. Application and payment deadline: April 30, 2027.\nListing type: Vendor market\nTheme: County fair; vendor alley\nVendor types wanted: artisans, crafters, food vendors and food trucks, local businesses, handmade goods, direct sales\nOrganizer: Leamington District Agricultural Society\nFee: $110-$750 depending on booth size (food trucks/trailers at the upper range)\nExpected attendance (organizer-submitted): 10,000+\nHow to apply: Apply by email via the vendor page: https://ldasfair.weebly.com/vendors.html\nSource: organizer\\'s Facebook post",
   "fees": "$110-$750 depending on booth size (food trucks/trailers at the upper range)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2371,7 +2360,7 @@ window.EVENTS_REFRESH = [
   "location": "Burford Fairgrounds, 6 Park Ave, Burford, ON",
   "city": "Burford",
   "region": "Rest of Ontario",
-  "description": "Wienerfest Home County Festival returns to the Burford Fairgrounds June 26-27, 2027, 9:30 AM-4:00 PM both days. A dog-friendly festival with wiener dog races and contests, a free lure course to try, and 50+ vendors to shop. Vendor spaces are 10x10 outside ($55) or inside ($60); application deadline June 1, 2027.\nListing type: Vendor market\nTheme: Dachshund festival; pet festival\nVendor types wanted: pet treats and food, pet accessories, handmade crafts, clothing, direct sales, face painting\nOrganizer: Wienerfest\nFee: $55 outside / $60 inside\nExpected attendance (organizer-submitted): 3,000\nHow to apply: Apply by email via www.wienerfest.ca (Instagram @wienerfestburford)\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
+  "description": "Wienerfest Home County Festival returns to the Burford Fairgrounds June 26-27, 2027, 9:30 AM-4:00 PM both days. A dog-friendly festival with wiener dog races and contests, a free lure course to try, and 50+ vendors to shop. Vendor spaces are 10x10 outside ($55) or inside ($60); application deadline June 1, 2027.\nListing type: Vendor market\nTheme: Dachshund festival; pet festival\nVendor types wanted: pet treats and food, pet accessories, handmade crafts, clothing, direct sales, face painting\nOrganizer: Wienerfest\nFee: $55 outside / $60 inside\nExpected attendance (organizer-submitted): 3,000\nHow to apply: Apply by email via www.wienerfest.ca (Instagram)\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
   "fees": "$55 outside / $60 inside",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
