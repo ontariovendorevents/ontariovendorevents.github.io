@@ -173,6 +173,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-01-10",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Jan 10, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "CM Valentine's Pop-Up Market Event (Norwood)",
   "date": "2027-01-16",
   "time": "10 a.m.–5 p.m.",
@@ -248,6 +259,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "January vendor market in Astorville by The Nameless Brand Inc. at the East Ferris Community Centre.\nListing type: Vendor call\nOrganizer: The Nameless Brand Inc.\nTheme: Winter\nHours: 10:00 AM - 2:00 PM\nHow-to-apply: https://forms.gle/C4p35Qze9gzp2DhH9\nSource: https://facebook.com/groups/1684141845747864/permalink/2459501188211922/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-01-17",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Jan 17, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -396,6 +418,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-01-24",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Jan 24, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Oakville Chinese New Year Market",
   "date": "2027-01-30",
   "time": "2 p.m.–6 p.m.",
@@ -499,11 +532,11 @@ window.EVENTS_REFRESH = [
  {
   "title": "Winter Collector Expo (RJ Vendor Events)",
   "date": "2027-01-30",
-  "time": "9 a.m.–3 p.m.",
+  "time": "10 a.m.–4 p.m.",
   "location": "Kingston Shrine Club, 3260 Princess St, Kingston, ON",
   "city": "Kingston",
   "region": "Kingston & Area",
-  "description": "Winter Collector Expo — a card and collectible show from RJ Vendor Events at the Kingston Shrine Club, a spot to sell sports cards, Pokémon cards and collectibles. Four vendor tables were left when the vendor call was posted. The vendor fee was not published.\nListing type: Vendor call\nHours: 9:00 AM - 3:00 PM\nTheme: Cards & collectibles\nVendor types wanted: Sports cards, Pokémon cards and collectibles\nHow-to-apply: https://forms.gle/e3gzkCB9AtaAHAdr7\nSource: https://facebook.com/groups/3489789037828435/permalink/3663564240450913/",
+  "description": "Winter Collector Expo — a card and collectible show from RJ Vendor Events at the Kingston Shrine Club, a spot to sell sports cards, Pokémon cards and collectibles. Four vendor tables were left when the vendor call was posted. The vendor fee was not published.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nHours updated Dec 27, 2026 per organizer: new show hours 10 AM - 4 PM (free admission).\nTheme: Cards & collectibles\nVendor types wanted: Sports cards, Pokémon cards and collectibles\nHow-to-apply: https://forms.gle/e3gzkCB9AtaAHAdr7\nSource: https://facebook.com/groups/3489789037828435/permalink/3663564240450913/",
   "fees": "Not published",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -516,6 +549,17 @@ window.EVENTS_REFRESH = [
   "region": "Niagara Region",
   "description": "Shop Bazaar - support small business - at Royal Canadian Legion Branch 17, Thorold, upstairs and downstairs.\nHours: Sunday Jan 31, 2027, 10 AM-5 PM.\nVendor tables $25 each plus a donation item worth $15 or more for the raffle table. All spots must be paid by Jan 16, 2027. Organizer asks vendors what items they will bring so duplicates can be spaced out.\nListing type: Vendor market\nOrganizer: Royal Canadian Legion Branch 17 (Thorold)\nFee: $25 per table + $15-or-more-value raffle item donation\nHow to apply: Email organizer (see source post)\nSource: https://facebook.com/groups/647247322686478/permalink/2414128815998311/",
   "fees": "$25 per table + $15-or-more-value raffle item donation",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-01-31",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Jan 31, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -674,6 +718,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-02-07",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Feb 7, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Guelph Sweet Treats & Dessert Festival",
   "date": "2027-02-11",
   "time": "Time not listed",
@@ -829,6 +884,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-02-14",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Feb 14, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Ottawa Mystic Market — Next Door at Night",
   "date": "2027-02-18",
   "time": "Time not listed",
@@ -951,6 +1017,17 @@ window.EVENTS_REFRESH = [
   "region": "Kingston & Area",
   "description": "Retro expo presented by JV Events: comic books, action figures, cards and household goods, with a meet and greet. Admission $5, kids under 10 free. Additional vendor spaces and sponsorships available.\nListing type: Vendor call\nTheme: Retro / collectibles expo\nVendor types wanted: Comics, action figures, cards, household goods\nHours: 10:00 AM - 3:00 PM\nHow to apply: Contact JV Events through the source post\nSource: https://facebook.com/groups/324696529374001/permalink/1693851842458456/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-02-21",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Feb 21, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1089,6 +1166,17 @@ window.EVENTS_REFRESH = [
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-02-28",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Feb 28, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1274,6 +1362,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-03-07",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Mar 7, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "22nd Annual Grand Eid Bazaar 2027",
   "date": "2027-03-08",
   "endDate": "2027-03-09",
@@ -1429,6 +1528,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)",
   "fees": "$50–$80 (range — confirm with organizer)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Winter Market at Royal City Nursery",
+  "date": "2027-03-14",
+  "time": "Time not listed",
+  "location": "Royal City Nursery, 6838 Wellington Rd 124, Guelph, ON",
+  "city": "Guelph",
+  "region": "Rest of Ontario",
+  "description": "Winter Market series at Royal City Nursery, Guelph — Sunday markets in the greenhouse, farmers' market meets craft market.\nDate: Sunday Mar 14, 2027. Market hours were not published in the organizer post or application form checked Dec 27, 2026. Vendors choose which Sundays work for them; up to 20 vendors per week, max 1-2 per category. Vendor space 6 ft wide x 5 ft deep, free on-site parking. Applications accepted on a rolling basis (for the Jan 10 market, apply by Dec 30, 2026).\nListing type: Vendor market\nTheme: Winter market; farmers' market and craft market\nVendor types wanted: baked goods, wellness products, preserves, fresh produce/cheese/meat, art, hot food, soap, candles and other artisan products\nOrganizer: Royal City Nursery\nFee: $25+HST per week\nHow to apply: Apply here: https://royalcitynursery.com/vendor-application-form/\nSource: https://facebook.com/groups/524928052267953/permalink/1652435419517205/",
+  "fees": "$25+HST per week",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
