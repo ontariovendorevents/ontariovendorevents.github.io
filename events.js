@@ -95,6 +95,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Gifts On The Grand — Shelf Rental for Vendors",
+  "date": "2027-01-01",
+  "time": "Time not listed",
+  "location": "Gifts On The Grand, 36 Water St S, Suite 102, Cambridge, ON",
+  "city": "Cambridge",
+  "region": "Waterloo Region",
+  "description": "Shelf rental opportunity at Gifts On The Grand, Downtown Galt, Cambridge — an established gift shop welcoming new vendors now, with January rent free for new vendors. Spaces available immediately; applications are rolling and subject to product approval; spaces are limited. No need to be onsite to sell your products. Shelf sizes from one shelf (30 x 10.25 in) to a full bookcase. 4-month contract, first and last month due before move-in (non-refundable), $40 deposit to hold your spot if chosen. Listed Jan 1, 2027 for the January rent-free offer; no application deadline published.\nListing type: Vendor call\nTheme: Shelf rental in a gift shop\nVendor types wanted: makers, artisans and small businesses with unique, high-quality products\nOrganizer: Gifts On The Grand\nFee: $40/mo one shelf, $75 two shelves, $95 half bookcase, $150 full bookcase (+HST), plus 15% commission\nHow to apply: Apply here: https://forms.gle/7TUYJeuhowep8QMZ9\nSource: https://facebook.com/groups/524928052267953/permalink/1654553739305373/",
+  "fees": "$40/mo one shelf, $75 two shelves, $95 half bookcase, $150 full bookcase (+HST), plus 15% commission",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "New Years, New Cheers",
   "date": "2027-01-02",
   "time": "12 p.m.–5 p.m.",
