@@ -828,6 +828,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Rockstalgia Winter Reunion",
+  "date": "2027-02-13",
+  "time": "4 p.m.–12 a.m.",
+  "location": "Garnet B. Rickard Recreation Complex, 2440 Highway 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "19+ winter rock festival night with six live bands, a marketplace of local makers and shops, and food vendors between sets. Admission $20 in advance / $25 at the door. Vendor fee not published — check with the organizer before paying.\nListing type: Vendor market\nHours: 4:00 PM–12:00 AM\nTheme: Music festival marketplace\nVendor types wanted: local makers, shops and food vendors\nOrganizer: Rockstalgia Music\nHow to apply: Event info: https://www.rockstalgiamusic.com/winter-reunion.html\nSource: https://www.durhamregion.com/events/#/details/rockstalgia-winter-reunion/20661782/2027-02-13T16",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Romance: Indie Lit Market",
   "date": "2027-02-13",
   "endDate": "2027-02-14",
@@ -1020,6 +1031,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Bowmanville Comicon",
+  "date": "2027-02-21",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Garnet B. Rickard Recreation Complex, 2440 Highway 2, Bowmanville, ON",
+  "city": "Bowmanville",
+  "region": "Durham Region",
+  "description": "Pop Culture Canada comic and collectibles show with vendor tables — comics, toys, games, cards and jewellery. Admission C$7.12–C$37.05 on Eventbrite. Vendor table fee not published — vendor contracts are through the organizer's website; confirm before paying anyone else.\nListing type: Vendor market\nHours: 10:00 AM–3:00 PM\nTheme: Comic/collectibles show\nVendor types wanted: comics, toys, games, trading cards, jewellery and collectibles vendors\nOrganizer: Pop Culture Canada\nHow to apply: Tickets/info: https://www.eventbrite.ca/e/bowmanville-comicon-february-21st-2027-comic-con-tickets-1979348199335\nSource: https://www.durhamregion.com/events/#/details/bowmanville-comicon-february-21st-2027-comic-con/20540590/2027-02-21T10",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "JV Events Retro Expo",
   "date": "2027-02-21",
   "time": "10 a.m.–3 p.m.",
@@ -1176,6 +1198,17 @@ window.EVENTS_REFRESH = [
   "city": "Mississauga",
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Whitby Comicon",
+  "date": "2027-02-28",
+  "time": "Time not listed",
+  "location": "Heydenshore Pavilion, Whitby, ON",
+  "city": "Whitby",
+  "region": "Durham Region",
+  "description": "Pop Culture Canada comic and collectibles show with vendor tables. Starts 10:00 AM; end time not published. Vendor table fee not published — vendor contracts are through the organizer's website; confirm before paying anyone else.\nListing type: Vendor market\nHours: 10:00 AM start (end not published)\nTheme: Comic/collectibles show\nVendor types wanted: comics, toys, games, trading cards, jewellery and collectibles vendors\nOrganizer: Pop Culture Canada\nHow to apply: Organizer: https://www.popculturecanada.ca\nSource: https://www.durhamregion.com/events/#/details/whitby-comicon-february-28th-2027-comic-con/20540593/2027-02-28T10\nVenue declined to confirm: Dec 2026",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -1520,6 +1553,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Ajax Comicon",
+  "date": "2027-03-14",
+  "time": "Time not listed",
+  "location": "Audley Recreation Centre, Ajax, ON",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Pop Culture Canada comic and collectibles show with vendor tables. Starts 10:00 AM; end time not published. Vendor table fee not published — vendor contracts are through the organizer's website; confirm before paying anyone else.\nListing type: Vendor market\nHours: 10:00 AM start (end not published)\nTheme: Comic/collectibles show\nVendor types wanted: comics, toys, games, trading cards, jewellery and collectibles vendors\nOrganizer: Pop Culture Canada\nHow to apply: Organizer: https://www.popculturecanada.ca\nSource: https://www.durhamregion.com/events/#/details/ajax-comicon-march-14th-2027-comic-con/20540596/2027-03-14T10",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Petals & Pop-Ups Spring Market (Eleven Eleven Events)",
   "date": "2027-03-14",
   "time": "11 a.m.–4 p.m.",
@@ -1664,6 +1708,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Spring Link Market",
+  "date": "2027-03-21",
+  "time": "9 a.m.–2 p.m.",
+  "location": "The Link, 20849 Dalton Rd, Sutton, ON",
+  "city": "Sutton",
+  "region": "York Region",
+  "description": "Town of Georgina spring market at The Link in Sutton West — shop local vendors, handmade goods, unique finds and tasty treats. Vendor applications open Monday, February 22, 2027. Vendor fee not published yet. Note: a third-party listing showed Apr 17; the Town's official page says Sunday, March 21, 2027, 9 AM–2 PM.\nListing type: Vendor market\nHours: 9:00 AM–2:00 PM\nTheme: Spring makers market\nVendor types wanted: local vendors, handmade goods and treats\nOrganizer: Town of Georgina\nHow to apply: Vendor applications open Monday, February 22, 2027 via the Town of Georgina event page: https://www.georgina.ca/events/spring-link-market\nSource: https://www.georgina.ca/events/spring-link-market",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-03-27",
   "time": "Time not listed",
@@ -1793,6 +1848,17 @@ window.EVENTS_REFRESH = [
   "city": "LaSalle",
   "region": "Windsor-Essex",
   "description": "12th annual spring craft and gift show at the LaSalle Event Centre with over 100 vendors. Donations support Cystic Fibrosis Essex-Kent. Hosted by Janine's Jewelry.\nListing type: Vendor market\nOrganizer: Janine's Jewelry\nTheme: Spring craft and gift show\nFee: not published in the organizer's post\nHours: 10:00 AM - 4:00 PM\nSource: https://facebook.com/groups/2320917288223463/permalink/4608434196138416/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Oshawa Comicon",
+  "date": "2027-04-04",
+  "time": "Time not listed",
+  "location": "Polish Veteran's Sikorski Hall, 1551 Stevenson Rd N, Oshawa, ON",
+  "city": "Oshawa",
+  "region": "Durham Region",
+  "description": "Pop Culture Canada comic and collectibles show with vendor tables. Starts 10:00 AM; end time not published. Vendor table fee not published — vendor contracts are through the organizer's website; confirm before paying anyone else.\nListing type: Vendor market\nHours: 10:00 AM start (end not published)\nTheme: Comic/collectibles show\nVendor types wanted: comics, toys, games, trading cards, jewellery and collectibles vendors\nOrganizer: Pop Culture Canada\nHow to apply: Organizer: https://www.popculturecanada.ca\nSource: https://www.durhamregion.com/events/#/details/oshawa-comicon-april-4th-2027-comic-con/20540598/2027-04-04T10",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
