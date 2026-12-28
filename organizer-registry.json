@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "organizers": [
     {
       "name": "Marie Bestie",
@@ -374,6 +374,17 @@
       "instagram": "",
       "tiktok": "",
       "icon": "icons/vendor-to-vendor-markets.png",
+      "cardIcon": true
+    },
+    {
+      "name": "Willow & Wildflower Events",
+      "match": "willow & wildflower",
+      "area": "Whitby",
+      "website": "",
+      "facebook": "https://www.facebook.com/profile.php?id=61593940340848",
+      "instagram": "https://www.instagram.com/willowandwildflowerevents/",
+      "tiktok": "",
+      "icon": "icons/willow-and-wildflower.png",
       "cardIcon": true
     }
   ]
