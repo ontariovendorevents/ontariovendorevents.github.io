@@ -334,7 +334,7 @@ window.EVENTS_REFRESH = [
   "location": "88 Alma St, Norwood, ON",
   "city": "Norwood",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nOrganizer: CM Pop-Up Events\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nSource: https://facebook.com/groups/970891068753301/permalink/1045561144619626/\nFee: $45 per table (additional table $15, chairs included)\nTables: Included — chairs included; additional table $15",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nOrganizer: CM Pop-Up Events\nHow-to-apply: Message (DM) the organizer on Facebook to apply / claim your spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nSource: https://facebook.com/groups/970891068753301/permalink/1045561144619626/\nFee: $45 per table (additional table $15, chairs included)\nBooth: 6x6 ft\nTables: Included — chairs included; additional table $15",
   "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -467,7 +467,7 @@ window.EVENTS_REFRESH = [
   "location": "88 Alma St, Norwood, ON",
   "city": "Norwood",
   "region": "Kawarthas and Peterborough",
-  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nOrganizer: CM Pop-Up Events\nHow-to-apply: Comment on the source post or message the organizer on Facebook to book a spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nSource: https://facebook.com/groups/970891068753301/permalink/1045561144619626/\nFee: $45 per table (additional table $15, chairs included)\nTables: Included — chairs included; additional table $15",
+  "description": "Valentine's pop-up market in Norwood with local vendors, handmade crafts, sweet treats and gift ideas. Part of the CM Pop-Up Events Valentine's series (Peterborough Jan 9; Norwood Jan 16, 23 and 30).\nListing type: Vendor market\nTheme: Valentine's Day\nHours: 10:00 AM - 5:00 PM\nOrganizer: CM Pop-Up Events\nHow-to-apply: Message (DM) the organizer on Facebook to apply / claim your spot\nSource: https://facebook.com/groups/PTBOVendors/permalink/4579125739065279/\nSource: https://facebook.com/groups/970891068753301/permalink/1045561144619626/\nFee: $45 per table (additional table $15, chairs included)\nBooth: 6x6 ft\nTables: Included — chairs included; additional table $15",
   "fees": "$45 per table (additional table $15, chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
