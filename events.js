@@ -2119,6 +2119,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "The Next Big Thing — Youth Vendor Market",
+  "date": "2027-05-01",
+  "time": "10 a.m.–2 p.m.",
+  "location": "East Lambton Community Complex, 61 Centennial Ave, Watford, ON",
+  "city": "Watford",
+  "region": "London & Area",
+  "description": "Youth vendor market by A-Z Events for junior and young vendors ages 5-18. No vendor fees and kids keep 100% of their sales. Booths are free (bring your own table and chairs), 6 ft space, only two spots per category, siblings may share a booth. Application is completed by a parent/guardian.\nListing type: Vendor call\nTheme: Youth vendor market (ages 5-18)\nVendor types wanted: junior/young vendors ages 5-18\nOrganizer: A-Z Events\nFee: No vendor fee\nHow to apply: Apply here (parent/guardian): https://forms.gle/eJ4LvY1hyZZM3rvr7\nSource: https://facebook.com/groups/2196229761279929/permalink/2211521353084103/\nSource: https://facebook.com/groups/2196229761279929/permalink/2196233764612862/",
+  "fees": "No vendor fee",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Williamsford Spring Craft Market",
   "date": "2027-05-01",
   "time": "Time not listed",
