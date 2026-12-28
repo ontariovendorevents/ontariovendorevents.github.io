@@ -730,6 +730,9 @@
       text-align: left;
     }
     .directory-foot { color: var(--muted); font-size: .92rem; }
+    .directory-sort { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+    .directory-sort-btn { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font-weight: 700; cursor: pointer; }
+    .directory-sort-btn[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
     /* Scam Check (v49) */
     .scam-panel { padding: 4px clamp(14px, 2vw, 20px) clamp(14px, 2vw, 18px); }
     .scam-panel > p { color: var(--muted); max-width: 720px; }
@@ -1367,7 +1370,12 @@
     <section class="signup-band" id="band-directory" aria-label="Organizer directory" hidden>
       <button class="signup-toggle" id="directory-toggle" type="button" aria-expanded="false" aria-controls="directory-panel">Organizer directory</button>
       <div class="directory-panel" id="directory-panel" hidden>
-        <p>A card for every market organizer we list — their home area, website and socials where they've published them, and how many markets they have coming up, busiest first. Tap a card to see just that organizer's upcoming markets below. The app carries the same directory, from the same organizer list, so the two agree.</p>
+        <p>A card for every market organizer we list — their home area, website and socials where they've published them, and how many markets they have coming up. Tap a card to see just that organizer's upcoming markets below. The app carries the same directory, from the same organizer list, so the two agree.</p>
+        <div class="directory-sort" role="group" aria-label="Sort organizers">
+          <span class="field-label">Sort</span>
+          <button type="button" class="directory-sort-btn" data-directory-sort="alpha" aria-pressed="true">Alphabetical</button>
+          <button type="button" class="directory-sort-btn" data-directory-sort="events" aria-pressed="false">Most upcoming markets</button>
+        </div>
         <div class="directory-grid" id="directory-grid"></div>
         <p class="directory-foot">Run a market yourself? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">Submit your event</a> and say yes to the directory on the form — your card joins when your event is approved. Contact emails are never published unless the organizer says so.</p>
       </div>
@@ -1469,7 +1477,7 @@
       <details><summary>What are the Vendor, Shopper and Organizer views?</summary><p>Three ways to read the same calendar, switched at the top of the filters. Vendor view shows fees and how to apply; Shopper view hides the vendor details and leads with times, places and admission; Organizer view adds the listing tools for the people running the markets. The page remembers your pick on this device.</p></details>
       <details><summary>Can I review a market I attended?</summary><p>Yes — use “Rate a Market” in the menu at the top of this page. Vendors and shoppers get their own short form, right on the page. Scores are published as summaries only once a market has a few reviews, and names and emails never appear.</p></details>
       <details><summary>How often is it updated?</summary><p>The page refreshes from the calendar every morning, and new vendor calls are added most days as organizers post them.</p></details>
-      <details><summary>What is the organizer directory?</summary><p>A free card for every market organizer we list — their logo, home area, website and socials, and how many markets they have coming up — under “Organizer Directory” in the menu at the top of this page, in every view, and in the app too. Tap a card to see just that organizer's upcoming markets. Organizers join when they submit an event and say yes to being listed; contact emails are never published unless the organizer says so.</p></details>
+      <details><summary>What is the organizer directory?</summary><p>A free card for every market organizer we list — their logo, home area, website and socials, and how many markets they have coming up, sortable alphabetically or by most upcoming markets — under “Organizer Directory” in the menu at the top of this page, in every view, and in the app too. Tap a card to see just that organizer's upcoming markets. Organizers join when they submit an event and say yes to being listed; contact emails are never published unless the organizer says so.</p></details>
       <details><summary>What is Scam Check?</summary><p>Our verified list of fake market operations and impersonations, under “Scam Check” in the menu at the top of this page, in every view, and in the app too. Paste the email, form link, handle, or name you were contacted through before you pay a booth fee. Every entry is verified with evidence before listing; “not listed” never means legitimate, so a no-match result shows a check-before-you-pay list. Suspected fakes can be reported right in the band — reports are reviewed and nothing is published without verification. New to this? Read our guide: <a href="guides/how-to-spot-a-fake-vendor-market-ontario/">How to spot a fake vendor market in Ontario (before you pay)</a>.</p></details>
       <details><summary>I'm an organizer — how do I get my event listed?</summary><p>Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">event submission form</a> — it's free, and every submission is reviewed before it appears. The form's optional directory section also puts your card in the organizer directory.</p></details>
       <details><summary>Is there an app?</summary><p>Yes — Ontario Vendor Events is now on Google Play for Android: <a href="https://play.google.com/store/apps/details?id=com.ontariovendorevents.app" target="_blank" rel="noopener noreferrer">get the app</a>. It shows the same markets as this page, with saved markets and new-event alerts on your phone. On an iPhone? This page is the same calendar — everything the app shows lives right here, and the Ontario Vendor Events Facebook community has the day-to-day posts.</p></details>
@@ -1483,7 +1491,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 27, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v63 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 27, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v64 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1504,6 +1512,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v64 — Dec 27, 2026</h3><ul><li>Organizer Directory sort: alphabetical by default, or switch to "Most upcoming markets" — every card already shows its upcoming count. Listings also gained standardized logistics fields: when an organizer publishes booth size, tables included or bring-your-own, category caps, refund/transfer policy, accessibility, one-day options, power or setup times, they now show as tidy rows in the listing details (setting and accessibility in shopper view too). No line means the organizer hasn't stated it — nothing is guessed.</li></ul></section>
         <section class="changelog-entry"><h3>v63 — Dec 27, 2026</h3><ul><li>New: <a href="vendor-hub/">Vendor Hub</a> — one page tying it together for makers: find a market, Scam Check before you pay, Organizer Directory, Shelf Space, Booth Essentials, vendor groups and guides, plus how listings and venue badges work and how to reach us. Find it in the menu.</li></ul></section>
         <section class="changelog-entry"><h3>v62 — Dec 27, 2026</h3><ul><li>New: <a href="look-next/">Where should we look next?</a> — suggest Ontario towns, venues and markets for OVE to cover next, in a two-minute form (no account). Suggestions help decide where we scan for vendor calls and which venues we check; nothing is published with your name.</li></ul></section>
         <section class="changelog-entry"><h3>v61 — Dec 27, 2026</h3><ul><li>New: <a href="regions/">Markets by Region</a> — a page for each of the 16 regions on the calendar (Durham, Toronto, Ottawa, Hamilton, Niagara, London and more), listing that region's upcoming markets soonest first with dates, venues and vendor fees where published. Region pages read the same daily calendar data, so they never go stale. Find it in the menu.</li></ul></section>
@@ -1823,8 +1832,29 @@
         return match ? Number(match[1].replace(/,/g, '')) : null;
       }
 
+      function validLogisticsValue(label, value) {
+        var v = String(value || '').trim();
+        if (v.length < 3 || v.length > 160) return false;
+        if (/https?:\/\//i.test(v) || /[^\s]+@[^\s]+\.[^\s]+/.test(v)) return false;
+        var low = v.toLowerCase();
+        if (['tbd','unknown','n/a','na','none','see source','see below','see above'].indexOf(low) !== -1) return false;
+        if (low.indexOf('see ') === 0) return false;
+        var head = v.split(/\s+[\u2014\u2013-]\s+/)[0].trim();
+        if (label === 'Setting') return /^(indoor|outdoor|indoor\s*\/\s*outdoor|indoor and outdoor)$/i.test(head);
+        if (label === 'Booth') return /^\d+(\.\d+)?\s*(x|\u00d7)\s*\d+(\.\d+)?\s*ft\b/i.test(v) ||
+          /^\d+\s*ft table space\b/i.test(v) || /^(shelf|half table|full table)\b/i.test(head);
+        if (label === 'Tables') return /^(included|provided|bring your own|byo|not included|available)\b/i.test(head);
+        if (label === 'Category caps') return /^\d+ per category\b/i.test(head) || /^(capped|no duplicates)\b/i.test(head);
+        if (label === 'Refund/transfer') return /refund|transfer/i.test(head);
+        if (label === 'Accessibility') return /accessib|wheelchair|step-free|barrier-free|guide dog|elevator|stairs/i.test(v);
+        if (label === 'One-day option') return /^(yes|no)\b/i.test(head);
+        if (label === 'Power') return /^(available|not available|included|limited|extra|no power)\b/i.test(head);
+        if (label === 'Setup') return /\d{1,2}(:\d{2})?\s*(AM|PM)/i.test(v) || /^from\b/i.test(v);
+        return false;
+      }
+
       function parseLabeledDescription(description) {
-        var details = { description: [], theme: '', vendorTypes: [], tags: [], feeLabel: '', feeValue: null, apply: '', source: '', hours: '', venueConfirmed: '', venueDeclined: '' };
+        var details = { description: [], theme: '', vendorTypes: [], tags: [], feeLabel: '', feeValue: null, apply: '', source: '', hours: '', venueConfirmed: '', venueDeclined: '', logistics: {} };
         var raw = String(description || '');
         raw
           .replace(/\s+(?=(?:Admission|Attractions|Vendors expected|Attendee info sources?):)/gi, '\n')
@@ -1883,6 +1913,17 @@
             if (!details.hours && match[1].trim()) details.hours = match[1].trim();
             return;
           }
+          match = trimmed.match(/^(Setting|Booth|Tables|Category caps|Refund\/transfer|Accessibility|One-day option|Power|Setup):\s*(.+)$/i);
+          if (match) {
+            var logLabel = match[1].toLowerCase().replace(/\b\w/g, function (c) { return c.toUpperCase(); })
+              .replace('Refund/Transfer', 'Refund/transfer').replace('One-Day Option', 'One-day option')
+              .replace('Category Caps', 'Category caps');
+            var logValue = match[2].trim();
+            if (!details.logistics[logLabel] && validLogisticsValue(logLabel, logValue)) {
+              details.logistics[logLabel] = logValue;
+            }
+            return;
+          }
           if (trimmed) details.description.push(trimmed);
         });
         if (!details.apply) {
@@ -1905,7 +1946,7 @@
           var match = lines[i].trim().match(/^Admission:\s*(.+)$/i);
           if (match) {
             var text = match[1].trim()
-              .replace(/\s+(?:Organizer|Theme|Tags|Source|Hours|Listing type|Vendor types wanted):.*$/i, '')
+              .replace(/\s+(?:Organizer|Theme|Tags|Source|Hours|Listing type|Vendor types wanted|Setting|Booth|Tables|Category caps|Refund\/transfer|Accessibility|One-day option|Power|Setup):.*$/i, '')
               .trim();
             if (text) return text;
           }
@@ -1973,6 +2014,8 @@
           if (parsed.theme) shopperRows.push({ label: 'Theme', value: formatInline(parsed.theme, 'Theme') });
           if (parsed.venueConfirmed) shopperRows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
           if (parsed.venueDeclined) shopperRows.push({ label: 'Venue declined to confirm', value: escapeHTML(venueDeclinedExplainer(parsed)) });
+          if (parsed.logistics['Setting']) shopperRows.push({ label: 'Setting', value: escapeHTML(parsed.logistics['Setting']) });
+          if (parsed.logistics['Accessibility']) shopperRows.push({ label: 'Accessibility', value: escapeHTML(parsed.logistics['Accessibility']) });
           var shopperHTML = '<dl class="detail-list">' + shopperRows.map(function (row) {
             return '<div class="detail-row"><dt>' + escapeHTML(row.label) + '</dt><dd>' + row.value + '</dd></div>';
           }).join('') + '</dl>';
@@ -2007,6 +2050,9 @@
         ];
         if (parsed.venueConfirmed) rows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
         if (parsed.venueDeclined) rows.push({ label: 'Venue declined to confirm', value: escapeHTML(venueDeclinedExplainer(parsed)) });
+        ['Setting','Booth','Tables','Category caps','Refund/transfer','Accessibility','One-day option','Power','Setup'].forEach(function (label) {
+          if (parsed.logistics[label]) rows.push({ label: label, value: escapeHTML(parsed.logistics[label]) });
+        });
         var html = '<dl class="detail-list">' + rows.map(function (row) {
           return '<div class="detail-row"><dt>' + escapeHTML(row.label) + '</dt><dd>' + row.value + '</dd></div>';
         }).join('') + '</dl>';
@@ -2366,13 +2412,22 @@
           return eventEndDate(event) >= orgToday && orgBelongsTo(event, identity);
         }).length;
         return { entry: entry, identity: identity, count: count };
-      }).sort(function (a, b) {
-        return b.count - a.count || a.entry.name.localeCompare(b.entry.name);
       });
+      var directorySort = 'alpha';
+      function sortDirectoryCards() {
+        directoryCards.sort(function (a, b) {
+          if (directorySort === 'events') {
+            return b.count - a.count || a.entry.name.localeCompare(b.entry.name);
+          }
+          return a.entry.name.localeCompare(b.entry.name);
+        });
+      }
       var directoryToggle = document.getElementById('directory-toggle');
       directoryToggle.textContent =
         'Organizer directory (' + directoryCards.length + ' organizers)';
-      document.getElementById('directory-grid').innerHTML =
+      function renderDirectory() {
+        sortDirectoryCards();
+        document.getElementById('directory-grid').innerHTML =
         directoryCards.map(function (card, index) {
           var entry = card.entry;
           var logo = entry.icon
@@ -2402,6 +2457,17 @@
               : '') +
             '</div></div>';
         }).join('');
+      }
+      renderDirectory();
+      document.querySelectorAll('[data-directory-sort]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          directorySort = btn.getAttribute('data-directory-sort');
+          document.querySelectorAll('[data-directory-sort]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          renderDirectory();
+        });
+      });
       directoryToggle.addEventListener('click', function () {
         var panel = document.getElementById('directory-panel');
         var willOpen = panel.hidden;
