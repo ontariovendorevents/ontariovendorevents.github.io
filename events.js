@@ -1729,6 +1729,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Perth East Recreation Spring Market",
+  "date": "2027-03-20",
+  "time": "11 a.m.–3 p.m.",
+  "location": "Perth East Recreation Complex, 40 Temperance Street, Milverton, ON",
+  "city": "Milverton",
+  "region": "Rest of Ontario",
+  "description": "Spring market hosted by Perth East Recreation & Community Services at Perth East Recreation Complex in Milverton, calling local makers, creators and small businesses. Vendor applications open until January 17, 2027.\nListing type: Vendor call\nTheme: Spring market\nVendor types wanted: Local makers, creators and small businesses\nFee: $50 per 8-foot table\nOrganizer: Perth East Recreation & Community Services\nHow to apply: https://forms.cloud.microsoft/r/ECWEYsNJRC (application deadline January 17, 2027)\nSource: https://www.facebook.com/PerthEastRecreation/posts/pfbid02NsVZgS6CUGmdRHTGn29b4ypNemvt98dBoQS2bvbX9Co1TDM9VRCPjBKvFPbt9Te2l",
+  "fees": "$50 per 8-foot table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Shop & Hop Easter Market",
   "date": "2027-03-20",
   "time": "10 a.m.–4 p.m.",
