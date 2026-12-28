@@ -60,18 +60,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Tomodachi Winter Market",
-  "date": "2026-12-26",
-  "endDate": "2026-12-27",
-  "time": "10 a.m.–4 p.m.",
-  "location": "265 Queen Street West, 2nd Floor, Toronto, ON",
-  "city": "Toronto",
-  "region": "Toronto",
-  "description": "Winter market on Queen Street West in Toronto, beside 222 Queen in a high foot-traffic location, with local vendors, live music and tattoos. Last-minute vendor spots were open when the organizer posted on December 10; the organizer also said more dates are likely in January (not yet confirmed).\nListing type: Vendor market\nHours: 10:00 AM - 4:00 PM (placeholder - the organizer has not published hours yet)\nHow-to-apply: Contact the organizer, Jorgen Wong, through the Vendor Call ONTARIO Facebook group post\nSource: https://facebook.com/groups/524928052267953/permalink/1637875410973206/",
-  "fees": "",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Imagine Cinemas Vendor Market",
   "date": "2026-12-29",
   "time": "5 p.m.–10 p.m.",
@@ -201,7 +189,7 @@ window.EVENTS_REFRESH = [
   "location": "Carleton Place Arena, 75 Neelin St, Carleton Place, ON",
   "city": "Carleton Place",
   "region": "Rest of Ontario",
-  "description": "Valentine vendor market at Carleton Place Arena, hosted by Veronda Brydges of Veronda's Valley Vendors. Vendor spaces were still available when posted Dec 24, 2026. Vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Valentine vendor market\nVendor types wanted: Vendors (spaces still available)\nOrganizer: Veronda's Valley Vendors\nHow to apply: See the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2312568529297273/",
+  "description": "Valentine vendor market at Carleton Place Arena, hosted by the organizer of Veronda's Valley Vendors. Vendor spaces were still available when posted Dec 24, 2026. Vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Valentine vendor market\nVendor types wanted: Vendors (spaces still available)\nOrganizer: Veronda's Valley Vendors\nHow to apply: See the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2312568529297273/",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2623,7 +2611,7 @@ window.EVENTS_REFRESH = [
   "location": "Burford Fairgrounds, 6 Park Ave, Burford, ON",
   "city": "Burford",
   "region": "Rest of Ontario",
-  "description": "Wienerfest Home County Festival returns to the Burford Fairgrounds June 26-27, 2027, 9:30 AM-4:00 PM both days. A dog-friendly festival with wiener dog races and contests, a free lure course to try, and 50+ vendors to shop. Vendor spaces are 10x10 outside ($55) or inside ($60); application deadline June 1, 2027.\nListing type: Vendor market\nTheme: Dachshund festival; pet festival\nVendor types wanted: pet treats and food, pet accessories, handmade crafts, clothing, direct sales, face painting\nOrganizer: Wienerfest\nFee: $55 outside / $60 inside\nExpected attendance (organizer-submitted): 3,000\nHow to apply: Email info@wienerfest.ca to apply, or see www.wienerfest.ca\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
+  "description": "Wienerfest Home County Festival returns to the Burford Fairgrounds June 26-27, 2027, 9:30 AM-4:00 PM both days. A dog-friendly festival with wiener dog races and contests, a free lure course to try, and 50+ vendors to shop. Vendor spaces are 10x10 outside ($55) or inside ($60); application deadline June 1, 2027.\nListing type: Vendor market\nTheme: Dachshund festival; pet festival\nVendor types wanted: pet treats and food, pet accessories, handmade crafts, clothing, direct sales, face painting\nOrganizer: Wienerfest\nFee: $55 outside / $60 inside\nExpected attendance (organizer-submitted): 3,000\nHow to apply: Email to apply, or see www.wienerfest.ca\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
   "fees": "$55 outside / $60 inside",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
