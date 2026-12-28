@@ -195,6 +195,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Be My Valentine Vendor Market",
+  "date": "2027-01-16",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Carleton Place Arena, 75 Neelin St, Carleton Place, ON",
+  "city": "Carleton Place",
+  "region": "Rest of Ontario",
+  "description": "Valentine vendor market at Carleton Place Arena, hosted by Veronda Brydges of Veronda's Valley Vendors. Vendor spaces were still available when posted Dec 24, 2026. Vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Valentine vendor market\nVendor types wanted: Vendors (spaces still available)\nOrganizer: Veronda's Valley Vendors\nHow to apply: See the source post\nSource: https://facebook.com/groups/377595892794556/permalink/2312568529297273/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "CM Valentine's Pop-Up Market Event (Norwood)",
   "date": "2027-01-16",
   "time": "10 a.m.–5 p.m.",
