@@ -608,6 +608,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-02-06",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket, with February dates Feb 6, 20 and 27. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1655277162566364/\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
+  "fees": "$50 per day",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Collingwood Winter Market",
   "date": "2027-02-06",
   "time": "9 a.m.–1 p.m.",
@@ -951,6 +962,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-02-20",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket, with February dates Feb 6, 20 and 27. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1655277162566364/\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
+  "fees": "$50 per day",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Collingwood Winter Market",
   "date": "2027-02-20",
   "time": "9 a.m.–1 p.m.",
@@ -1107,6 +1129,17 @@ window.EVENTS_REFRESH = [
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Carnival of Curiosities Market",
+  "date": "2027-02-27",
+  "time": "11 a.m.–4 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents a weekly Saturday market, The Weekly Weird Show, at The Spot in Newmarket, with February dates Feb 6, 20 and 27. Vendor setup begins at 9 AM. The organizer is building a community of local artists, makers, small businesses and unique vendors.\nListing type: Vendor call\nHours: 11:00 AM - 4:00 PM\nTheme: The Weekly Weird Show\nVendor types wanted: Local artists, makers, small businesses and unique vendors\nHow-to-apply: Message the organizer (Britney Layne, The Carnival of Curiosities) or email to book a date - contact details are in the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1655277162566364/\nSource: https://facebook.com/groups/thepopupmarket/permalink/2250686755480233/\nFee: $50 per day",
+  "fees": "$50 per day",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2553,7 +2586,6 @@ window.EVENTS_REFRESH = [
  {
   "title": "Wienerfest Home County Festival 2027",
   "date": "2027-06-26",
-  "endDate": "2027-06-27",
   "time": "9:30 a.m.–4 p.m.",
   "location": "Burford Fairgrounds, 6 Park Ave, Burford, ON",
   "city": "Burford",
@@ -2571,6 +2603,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nHours: 10:00 AM - 3:00 PM\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Wienerfest Home County Festival 2027",
+  "date": "2027-06-27",
+  "time": "9:30 a.m.–4 p.m.",
+  "location": "Burford Fairgrounds, 6 Park Ave, Burford, ON",
+  "city": "Burford",
+  "region": "Rest of Ontario",
+  "description": "Wienerfest Home County Festival returns to the Burford Fairgrounds June 26-27, 2027, 9:30 AM-4:00 PM both days. A dog-friendly festival with wiener dog races and contests, a free lure course to try, and 50+ vendors to shop. Vendor spaces are 10x10 outside ($55) or inside ($60); application deadline June 1, 2027.\nListing type: Vendor market\nTheme: Dachshund festival; pet festival\nVendor types wanted: pet treats and food, pet accessories, handmade crafts, clothing, direct sales, face painting\nOrganizer: Wienerfest\nFee: $55 outside / $60 inside\nExpected attendance (organizer-submitted): 3,000\nHow to apply: Email info@wienerfest.ca to apply, or see www.wienerfest.ca\nSource: https://facebook.com/groups/524928052267953/permalink/1626616645432416/",
+  "fees": "$55 outside / $60 inside",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
