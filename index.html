@@ -1525,7 +1525,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 28, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v72 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 28, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v73 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1546,6 +1546,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v73 — Dec 28, 2026</h3><ul><li>True-cost fee notes: when a listing’s application runs through a known platform (ShowUp, Eventeny, VendorsMap, Square, Jotform, Google Forms or Microsoft Forms), the details now say what that platform adds at checkout — or that it takes no payment itself — from pricing checked Dec 28, 2026. Unknown platform, no note: nothing is guessed, and the total to confirm is always the checkout total.</li></ul></section>
         <section class="changelog-entry"><h3>v72 — Dec 28, 2026</h3><ul><li><a href="shelf-space/">Shelf Space for Makers</a> adds a 38th shop: The Loft at Lotus in Thorndale, opened Oct 30, 2026 and recruiting makers for 2027 — rent and commission not published, ask the shop.</li></ul></section>
         <section class="changelog-entry"><h3>v71 — Dec 28, 2026</h3><ul><li><a href="shelf-space/">Shelf Space for Makers</a> adds a 37th shop: The Merchants of Stratford (10 Downie St), opening May 1, 2027 — clearly marked pre-opening, with published rent tiers and commission.</li></ul></section>
         <section class="changelog-entry"><h3>v70 — Dec 28, 2026</h3><ul><li>Shorter menu: Scam Check and Submit an Event are pinned at the top, and everything else sits in four groups — Find markets, Grow your booth, Trust &amp; community, and More. Tap a group to open it; the app menu matches.</li></ul></section>
@@ -1619,6 +1620,7 @@
 
   <script src="events.js?v=ea4be4a03c"></script>
   <script src="organizer-icons.js?v=54"></script>
+  <script src="platform-fees.js?v=73"></script>
   <script>
     (function () {
       var EVENTS = window.EVENTS_REFRESH || [];
@@ -2090,6 +2092,8 @@
           { label: 'How to apply', value: parsed.apply ? formatInline(parsed.apply, 'How to apply') : 'see the source post' },
           { label: 'Source', value: sourceHTML }
         ];
+        var platformFeeNote = window.OVE_PLATFORM_FEES ? window.OVE_PLATFORM_FEES.noteForApplyText(parsed.apply) : '';
+        if (platformFeeNote) rows.splice(3, 0, { label: 'True cost', value: escapeHTML(platformFeeNote) });
         if (parsed.venueConfirmed) rows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
         if (parsed.venueDeclined) rows.push({ label: 'Venue declined to confirm', value: escapeHTML(venueDeclinedExplainer(parsed)) });
         ['Setting','Booth','Tables','Category caps','Refund/transfer','Accessibility','One-day option','Power','Setup'].forEach(function (label) {
