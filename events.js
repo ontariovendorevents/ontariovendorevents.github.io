@@ -2694,6 +2694,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Summer Market @ Ruston",
+  "date": "2027-07-10",
+  "time": "10 a.m.–2 p.m.",
+  "location": "Ruston Family Campground, 9787 Lakeshore Rd, Grand Bend, ON",
+  "city": "Grand Bend",
+  "region": "Rest of Ontario",
+  "description": "Pop-up summer market at Ruston Family Campground in Grand Bend, open to the public and set up along Highway 21. Shop local and support local businesses.\nListing type: Vendor call\nTheme: Summer market\nFee: $40 (10x10 space)\nSetting: Outdoor\nBooth: 10x10 ft — grass space, tent weights required\nPower: Not available\nOrganizer: A-Z Events\nHow to apply: https://forms.gle/4ikZGRaSuQpHBGXEA (application deadline July 9, 2027)\nSource: https://www.facebook.com/share/1QZH1JgMwr/",
+  "fees": "$40 (10x10 space)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Goderich Kinette Club Festival of Arts & Crafts",
   "date": "2027-07-11",
   "time": "Time not listed",
