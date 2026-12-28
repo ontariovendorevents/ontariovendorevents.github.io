@@ -83,5 +83,9 @@ window.ORGANIZER_ICONS = [
   { match: 'vendor to vendor markets', name: 'Vendor to Vendor Markets', area: 'Ingersoll',
     website: 'https://iron-maiden-weldworks.square.site/vendor-applications',
     facebook: 'https://www.facebook.com/people/Vendor-to-Vendor-Markets/61597714794735/',
-    icon: 'icons/vendor-to-vendor-markets.png', cardIcon: true }
+    icon: 'icons/vendor-to-vendor-markets.png', cardIcon: true },
+  { match: 'willow & wildflower', name: 'Willow & Wildflower Events', area: 'Whitby',
+    facebook: 'https://www.facebook.com/profile.php?id=61593940340848',
+    instagram: 'https://www.instagram.com/willowandwildflowerevents/',
+    icon: 'icons/willow-and-wildflower.png', cardIcon: true }
 ];
