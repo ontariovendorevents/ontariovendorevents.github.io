@@ -2208,12 +2208,12 @@ window.EVENTS_REFRESH = [
  {
   "title": "Williamsford Spring Craft Market",
   "date": "2027-05-01",
-  "time": "Time not listed",
-  "location": "Williamsford Community Centre, Williamsford, ON",
+  "time": "10 a.m.–2 p.m.",
+  "location": "Williamsford Community Centre, 112 Salter Street, Williamsford, ON",
   "city": "Williamsford",
   "region": "Rest of Ontario",
-  "description": "Williamsford Spring Craft Market at the Williamsford Community Centre — vendor applications are open.\nListing type: Vendor call\nTheme: Spring\nHours: Not published\nHow-to-apply: Applications are open — see the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1610409473719800/",
-  "fees": "",
+  "description": "Williamsford Spring Craft & Artisan Market — vendor applications are open for a juried, category-selective market. Community raffle with donated vendor prizes supports the Grey Bruce Animal Shelter.\nOrganizer: Williamsford Craft Market\nListing type: Vendor call\nTheme: Spring\nHours: 10:00 AM - 2:00 PM\nApplication deadline: December 31, 2026; applicants contacted in January 2027\nFee: $30 + 1 prize donation (6 ft centre table; 8 ft price not published — confirm with organizer)\nTables: Included (limited 6 ft centre-aisle table and 2 chairs; no-donation option not available for this option)\n8 ft table price was not published in the application form checked Dec 28, 2026 — confirm with the organizer before paying.\nHow to apply: https://forms.gle/uGikZgPrMYY9WpPR9\nContact: williamsfordcraftmarket@gmail.com\nSource: https://facebook.com/groups/524928052267953/permalink/1610409473719800/\nSource: https://www.facebook.com/williamsfordcraftmarket/posts/pfbid02SnysYUKYytQxBPT1nqvXa4Zkoi8q2NAVQd9yXUNgh2RMTgScNLEVqE1eXY52K9kFl",
+  "fees": "$30 + 1 prize donation (6 ft centre table; 8 ft price not published — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
