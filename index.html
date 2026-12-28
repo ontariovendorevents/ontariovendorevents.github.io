@@ -136,6 +136,19 @@
     .site-menu{display:grid;gap:8px;margin:0 0 22px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)}
     .site-menu a,.site-menu button{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--ink);font-weight:700;text-decoration:none;text-align:left;cursor:pointer}
     .site-menu a:hover,.site-menu button:hover{border-color:var(--brand);color:var(--brand)}
+    /* v70 grouped menu (Paul Dec 28, 2026): pinned quick actions + accordion groups */
+    .site-menu .menu-pin-scam{border-color:#b45309;background:#fef3c7;color:#92400e}
+    .site-menu .menu-pin-submit{border-color:var(--brand);background:var(--brand);color:#fff}
+    .site-menu .menu-pin-submit:hover{color:#fff;filter:brightness(1.08)}
+    @media (prefers-color-scheme: dark){.site-menu .menu-pin-scam{background:#3a2a10;color:#fcd34d;border-color:#b45309}.site-menu .menu-pin-submit{background:#165a37;color:#fff}}
+    .menu-group{display:grid;gap:8px}
+    .site-menu .menu-group-head{min-height:52px;background:var(--surface-2);font-size:1.02rem}
+    .menu-count{display:inline-flex;align-items:center;gap:8px}
+    .menu-count .pill{border:1px solid var(--line);border-radius:999px;padding:0 9px;font-size:.82rem;background:var(--surface);color:var(--muted)}
+    .menu-chev{transition:transform .18s ease}
+    .menu-group-head[aria-expanded="true"] .menu-chev{transform:rotate(180deg)}
+    .menu-group-items{display:grid;gap:8px;padding-left:14px}
+    @media (prefers-reduced-motion: reduce){.menu-chev{transition:none}}
     .intro{grid-template-columns:minmax(0,1fr);padding-bottom:20px}
     .intro-actions,.app-banner{display:none !important}
     .page{padding-top:22px}
@@ -1238,21 +1251,41 @@
       <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">&#9776;</button>
     </header>
     <nav class="site-menu" id="site-menu" aria-label="Site menu" hidden>
-      <a href="vendor-hub/">Vendor Hub <span aria-hidden="true">&rsaquo;</span></a>
-      <button type="button" data-open-band="directory">Organizer Directory <span aria-hidden="true">&rsaquo;</span></button>
-      <button type="button" data-open-band="scam">Scam Check — verify before you pay <span aria-hidden="true">&rsaquo;</span></button>
-      <a href="shelf-space/">Shelf Space for Makers (36 shops) <span aria-hidden="true">&rsaquo;</span></a>
-      <a href="vendor-groups/">Vendor Groups (54 Facebook groups) <span aria-hidden="true">&rsaquo;</span></a>
-      <a href="booth-essentials/">Booth Essentials <span aria-hidden="true">&rsaquo;</span></a>
-      <a href="regions/">Markets by Region <span aria-hidden="true">&rsaquo;</span></a>
-      <a href="look-next/">Where Should We Look Next? <span aria-hidden="true">&rsaquo;</span></a>
-      <a href="guides/">Vendor Guides <span aria-hidden="true">&rsaquo;</span></a>
-      <a href="creator-collabs/">Creator Collabs <span aria-hidden="true">&rsaquo;</span></a>
-      <button type="button" data-open-band="review">Rate a Market <span aria-hidden="true">&rsaquo;</span></button>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">Submit an Event <span aria-hidden="true">&nearr;</span></a>
-      <a href="https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com" target="_blank" rel="noopener noreferrer">Open Full Calendar <span aria-hidden="true">&nearr;</span></a>
-      <a href="https://play.google.com/store/apps/details?id=com.ontariovendorevents.app" target="_blank" rel="noopener noreferrer">Get the Android App <span aria-hidden="true">&nearr;</span></a>
-      <a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer">Support on Ko-fi <span aria-hidden="true">&nearr;</span></a>
+      <button type="button" class="menu-pin-scam" data-open-band="scam">Scam Check — verify before you pay <span aria-hidden="true">&rsaquo;</span></button>
+      <a class="menu-pin-submit" href="https://docs.google.com/forms/d/e/1FAIpQLSfi4jFs74WjrxqpPmFfuGv8PPKfEK3W8HMbOb4BrLlKFjr3gQ/viewform" target="_blank" rel="noopener noreferrer">Submit an Event <span aria-hidden="true">&nearr;</span></a>
+      <div class="menu-group">
+        <button type="button" class="menu-group-head" aria-expanded="false" aria-controls="menu-group-find">Find markets <span class="menu-count"><span class="pill">3</span><span class="menu-chev" aria-hidden="true">&#9662;</span></span></button>
+        <div class="menu-group-items" id="menu-group-find" hidden>
+          <a href="regions/">Markets by Region <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="look-next/">Where Should We Look Next? <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com" target="_blank" rel="noopener noreferrer">Open Full Calendar <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button type="button" class="menu-group-head" aria-expanded="false" aria-controls="menu-group-grow">Grow your booth <span class="menu-count"><span class="pill">6</span><span class="menu-chev" aria-hidden="true">&#9662;</span></span></button>
+        <div class="menu-group-items" id="menu-group-grow" hidden>
+          <a href="vendor-hub/">Vendor Hub <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="shelf-space/">Shelf Space for Makers (36 shops) <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="vendor-groups/">Vendor Groups (54 Facebook groups) <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="booth-essentials/">Booth Essentials <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="guides/">Vendor Guides <span aria-hidden="true">&rsaquo;</span></a>
+          <a href="creator-collabs/">Creator Collabs <span aria-hidden="true">&rsaquo;</span></a>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button type="button" class="menu-group-head" aria-expanded="false" aria-controls="menu-group-trust">Trust &amp; community <span class="menu-count"><span class="pill">2</span><span class="menu-chev" aria-hidden="true">&#9662;</span></span></button>
+        <div class="menu-group-items" id="menu-group-trust" hidden>
+          <button type="button" data-open-band="directory">Organizer Directory <span aria-hidden="true">&rsaquo;</span></button>
+          <button type="button" data-open-band="review">Rate a Market <span aria-hidden="true">&rsaquo;</span></button>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button type="button" class="menu-group-head" aria-expanded="false" aria-controls="menu-group-more">More <span class="menu-count"><span class="pill">2</span><span class="menu-chev" aria-hidden="true">&#9662;</span></span></button>
+        <div class="menu-group-items" id="menu-group-more" hidden>
+          <a href="https://play.google.com/store/apps/details?id=com.ontariovendorevents.app" target="_blank" rel="noopener noreferrer">Get the Android App <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer">Support on Ko-fi <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </div>
     </nav>
     <section class="intro" aria-labelledby="page-title">
       <div>
@@ -1492,7 +1525,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 28, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v69 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 28, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v70 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
       <nav class="socials" aria-label="Ontario Vendor Events on social media">
@@ -1513,6 +1546,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v70 — Dec 28, 2026</h3><ul><li>Shorter menu: Scam Check and Submit an Event are pinned at the top, and everything else sits in four groups — Find markets, Grow your booth, Trust &amp; community, and More. Tap a group to open it; the app menu matches.</li></ul></section>
         <section class="changelog-entry"><h3>v69 — Dec 28, 2026</h3><ul><li>Privacy policy now lives on this site at /privacy/, updated to disclose Amazon Associates affiliate links and the anonymous Scam Check &ldquo;Did this help?&rdquo; count. No accounts, no personal data — unchanged.</li></ul></section>
         <section class="changelog-entry"><h3>v68 — Dec 28, 2026</h3><ul><li>Menu tidy-up: the site menu and the app menu now list the same sections in the same order — Vendor Hub first, then Organizer Directory, Scam Check, Shelf Space, Vendor Groups, Booth Essentials, Markets by Region, Where Should We Look Next?, Vendor Guides, Creator Collabs, Rate a Market and Submit an Event.</li></ul></section>
         <section class="changelog-entry"><h3>v67 — Dec 28, 2026</h3><ul><li>Listing details fix: when an organizer says tables are rentable, that now shows in the listing&rsquo;s vendor-logistics rows, matching the app. Tables included, bring-your-own and not-included listings are unchanged.</li></ul></section>
@@ -2866,7 +2900,13 @@
       // v55 hamburger menu + collapsed filters
       document.body.classList.add('filters-collapsed');
       var menuBtn=document.getElementById('menu-btn'), siteMenu=document.getElementById('site-menu');
-      if(menuBtn&&siteMenu){menuBtn.addEventListener('click',function(){var open=siteMenu.hidden;siteMenu.hidden=!open;menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');});}
+      // v70 grouped menu: accordion, one group open at a time,
+      // all collapsed whenever the menu (re)opens — no memory.
+      var menuGroupHeads=siteMenu?Array.prototype.slice.call(siteMenu.querySelectorAll('.menu-group-head')):[];
+      function collapseMenuGroups(){menuGroupHeads.forEach(function(h){h.setAttribute('aria-expanded','false');var panel=document.getElementById(h.getAttribute('aria-controls'));if(panel)panel.hidden=true;});}
+      menuGroupHeads.forEach(function(head){head.addEventListener('click',function(){var panel=document.getElementById(head.getAttribute('aria-controls'));var wasOpen=head.getAttribute('aria-expanded')==='true';collapseMenuGroups();if(!wasOpen&&panel){panel.hidden=false;head.setAttribute('aria-expanded','true');}});});
+      if(menuBtn&&siteMenu){menuBtn.addEventListener('click',function(){var open=siteMenu.hidden;siteMenu.hidden=!open;menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');if(open)collapseMenuGroups();});}
+      if(siteMenu){siteMenu.addEventListener('keydown',function(e){if(e.key==='Escape'){siteMenu.hidden=true;if(menuBtn){menuBtn.setAttribute('aria-expanded','false');menuBtn.setAttribute('aria-label','Open menu');menuBtn.focus();}}});}
       // v56: menu bands never stick to the homepage. Only one band
       // shows at a time, and tapping its header to close the panel
       // hides the whole band again (Paul Dec 21, 2026 screenshot).
