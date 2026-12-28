@@ -717,6 +717,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Winter Wonderland Market (Atom Econ)",
+  "date": "2027-02-06",
+  "time": "8 a.m.–1:30 p.m.",
+  "location": "CLE Heritage Building, 425 Northern Ave, Thunder Bay, ON",
+  "city": "Thunder Bay",
+  "region": "Rest of Ontario",
+  "description": "Atom Econ presents Winter Wonderland, a vendor market in Thunder Bay. Free admission. Venue and hours as published for this date.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
+  "fees": "$50 per table + tax",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Pokemon and other TCG Market",
   "date": "2027-02-07",
   "time": "11 a.m.–5 p.m.",
@@ -880,6 +891,17 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "The Toronto Dark Arts Market's Valentine's edition — a market for dark, creepy and spooky work of all mediums at Ground Control on Queen Street West. Bonus consideration for work with a Valentine's, love or romance theme. Fully accessible venue with wifi and an ATM on site.\nListing type: Vendor call\nHours: Saturday 11:00 AM - 5:00 PM\nAdmission: Free\nTheme: My Bloody Valentine — dark Valentine's\nVendor types wanted: Artists, artisans and authors of dark, creepy, spooky work — oddities and taxidermy, jewellery and accessories, clothing, decor, literature, art\nHow-to-apply: Apply ONLY through the organizer's website, www.torontodarkartsmarket.com — the organizer never uses Jotform, Google Docs, Gmail or DMs to engage with vendors. Application deadline: Tuesday, December 8, 2026, 1:00 PM; all applicants notified by December 10, 2026\nOrganizer: Toronto Dark Arts Market\nSource: https://facebook.com/groups/524928052267953/permalink/1621462999281114/\nFee: $40 - $200 depending on size\nAccessibility: Fully accessible venue",
   "fees": "$40 - $200 depending on size",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Valentine Market (Atom Econ)",
+  "date": "2027-02-13",
+  "time": "8 a.m.–1:30 p.m.",
+  "location": "CLE Heritage Building, 425 Northern Ave, Thunder Bay, ON",
+  "city": "Thunder Bay",
+  "region": "Rest of Ontario",
+  "description": "Atom Econ presents Valentine, a vendor market in Thunder Bay. Free admission. Venue and hours carried from the organizer's Feb 6 listing for this series — confirm with the organizer before paying.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
+  "fees": "$50 per table + tax",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1390,6 +1412,17 @@ window.EVENTS_REFRESH = [
   "region": "London & Area",
   "description": "London ButterTart Festival & Winter Market presented by ALL Canadian Events at Westmount Shopping Centre (old Sears store).\nListing type: Vendor call\nOrganizer: ALL Canadian Events\nTheme: Buttertart festival / winter market\nVendor types wanted: Butter tart bakers, food vendors, artisans\nHours: 11:00 AM - 4:00 PM\nFee: $185 table\nHow to apply: https://allcanadianevents.com/applications/\nApply: https://allcanadianevents.com/applications/\nSource: https://allcanadianevents.com/applications/",
   "fees": "$185 table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "March Into Spring Market (Atom Econ)",
+  "date": "2027-03-06",
+  "time": "8 a.m.–1:30 p.m.",
+  "location": "CLE Heritage Building, 425 Northern Ave, Thunder Bay, ON",
+  "city": "Thunder Bay",
+  "region": "Rest of Ontario",
+  "description": "Atom Econ presents March Into Spring, a vendor market in Thunder Bay. Free admission. Venue and hours carried from the organizer's Feb 6 listing for this series — confirm with the organizer before paying.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
+  "fees": "$50 per table + tax",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2428,6 +2461,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "For Paws Market (Atom Econ)",
+  "date": "2027-05-29",
+  "time": "8 a.m.–1:30 p.m.",
+  "location": "CLE Heritage Building, 425 Northern Ave, Thunder Bay, ON",
+  "city": "Thunder Bay",
+  "region": "Rest of Ontario",
+  "description": "Atom Econ presents For Paws, a vendor market in Thunder Bay. Free admission. Venue and hours carried from the organizer's Feb 6 listing for this series — confirm with the organizer before paying.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
+  "fees": "$50 per table + tax",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Picks and Giggles Handmade in the Spring Market",
   "date": "2027-05-29",
   "time": "11 a.m.–3:30 p.m.",
@@ -2583,6 +2627,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Shop Into Summer Market (Atom Econ)",
+  "date": "2027-06-26",
+  "time": "8 a.m.–1:30 p.m.",
+  "location": "CLE Heritage Building, 425 Northern Ave, Thunder Bay, ON",
+  "city": "Thunder Bay",
+  "region": "Rest of Ontario",
+  "description": "Atom Econ presents Shop Into Summer, a vendor market in Thunder Bay. Free admission. Venue and hours carried from the organizer's Feb 6 listing for this series — confirm with the organizer before paying.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
+  "fees": "$50 per table + tax",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Weekend Market at Watson Farms",
   "date": "2027-06-26",
   "time": "10 a.m.–4 p.m.",
@@ -2680,6 +2735,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Christmas In July Market (Atom Econ)",
+  "date": "2027-07-10",
+  "time": "8 a.m.–1:30 p.m.",
+  "location": "CLE Heritage Building, 425 Northern Ave, Thunder Bay, ON",
+  "city": "Thunder Bay",
+  "region": "Rest of Ontario",
+  "description": "Atom Econ presents Christmas In July, a vendor market in Thunder Bay. Free admission. Venue and hours carried from the organizer's Feb 6 listing for this series — confirm with the organizer before paying.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
+  "fees": "$50 per table + tax",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
