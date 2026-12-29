@@ -48,18 +48,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Friday Harbour Holiday Market",
-  "date": "2026-12-25",
-  "endDate": "2026-12-27",
-  "time": "Time not listed",
-  "location": "The Promenade, Friday Harbour Resort, 3999 Friday Drive, Innisfil, ON",
-  "city": "Innisfil",
-  "region": "Simcoe County",
-  "description": "Friday Harbour Resort's Holiday Market — a Vendor Village of local makers in chalet-style cabins along the Promenade.\nHours: Fri 5:00 PM – 8:00 PM; Sat 12:00 PM – 8:00 PM; Sun 12:00 PM – 6:00 PM\nAdmission: Free (complimentary admission and parking)\nAttractions: 40-foot Christmas tree (lighting Sat Nov 28 at 5:00 PM with fireworks), Santa's Workshop and meet Santa & the Elves, roaming carolers and elves, Frosty's Food Cabin & Rudolph's Lounge, warming lounges, Holiday Toy Drive through Dec 20\nNote: the resort's 'Join the Holiday Market' call seeks makers and small brands for 2026; vendor fee not published\nHow-to-apply: https://www.fridayharbour.com/events\nSource: https://www.fridayharbour.com/events",
-  "fees": "not published",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Imagine Cinemas Vendor Market",
   "date": "2026-12-29",
   "time": "5 p.m.–10 p.m.",
@@ -745,7 +733,7 @@ window.EVENTS_REFRESH = [
   "location": "MCFN Community Centre, 2789 Mississauga Rd, Hagersville, ON",
   "city": "Hagersville",
   "region": "Rest of Ontario",
-  "description": "Storytelling gala at the MCFN Community Centre in Hagersville. Vendor spots are limited, with priority for MCFN members. Application deadline December 31, 2026. Event time and vendor fee were not listed in the organizer's post.\nListing type: Vendor call\nTheme: Storytelling gala\nVendor types wanted: Vendors (limited spots; priority for MCFN members)\nOrganizer: MCFN Youth Council\nHow to apply: Email youth.council@mncfn.ca",
+  "description": "Storytelling gala at the MCFN Community Centre in Hagersville. Vendor spots are limited, with priority for MCFN members. Application deadline December 31, 2026. Event time and vendor fee were not listed in the organizer's post.\nListing type: Vendor call\nTheme: Storytelling gala\nVendor types wanted: Vendors (limited spots; priority for MCFN members)\nOrganizer: MCFN Youth Council\nHow to apply: Email the organizer",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -911,7 +899,7 @@ window.EVENTS_REFRESH = [
   "location": "WFCU Centre, 8787 McHugh St, Windsor, ON",
   "city": "Windsor",
   "region": "Windsor-Essex",
-  "description": "Markets by Deanna Inc. Valentine's Day and Super Bowl snack market at the WFCU Centre (Banquet Hall & Sports Gym), Windsor. Vendor fee not published — organizer vendor page checked Dec 29, 2026; apply via organizer page, approved vendors receive a HoneyBook invoice. Only official email is marketsbydeanna@gmail.com.\nListing type: Vendor call\nOrganizer: Markets by Deanna Inc.\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nApply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "description": "Markets by Deanna Inc. Valentine's Day and Super Bowl snack market at the WFCU Centre (Banquet Hall & Sports Gym), Windsor. Vendor fee not published — organizer vendor page checked Dec 29, 2026; apply via organizer page, approved vendors receive a HoneyBook invoice.\nListing type: Vendor call\nOrganizer: Markets by Deanna Inc.\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nApply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -933,7 +921,7 @@ window.EVENTS_REFRESH = [
   "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
   "city": "Newmarket",
   "region": "York Region",
-  "description": "The Carnival of Curiosities presents Till Death Do Us Part, a gothic and offbeat bridal show for the beautifully unconventional at The Spot, Newmarket. Seeking creative wedding vendors: photographers, DJs, bridal boutiques, hairstylists, tarot readers, tattoo artists, florists, bakers and unique wedding services. Vendor fee not published — organizer post checked Dec 29, 2026.\nListing type: Vendor call\nOrganizer: The Carnival of Curiosities\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: Email Moonwaterstudios26@gmail.com to apply\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid02nqjvq3LuVTifJRGpWJisk9C21yG9maDfVSz38hhV2qzoDCQicKpyWuFjXm5LyCHXl&id=61553736171986",
+  "description": "The Carnival of Curiosities presents Till Death Do Us Part, a gothic and offbeat bridal show for the beautifully unconventional at The Spot, Newmarket. Seeking creative wedding vendors: photographers, DJs, bridal boutiques, hairstylists, tarot readers, tattoo artists, florists, bakers and unique wedding services. Vendor fee not published — organizer post checked Dec 29, 2026.\nListing type: Vendor call\nOrganizer: The Carnival of Curiosities\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: Email the organizer\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid02nqjvq3LuVTifJRGpWJisk9C21yG9maDfVSz38hhV2qzoDCQicKpyWuFjXm5LyCHXl&id=61553736171986",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -999,7 +987,7 @@ window.EVENTS_REFRESH = [
   "location": "WFCU Centre, 8787 McHugh St, Windsor, ON",
   "city": "Windsor",
   "region": "Windsor-Essex",
-  "description": "Markets by Deanna Inc. Valentine's Day and Super Bowl snack market at the WFCU Centre (Banquet Hall & Sports Gym), Windsor. Vendor fee not published — organizer vendor page checked Dec 29, 2026; apply via organizer page, approved vendors receive a HoneyBook invoice. Only official email is marketsbydeanna@gmail.com.\nListing type: Vendor call\nOrganizer: Markets by Deanna Inc.\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nApply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "description": "Markets by Deanna Inc. Valentine's Day and Super Bowl snack market at the WFCU Centre (Banquet Hall & Sports Gym), Windsor. Vendor fee not published — organizer vendor page checked Dec 29, 2026; apply via organizer page, approved vendors receive a HoneyBook invoice.\nListing type: Vendor call\nOrganizer: Markets by Deanna Inc.\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nApply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2278,7 +2266,7 @@ window.EVENTS_REFRESH = [
   "location": "Williamsford Community Centre, 112 Salter Street, Williamsford, ON",
   "city": "Williamsford",
   "region": "Rest of Ontario",
-  "description": "Williamsford Spring Craft & Artisan Market — vendor applications are open for a juried, category-selective market. Community raffle with donated vendor prizes supports the Grey Bruce Animal Shelter.\nOrganizer: Williamsford Craft Market\nListing type: Vendor call\nTheme: Spring\nHours: 10:00 AM - 2:00 PM\nApplication deadline: December 31, 2026; applicants contacted in January 2027\nFee: $30 + 1 prize donation (6 ft centre table; 8 ft price not published — confirm with organizer)\nTables: Included (limited 6 ft centre-aisle table and 2 chairs; no-donation option not available for this option)\n8 ft table price was not published in the application form checked Dec 28, 2026 — confirm with the organizer before paying.\nHow to apply: https://forms.gle/uGikZgPrMYY9WpPR9\nContact: williamsfordcraftmarket@gmail.com\nSource: https://facebook.com/groups/524928052267953/permalink/1610409473719800/\nSource: https://www.facebook.com/williamsfordcraftmarket/posts/pfbid02SnysYUKYytQxBPT1nqvXa4Zkoi8q2NAVQd9yXUNgh2RMTgScNLEVqE1eXY52K9kFl",
+  "description": "Williamsford Spring Craft & Artisan Market — vendor applications are open for a juried, category-selective market. Community raffle with donated vendor prizes supports the Grey Bruce Animal Shelter.\nOrganizer: Williamsford Craft Market\nListing type: Vendor call\nTheme: Spring\nHours: 10:00 AM - 2:00 PM\nApplication deadline: December 31, 2026; applicants contacted in January 2027\nFee: $30 + 1 prize donation (6 ft centre table; 8 ft price not published — confirm with organizer)\nTables: Included (limited 6 ft centre-aisle table and 2 chairs; no-donation option not available for this option)\n8 ft table price was not published in the application form checked Dec 28, 2026 — confirm with the organizer before paying.\nHow to apply: https://forms.gle/uGikZgPrMYY9WpPR9\nSource: https://facebook.com/groups/524928052267953/permalink/1610409473719800/\nSource: https://www.facebook.com/williamsfordcraftmarket/posts/pfbid02SnysYUKYytQxBPT1nqvXa4Zkoi8q2NAVQd9yXUNgh2RMTgScNLEVqE1eXY52K9kFl",
   "fees": "$30 + 1 prize donation (6 ft centre table; 8 ft price not published — confirm with organizer)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2832,7 +2820,7 @@ window.EVENTS_REFRESH = [
   "location": "Ruston Family Campground, 9787 Lakeshore Rd, Grand Bend, ON",
   "city": "Grand Bend",
   "region": "Rest of Ontario",
-  "description": "Pop-up summer market at Ruston Family Campground in Grand Bend, open to the public and set up along Highway 21. Shop local and support local businesses.\nListing type: Vendor call\nTheme: Summer market\nFee: $40 (10x10 space)\nSetting: Outdoor\nBooth: 10x10 ft — grass space, tent weights required\nPower: Not available\nOrganizer: A-Z Events\nHow to apply: https://forms.gle/4ikZGRaSuQpHBGXEA (application deadline July 9, 2027)\nSource: https://www.facebook.com/share/1QZH1JgMwr/",
+  "description": "Pop-up summer market at Ruston Family Campground in Grand Bend, open to the public and set up along Highway 21. Shop local and support local businesses.\nListing type: Vendor call\nTheme: Summer market\nFee: $40 (10x10 space)\nSetting: Outdoor\nBooth: 10x10 ft — grass space, tent weights required\nPower: Not available\nOrganizer: A-Z Events\nHow to apply: https://forms.gle/4ikZGRaSuQpHBGXEA (application deadline July 9, 2027)\nSource: organizer\\'s Facebook post",
   "fees": "$40 (10x10 space)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
