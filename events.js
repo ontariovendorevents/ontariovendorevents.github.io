@@ -717,6 +717,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Three Fires Storytelling Gala",
+  "date": "2027-02-06",
+  "time": "Time not listed",
+  "location": "MCFN Community Centre, 2789 Mississauga Rd, Hagersville, ON",
+  "city": "Hagersville",
+  "region": "Rest of Ontario",
+  "description": "Storytelling gala at the MCFN Community Centre in Hagersville. Vendor spots are limited, with priority for MCFN members. Application deadline December 31, 2026. Event time and vendor fee were not listed in the organizer's post.\nListing type: Vendor call\nTheme: Storytelling gala\nVendor types wanted: Vendors (limited spots; priority for MCFN members)\nOrganizer: MCFN Youth Council\nHow to apply: Email youth.council@mncfn.ca",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Winter Wonderland Market (Atom Econ)",
   "date": "2027-02-06",
   "time": "8 a.m.–1:30 p.m.",
