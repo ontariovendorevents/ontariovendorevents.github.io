@@ -384,6 +384,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Pop-Up Market @ Quinte Mall",
+  "date": "2027-01-23",
+  "time": "10 a.m.–5 p.m.",
+  "location": "Quinte Mall, 390 N Front St, Belleville, ON",
+  "city": "Belleville",
+  "region": "Kingston & Area",
+  "description": "Costa Crafted Events pop-up market inside Quinte Mall (former Toys R Us store), Belleville. Vendor fee not published — application form checked Dec 29, 2026.\nListing type: Vendor call\nOrganizer: Costa Crafted Events\nHours: 10:00 AM - 5:00 PM\nSetting: Indoor\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Port Perry Market",
   "date": "2027-01-23",
   "time": "10 a.m.–2 p.m.",
@@ -413,6 +424,17 @@ window.EVENTS_REFRESH = [
   "city": "Deseronto",
   "region": "Kingston & Area",
   "description": "The Winter Wonderland Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto. The organizer is looking for vendors, small businesses, crafters, bakers and creators; vendor spots are booked by private message on Facebook, and no vendor fee has been published.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nVendor types wanted: Vendors, small businesses, crafters, bakers and creators\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2686128255156065/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Pop-Up Market @ Quinte Mall",
+  "date": "2027-01-24",
+  "time": "10 a.m.–5 p.m.",
+  "location": "Quinte Mall, 390 N Front St, Belleville, ON",
+  "city": "Belleville",
+  "region": "Kingston & Area",
+  "description": "Costa Crafted Events pop-up market inside Quinte Mall (former Toys R Us store), Belleville. Vendor fee not published — application form checked Dec 29, 2026.\nListing type: Vendor call\nOrganizer: Costa Crafted Events\nHours: 10:00 AM - 5:00 PM\nSetting: Indoor\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSeHQzcuIWKzMkc3GNXTGAXpJVz92bV3R0HbVfey37jqk-AUaw/viewform",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -883,6 +905,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "The BIG 2 Day Valentine's Day & Super Bowl Snack Market",
+  "date": "2027-02-13",
+  "time": "10 a.m.–3 p.m.",
+  "location": "WFCU Centre, 8787 McHugh St, Windsor, ON",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Markets by Deanna Inc. Valentine's Day and Super Bowl snack market at the WFCU Centre (Banquet Hall & Sports Gym), Windsor. Vendor fee not published — organizer vendor page checked Dec 29, 2026; apply via organizer page, approved vendors receive a HoneyBook invoice. Only official email is marketsbydeanna@gmail.com.\nListing type: Vendor call\nOrganizer: Markets by Deanna Inc.\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nApply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "The Maker's Market: Made with Love",
   "date": "2027-02-13",
   "time": "Time not listed",
@@ -890,6 +923,17 @@ window.EVENTS_REFRESH = [
   "city": "North Bay",
   "region": "Rest of Ontario",
   "description": "Made with Love Valentine's market by The Maker's Market Inc. at Northgate Shopping Centre, local makers and handmade goods.\nHours: Saturday Feb 13, 2027, 10 AM-6 PM.\nListing type: Vendor market\nOrganizer: The Maker's Market Inc.\nHow to apply: https://www.themakersmarketnorthbay.ca\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid02bmubRuT7YrLyh3a2EPuN6M3KNY6e2wN8DyotCL1Bv7iMWnp1CAGzjW6uxBNkc3AWl&id=61579646339103",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Till Death Do Us Part: Gothic & Offbeat Bridal Show",
+  "date": "2027-02-13",
+  "time": "10 a.m.–3 p.m.",
+  "location": "The Spot, 166 Gorham St., Unit 3, Newmarket, ON",
+  "city": "Newmarket",
+  "region": "York Region",
+  "description": "The Carnival of Curiosities presents Till Death Do Us Part, a gothic and offbeat bridal show for the beautifully unconventional at The Spot, Newmarket. Seeking creative wedding vendors: photographers, DJs, bridal boutiques, hairstylists, tarot readers, tattoo artists, florists, bakers and unique wedding services. Vendor fee not published — organizer post checked Dec 29, 2026.\nListing type: Vendor call\nOrganizer: The Carnival of Curiosities\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: Email Moonwaterstudios26@gmail.com to apply\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid02nqjvq3LuVTifJRGpWJisk9C21yG9maDfVSz38hhV2qzoDCQicKpyWuFjXm5LyCHXl&id=61553736171986",
   "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -946,6 +990,17 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "Queer Valentine's market at Society Clubhouse in Toronto. Vendor applications are open for makers, artists, creatives and small businesses - jewellery, art, clothing, candles, baked goods and handmade gifts. Vendors are selected on availability, product variety and market fit; selected vendors are contacted with confirmation and payment details.\nListing type: Vendor market\nTheme: Valentine's Day\nVendor types wanted: Makers, artists, creatives, small businesses\nHours: 11:00 AM - 5:00 PM\nHow-to-apply: https://docs.google.com/forms/d/e/1FAIpQLSekIShnt6CzAzvfcUUPxgDsPjAqHPsNsJ2FOelwhtrnUSwidw/viewform?usp=dialog\nSource: https://facebook.com/groups/524928052267953/permalink/1637150484379032/\nOrganizer: Meliora Meraki\nFee: $100 half table (shared with another vendor); $150 full table (bring your own table up to 6 ft); other space for food vendors/tarot readers etc. — confirm with organizer\nBooth: Half table — full table also available\nTables: Bring your own — bring your own table up to 6 ft (full table); half table shared with another vendor",
   "fees": "$100 half table (shared with another vendor); $150 full table (bring your own table up to 6 ft); other space for food vendors/tarot readers etc. — confirm with organizer",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "The BIG 2 Day Valentine's Day & Super Bowl Snack Market",
+  "date": "2027-02-14",
+  "time": "10 a.m.–3 p.m.",
+  "location": "WFCU Centre, 8787 McHugh St, Windsor, ON",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Markets by Deanna Inc. Valentine's Day and Super Bowl snack market at the WFCU Centre (Banquet Hall & Sports Gym), Windsor. Vendor fee not published — organizer vendor page checked Dec 29, 2026; apply via organizer page, approved vendors receive a HoneyBook invoice. Only official email is marketsbydeanna@gmail.com.\nListing type: Vendor call\nOrganizer: Markets by Deanna Inc.\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nApply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
