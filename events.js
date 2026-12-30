@@ -561,6 +561,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "OCC Canada Pre-Ramadan / Pre-Eid Mela",
+  "date": "2027-01-31",
+  "time": "12 p.m.–10 p.m.",
+  "location": "Kennedy Convention Centre, 1199 Kennedy Rd, Scarborough, ON",
+  "city": "Scarborough",
+  "region": "Toronto",
+  "description": "OCC Canada Pre-Ramadan / Pre-Eid Mela at Kennedy Convention Centre, Scarborough. Stall booking via the contacts in the source post; vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Pre-Ramadan / Pre-Eid mela\nVendor types wanted: Vendors / stallholders\nOrganizer: OCC Canada\nHow to apply: See the source post\nSource: https://facebook.com/groups/970891068753301/permalink/1047542971088110/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Shop Bazaar",
   "date": "2027-01-31",
   "time": "Time not listed",
@@ -823,6 +834,17 @@ window.EVENTS_REFRESH = [
   "region": "Ottawa",
   "description": "Vendor spots full — shoppers welcome.\nValentine Market by Eastern Ontario Craft & Gift Market at Walter Baker Sports Centre. Part of the organizer's 2027 market series — vendor spots full — shoppers welcome.\nListing type: Vendor call\nOrganizer: Eastern Ontario Craft & Gift Market\nHours: not published yet — confirm with organizer\nHow-to-apply: https://www.facebook.com/easternontariocraftgiftmarket\nSource: https://www.facebook.com/easternontariocraftgiftmarket/posts/pfbid0Gw9fP4GrX6T98pKGtkX9TPgtZsBe2CftX9SxK5cxcVdXe8BQX7EwbgP8jCHULaKJl",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "LOVERISTA Valentine's Market",
+  "date": "2027-02-13",
+  "time": "1 p.m.–7 p.m.",
+  "location": "Motorista Studio, Leaside, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "LOVERISTA Valentine's market at Motorista Studio in Leaside, Toronto. Early bird vendor booths $75; see the source post for how to apply.\nListing type: Vendor call\nTheme: Valentine's market\nVendor types wanted: Vendors\nOrganizer: See source post\nFee: $75 early bird\nHow to apply: See the source post\nSource: https://facebook.com/groups/524928052267953/permalink/1657116909049056/",
+  "fees": "$75 early bird",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
