@@ -1795,7 +1795,7 @@ window.EVENTS_REFRESH = [
  {
   "title": "Rodney's Country Market Easter Market",
   "date": "2027-03-13",
-  "time": "11 a.m.–3 p.m.",
+  "time": "12 p.m.–4 p.m.",
   "location": "Rodney's Country Market, 20662 Marsh Line, Rodney, ON N0L 2C0",
   "city": "Rodney",
   "region": "London & Area",
