@@ -961,6 +961,12 @@
       font: inherit;
     }
     .more-from-btn:hover { border-color: var(--brand-strong); }
+    .organizer-link {
+      padding: 0; border: 0; background: none; font: inherit; font-weight: 700;
+      color: var(--brand-strong); text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+    }
+    .organizer-link:hover { color: var(--brand); }
+    .org-card-highlight { border-color: var(--brand) !important; box-shadow: 0 0 0 3px var(--brand-soft); }
     .organizer-banner {
       display: flex;
       align-items: center;
@@ -1526,7 +1532,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · December 29, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v76 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · December 29, 2026<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v77 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Questions or corrections? <a href="mailto:hello@ontariovendorevents.ca">hello@ontariovendorevents.ca</a></p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
@@ -1548,6 +1554,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v77 — Dec 30, 2026</h3><ul><li>Organizer names in a listing&rsquo;s expanded details are now clickable when that organizer is in the Organizer Directory — tapping opens the directory and highlights their card with their links and upcoming markets. Organizers not in the directory stay plain text.</li></ul></section>
         <section class="changelog-entry"><h3>v76 — Dec 29, 2026</h3><ul><li>Ontario Vendor Events has a new home at <a href="https://ontariovendorevents.ca/">ontariovendorevents.ca</a>, and our public contact email is now <a href="mailto:hello@ontariovendorevents.ca">hello@ontariovendorevents.ca</a>. Old links redirect here.</li></ul></section>
         <section class="changelog-entry"><h3>v75 — Dec 28, 2026</h3><ul><li><a href="shelf-space/">Shelf Space for Makers</a> adds a 39th shop: The Local Nook in Grimsby (42A Main St W), recruiting vintage vendors starting January 2027 — rent and commission not published, ask the shop.</li></ul></section>
         <section class="changelog-entry"><h3>v74 — Dec 28, 2026</h3><ul><li>New guide: <a href="/guides/tools-for-organizers/">Tools for organizers — what a $60 table really costs</a>. ShowUp, VendorsMap, Eventeny and Google Forms compared on subscriptions, platform fees at vendor checkout and card processing, with a worked season example. Link-clean, no referral fees, organizers never pay Ontario Vendor Events. Card added to the Vendor Hub.</li></ul></section>
@@ -2061,6 +2068,8 @@
           if (admissionText) shopperRows.push({ label: 'Admission', value: escapeHTML(admissionText) });
           shopperRows.push({ label: 'Hours', value: shopperHours ? escapeHTML(shopperHours) : 'TBD' });
           if (parsed.theme) shopperRows.push({ label: 'Theme', value: formatInline(parsed.theme, 'Theme') });
+          var shopperOrgRow = organizerRow(index);
+          if (shopperOrgRow) shopperRows.push(shopperOrgRow);
           if (parsed.venueConfirmed) shopperRows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
           if (parsed.venueDeclined) shopperRows.push({ label: 'Venue declined to confirm', value: escapeHTML(venueDeclinedExplainer(parsed)) });
           if (parsed.logistics['Setting']) shopperRows.push({ label: 'Setting', value: escapeHTML(parsed.logistics['Setting']) });
@@ -2097,6 +2106,8 @@
           { label: 'How to apply', value: parsed.apply ? formatInline(parsed.apply, 'How to apply') : 'see the source post' },
           { label: 'Source', value: sourceHTML }
         ];
+        var orgRow = organizerRow(index);
+        if (orgRow) rows.splice(4, 0, orgRow);
         var platformFeeNote = window.OVE_PLATFORM_FEES ? window.OVE_PLATFORM_FEES.noteForApplyText(parsed.apply) : '';
         if (platformFeeNote) rows.splice(3, 0, { label: 'True cost', value: escapeHTML(platformFeeNote) });
         if (parsed.venueConfirmed) rows.push({ label: 'Venue confirmed', value: escapeHTML(venueConfirmedExplainer(parsed)) });
@@ -2219,6 +2230,37 @@
         return '<button type="button" class="more-from-btn" data-organizer-index="' +
           index + '">More from ' + escapeHTML(info.identity.name) +
           ' (' + info.others + ' more)</button>';
+      }
+
+      // Clickable organizer (v77; Paul Dec 30, 2026): the expanded
+      // details carry an Organizer row. Registry organizers render
+      // as a link that opens/highlights their directory card;
+      // non-registry organizers stay plain text.
+      function registryEntryForIdentity(identity) {
+        if (!identity) return null;
+        var entries = window.ORGANIZER_ICONS || [];
+        for (var i = 0; i < entries.length; i++) {
+          var entryKeys = [orgNormalize(entries[i].name), orgNormalize(entries[i].match)];
+          for (var j = 0; j < identity.keys.length; j++) {
+            for (var k = 0; k < entryKeys.length; k++) {
+              var a = identity.keys[j], b = entryKeys[k];
+              if (!a || !b) continue;
+              if (a === b) return entries[i];
+              if (Math.min(a.length, b.length) >= 4 &&
+                  (a.indexOf(b) !== -1 || b.indexOf(a) !== -1)) return entries[i];
+            }
+          }
+        }
+        return null;
+      }
+      function organizerRow(index) {
+        var info = orgInfo[index];
+        if (!info || !info.identity) return null;
+        var entry = registryEntryForIdentity(info.identity);
+        if (!entry) return { label: 'Organizer', value: escapeHTML(info.identity.name) };
+        return { label: 'Organizer', value: '<button type="button" class="organizer-link" data-organizer-profile-index="' +
+          index + '" aria-label="View ' + escapeHTML(entry.name) +
+          ' in the organizer directory">' + escapeHTML(info.identity.name) + ' \u203a</button>' };
       }
 
       function organizerIconFor(event) {
@@ -2679,6 +2721,28 @@
       });
 
       list.addEventListener('click', function (event) {
+        var profileBtn = event.target.closest('.organizer-link');
+        if (profileBtn) {
+          var pInfo = orgInfo[Number(profileBtn.getAttribute('data-organizer-profile-index'))];
+          var pEntry = pInfo ? registryEntryForIdentity(pInfo.identity) : null;
+          if (pEntry) {
+            var dirBtn = document.querySelector('[data-open-band="directory"]');
+            if (dirBtn) dirBtn.click();
+            setTimeout(function () {
+              var cardsEls = document.querySelectorAll('#directory-grid .org-card');
+              for (var i = 0; i < cardsEls.length; i++) {
+                var nameEl = cardsEls[i].querySelector('.org-card-name');
+                if (nameEl && nameEl.textContent === pEntry.name) {
+                  cardsEls[i].classList.add('org-card-highlight');
+                  cardsEls[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+                  cardsEls[i].focus({ preventScroll: true });
+                  break;
+                }
+              }
+            }, 450);
+          }
+          return;
+        }
         var moreBtn = event.target.closest('.more-from-btn');
         if (moreBtn) {
           var info = orgInfo[Number(moreBtn.getAttribute('data-organizer-index'))];
