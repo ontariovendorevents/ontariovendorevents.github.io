@@ -2980,10 +2980,10 @@ window.EVENTS_REFRESH = [
   "title": "RJ Vendor Events Pet Expo & Education Experience",
   "date": "2027-05-29",
   "time": "10 a.m.–4 p.m.",
-  "location": "Kingston, ON",
+  "location": "Kingston Shrine Club, 3260 Princess St, Kingston, ON",
   "city": "Kingston",
   "region": "Kingston & Area",
-  "description": "RJ Vendor Events pet expo and education experience in Kingston (venue not yet published). Shopping, workshops and educational demonstrations; proudly supporting the Kingston Humane Society. Pet-themed event for people — no live animals permitted inside the venue. Vendors, exhibitors, presenters and sponsors wanted.\nListing type: Vendor call\nTheme: Pet expo\nVendor types wanted: Pet products/services, vets, nutrition, trainers, groomers, rescues, aquarium/reptile/bird/small-animal specialists, pet wellness/insurance, pet-themed artisans; workshop/demo presenters\nOrganizer: RJ Vendor Events\nFee: $60/space\nHow to apply: See the source post\nSource: https://facebook.com/groups/5890644044305426/permalink/29769146052695224/",
+  "description": "RJ Vendor Events pet expo and education experience at the Kingston Shrine Club in Kingston. An experience and wellness-focused event with shopping, workshops and educational demonstrations; proudly supporting the Kingston Humane Society. Pet-themed event for people — no live animals permitted inside the venue. Vendors, exhibitors, presenters and sponsors wanted.\nListing type: Vendor call\nTheme: Pet expo\nVendor types wanted: Pet products/services, vets, nutrition, trainers, groomers, rescues, aquarium/reptile/bird/small-animal specialists, pet wellness/insurance, pet-themed artisans; workshop/demo presenters\nOrganizer: RJ Vendor Events\nFee: $60/space\nTables: Included — 6 ft table, chairs included\nVendor liability insurance is covered by the organizer.\nOrganizer says a sponsor will likely offer pet CPR training — not guaranteed.\nHow to apply: Message RJ Vendor Events or email rjvendorevents@gmail.com\nSource: https://facebook.com/groups/5890644044305426/permalink/29769146052695224/",
   "fees": "$60/space",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
