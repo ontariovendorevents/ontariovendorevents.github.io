@@ -1795,12 +1795,12 @@ window.EVENTS_REFRESH = [
  {
   "title": "Rodney's Country Market Easter Market",
   "date": "2027-03-13",
-  "time": "Time not listed",
+  "time": "11 a.m.–3 p.m.",
   "location": "Rodney's Country Market, 20662 Marsh Line, Rodney, ON N0L 2C0",
   "city": "Rodney",
   "region": "London & Area",
-  "description": "Rodney's Country Market Easter Market: local vendors and handmade goods, Easter Bunny, Easter egg hunt, farm animals and kids zone. Free admission and free parking.\nHours: Saturday Mar 13, 2027, 12 PM-4 PM.\nVendor fee not published in organizer post checked Dec 20, 2026; message organizer for vendor details.\nListing type: Vendor market\nOrganizer: Rodney's Country Market\nHow to apply: Message Rodney's Country Market on Facebook\nSource: https://facebook.com/groups/548551389577347/permalink/1817039356061871/",
-  "fees": "",
+  "description": "Rodney's Country Market Easter Market: local vendors and handmade goods, Easter Bunny, Easter egg hunt, farm animals and kids zone. Free admission and free parking.\nHours: Saturday Mar 13, 2027, 12 PM-4 PM.\nListing type: Vendor market\nOrganizer: Rodney's Country Market\nFee: $40\nHow to apply: Message Rodney's Country Market on Facebook\nSource: https://facebook.com/groups/548551389577347/permalink/1817039356061871/",
+  "fees": "$40",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
