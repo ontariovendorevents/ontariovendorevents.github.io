@@ -82,6 +82,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-02",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "New Years, New Cheers",
   "date": "2027-01-02",
   "time": "12 p.m.–5 p.m.",
@@ -101,6 +112,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
   "fees": "$45 per table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-03",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -134,6 +156,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nSetting: Indoor\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-09",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -179,6 +212,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "2027 Summer Camp Fair by Cool Aunt Creatives at Guelph Farmers' Market, Guelph. Free entry.\nHours: Sunday Jan 10, 2027, 10 AM-2 PM.\nVendor applications via organizer site. Payments via Square only; organizer does not accept e-transfer (organizer anti-scam note).\nVendor fee not published on organizer vendor-information page checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: Cool Aunt Creatives\nHow to apply: https://coolauntcreatives.com/vendor-information\nSource: https://coolauntcreatives.com/events-calendar",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-10",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -237,6 +281,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-16",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
   "date": "2027-01-16",
   "endDate": "2027-01-17",
@@ -279,6 +334,17 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "Winter Bookish Market from the Toronto Dark Arts Market — 35+ authors, writers and publishers, plus makers of zines, graphic novels and magazines and other artisans, with a focus on books and literature and weird, creepy, spooky and alternative wares.\nAdmission: Free\nHow to apply: through the organizer website only (link in source post) — application deadline Tue Nov 17, 2026, 1:00 PM\nSource: https://facebook.com/groups/524928052267953/permalink/1601368924623855/\nFee: $40 - $200 depending on size",
   "fees": "$40 - $200 depending on size",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-17",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -382,6 +448,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-23",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
   "date": "2027-01-23",
   "endDate": "2027-01-24",
@@ -457,6 +534,17 @@ window.EVENTS_REFRESH = [
   "region": "Kingston & Area",
   "description": "The Winter Wonderland Vendor Show is a one-day vendor show at the Deseronto Community Centre in Deseronto. The organizer is looking for vendors, small businesses, crafters, bakers and creators; vendor spots are booked by private message on Facebook, and no vendor fee has been published.\nListing type: Vendor call\nHours: Saturday 9:00 AM - 2:00 PM\nVendor types wanted: Vendors, small businesses, crafters, bakers and creators\nHow-to-apply: Send a private message to the organizer on Facebook (see the source post)\nSource: https://facebook.com/groups/145130302589219/permalink/2686128255156065/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-24",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -559,6 +647,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-30",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "New Year's Winter Market, Arts, Crafts & Food Festival 2027",
   "date": "2027-01-30",
   "endDate": "2027-01-31",
@@ -613,6 +712,17 @@ window.EVENTS_REFRESH = [
   "region": "Kingston & Area",
   "description": "Winter Collector Expo — a card and collectible show from RJ Vendor Events at the Kingston Shrine Club, a spot to sell sports cards, Pokémon cards and collectibles. Four vendor tables were left when the vendor call was posted. The vendor fee was not published.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nHours updated Dec 27, 2026 per organizer: new show hours 10 AM - 4 PM (free admission).\nTheme: Cards & collectibles\nVendor types wanted: Sports cards, Pokémon cards and collectibles\nHow-to-apply: https://forms.gle/e3gzkCB9AtaAHAdr7\nSource: https://facebook.com/groups/3489789037828435/permalink/3663564240450913/",
   "fees": "Not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-01-31",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -702,6 +812,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nSetting: Indoor\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-06",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -826,6 +947,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-07",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Pokemon and other TCG Market",
   "date": "2027-02-07",
   "time": "11 a.m.–5 p.m.",
@@ -889,6 +1021,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nSetting: Indoor\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-13",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1058,6 +1201,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-14",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Port Perry Market",
   "date": "2027-02-14",
   "time": "10 a.m.–2 p.m.",
@@ -1158,6 +1312,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-20",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Junky Treasure Vintage Market",
   "date": "2027-02-20",
   "time": "10 a.m.–4 p.m.",
@@ -1246,6 +1411,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Pop Culture Canada comic and collectibles show with vendor tables — comics, toys, games, cards and jewellery. Admission C$7.12–C$37.05 on Eventbrite. Vendor table fee not published — vendor contracts are through the organizer's website; confirm before paying anyone else.\nListing type: Vendor market\nHours: 10:00 AM–3:00 PM\nTheme: Comic/collectibles show\nVendor types wanted: comics, toys, games, trading cards, jewellery and collectibles vendors\nOrganizer: Pop Culture Canada\nHow to apply: Tickets/info: https://www.eventbrite.ca/e/bowmanville-comicon-february-21st-2027-comic-con-tickets-1979348199335\nSource: https://www.durhamregion.com/events/#/details/bowmanville-comicon-february-21st-2027-comic-con/20540590/2027-02-21T10",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-21",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1350,6 +1526,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-27",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "GTA Eid Festival 2027",
   "date": "2027-02-27",
   "endDate": "2027-02-28",
@@ -1439,6 +1626,17 @@ window.EVENTS_REFRESH = [
   "region": "Peel Region",
   "description": "Eid shopping bazaar at IKON Event Space in Mississauga, with Pakistani and Indian designer wear, jewellery and fashion accessories, bangles, henna artists, food and treats, kids' activities and family entertainment. Sunshine Media Inc. presents the 22nd annual edition, running ten dates from February 20 to March 9, 2027.\nListing type: Vendor market\nHours: 2:00 PM - 1:00 AM\nHow-to-apply: Vendor bookings by phone or text to Sunshine Media Inc.\nSource: organizer announcement shared in the Vendor Call ONTARIO Facebook group",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-02-28",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1578,6 +1776,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-03-06",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "GTA Eid Festival 2027",
   "date": "2027-03-06",
   "endDate": "2027-03-09",
@@ -1668,6 +1877,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-03-07",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Winter Market at Royal City Nursery",
   "date": "2027-03-07",
   "time": "Time not listed",
@@ -1734,6 +1954,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nSetting: Indoor\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-03-13",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1837,6 +2068,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Courtice Flea Market",
+  "date": "2027-03-14",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Petals & Pop-Ups Spring Market (Eleven Eleven Events)",
   "date": "2027-03-14",
   "time": "11 a.m.–4 p.m.",
@@ -1912,6 +2154,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Collingwood Winter Market at New Life Church (indoors) — a weekly Saturday winter market. The 2026-27 season runs November 7 to March 27, and vendor applications are open for the January to March dates.\nListing type: Vendor call\nHours: 9:00 AM - 1:00 PM\nVendor types wanted: Handmade goods, artisan products, baked treats, plants and herbs, local food and specialty items\nSetting: Indoor\nHow-to-apply: see the source post (QR code and link in the flyer)\nSource: https://facebook.com/groups/548551389577347/permalink/1778811503217990/",
   "fees": "not published",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-03-20",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2000,6 +2253,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
   "fees": "$45 per table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Courtice Flea Market",
+  "date": "2027-03-21",
+  "time": "9 a.m.–4:30 p.m.",
+  "location": "Courtice Flea Market, 1696 Bloor Street, Courtice, ON",
+  "city": "Courtice",
+  "region": "Durham Region",
+  "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
+  "fees": "Booths starting at $210/month",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
