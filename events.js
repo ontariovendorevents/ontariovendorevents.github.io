@@ -1184,6 +1184,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Vintage Friday Night Market",
+  "date": "2027-02-26",
+  "time": "4 p.m.–9 p.m.",
+  "location": "Royal Canadian Legion Branch #644, 1570 Marentette Ave, Windsor, ON",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Vintage Friday night market at Royal Canadian Legion Branch #644, Windsor. Vintage items only (no crafts/foods/MLM) — 20+ tables of vintage toys, jewellery, clothes, glassware, decor and more. Free admission, all ages, free raffle entry, full Legion bar available. Spots expected to fill quickly.\nListing type: Vendor call\nTheme: Vintage market\nVendor types wanted: Vintage items only (no crafts/foods/MLM)\nOrganizer: Vintage Friday Night Market (Ray Matson)\nFee: $40 (8x10 space + 8ft table)\nHow to apply: Apply at https://forms.gle/c7QWG2wnDAQPur8h7\nSource: https://facebook.com/groups/2320917288223463/permalink/4630761600572342/",
+  "fees": "$40 (8x10 space + 8ft table)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "2027 Winona Gardens Winter Vendor Market",
   "date": "2027-02-27",
   "time": "Time not listed",
@@ -2216,6 +2227,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Moms Market",
+  "date": "2027-05-01",
+  "time": "11 a.m.–6 p.m.",
+  "location": "Art & Souls Boutique, 3779 Champlain St, Unit B, Bourget, ON",
+  "city": "Bourget",
+  "region": "Rest of Ontario",
+  "description": "Mother's Day moms market at Art & Souls Boutique in Bourget. Outdoor market, dog friendly, free entry for shoppers; boutique open inside too. Vendors bring their own tent and table; spots limited, applications open.\nListing type: Vendor call\nTheme: Mother's Day market\nVendor types wanted: Handmade, art, wellness and giftable products\nOrganizer: Art & Souls Boutique\nFee: $60 for a 10x10 outdoor spot\nHow to apply: Apply at https://artandsoulsportal.ca/apply-art-souls-market/\nSource: https://facebook.com/groups/721459436123036/permalink/1701514134784223/",
+  "fees": "$60 for a 10x10 outdoor spot",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-05-01",
   "time": "9 a.m.–1 p.m.",
@@ -2537,6 +2559,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "RJ Vendor Events Pet Expo & Education Experience",
+  "date": "2027-05-29",
+  "time": "10 a.m.–4 p.m.",
+  "location": "Kingston, ON",
+  "city": "Kingston",
+  "region": "Kingston & Area",
+  "description": "RJ Vendor Events pet expo and education experience in Kingston (venue not yet published). Shopping, workshops and educational demonstrations; proudly supporting the Kingston Humane Society. Pet-themed event for people — no live animals permitted inside the venue. Vendors, exhibitors, presenters and sponsors wanted.\nListing type: Vendor call\nTheme: Pet expo\nVendor types wanted: Pet products/services, vets, nutrition, trainers, groomers, rescues, aquarium/reptile/bird/small-animal specialists, pet wellness/insurance, pet-themed artisans; workshop/demo presenters\nOrganizer: RJ Vendor Events\nFee: $60/space\nHow to apply: See the source post\nSource: https://facebook.com/groups/5890644044305426/permalink/29769146052695224/",
+  "fees": "$60/space",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-06-05",
   "time": "9 a.m.–3 p.m.",
@@ -2645,6 +2678,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "RCL Branch 594 Summer Vendors Market",
+  "date": "2027-06-19",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Royal Canadian Legion Branch 594, 5030 Howard Ave, Windsor, ON",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Summer vendors market at Royal Canadian Legion Branch 594 (Metropolitan Branch, serving Tecumseh, LaSalle, Windsor and Amherstburg), presented by the Legion Riders in support of the local Legion. Shop local, support our veterans. Vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Legion vendors market\nVendor types wanted: Vendors\nOrganizer: RCL Branch 594 Legion Riders\nHow to apply: See the source post\nSource: https://facebook.com/groups/2320917288223463/permalink/4630846020563900/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3465,6 +3509,17 @@ window.EVENTS_REFRESH = [
   "region": "Kawarthas and Peterborough",
   "description": "Made by Me Market is a one-day vendor market at the Lions Club in Peterborough. Vendor spots include a 6' x 2.5' table and 2 chairs, and the organizer uses paid advertising for the show. Applications are taken through the organizer's online form.\nListing type: Vendor call\nHours: Saturday 9:30 AM - 3:30 PM\nHow-to-apply: Apply online at https://booksbycher.weebly.com/craft-show-application.html\nOrganizer: Made by Me Market\nSource: https://facebook.com/groups/ontariocanadavendorevents/permalink/4522010404775960/\nFee: $50 (includes table + 2 chairs)\nTables: Included — 6 ft × 2.5 ft table, 2 chairs",
   "fees": "$50 (includes table + 2 chairs)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "RCL Branch 594 Winter Vendors Market",
+  "date": "2027-12-04",
+  "time": "10 a.m.–3 p.m.",
+  "location": "Royal Canadian Legion Branch 594, 5030 Howard Ave, Windsor, ON",
+  "city": "Windsor",
+  "region": "Windsor-Essex",
+  "description": "Winter vendors market at Royal Canadian Legion Branch 594 (Metropolitan Branch, serving Tecumseh, LaSalle, Windsor and Amherstburg), presented by the Legion Riders in support of the local Legion. Shop local, support our veterans. Vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Legion vendors market\nVendor types wanted: Vendors\nOrganizer: RCL Branch 594 Legion Riders\nHow to apply: See the source post\nSource: https://facebook.com/groups/2320917288223463/permalink/4630846020563900/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
