@@ -2839,8 +2839,8 @@ window.EVENTS_REFRESH = [
   "location": "Union Community Centre, 6068 Bell St, Union, ON",
   "city": "Union",
   "region": "London & Area",
-  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
+  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds support the organizer's stated fundraiser cause.\nHow to apply: Email braffsevents@hotmail.com or message Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "$40 indoor / $35 outdoor / $55 kitchen",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3393,8 +3393,8 @@ window.EVENTS_REFRESH = [
   "location": "Union Community Centre, 6068 Bell St, Union, ON",
   "city": "Union",
   "region": "London & Area",
-  "description": "Christmas in July vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a Christmas display, special visitors through the day and a face painter. Fun for the whole family.\nListing type: Vendor market\nTheme: Christmas in July\nHours: 10:00 AM - 3:00 PM\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
+  "description": "Christmas in July vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a Christmas display, special visitors through the day and a face painter. Fun for the whole family.\nListing type: Vendor market\nTheme: Christmas in July\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds support the organizer's stated fundraiser cause.\nHow to apply: Email braffsevents@hotmail.com or message Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "$40 indoor / $35 outdoor / $55 kitchen",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3549,8 +3549,8 @@ window.EVENTS_REFRESH = [
   "location": "Union Community Centre, 6068 Bell St, Union, ON",
   "city": "Union",
   "region": "London & Area",
-  "description": "Summerween vendors market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a spooky display, trick or treating, music and vendors inside and out.\nListing type: Vendor market\nTheme: Summerween\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor and outdoor\nHow-to-apply: Vendor applications through Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
-  "fees": "",
+  "description": "Summerween vendors market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a spooky display, trick or treating, music and vendors inside and out.\nListing type: Vendor market\nTheme: Summerween\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor and outdoor\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds support the organizer's stated fundraiser cause.\nHow to apply: Email braffsevents@hotmail.com or message Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "fees": "$40 indoor / $35 outdoor / $55 kitchen",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
