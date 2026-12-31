@@ -93,17 +93,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "New Years, New Cheers",
-  "date": "2027-01-02",
-  "time": "12 p.m.–5 p.m.",
-  "location": "Journey Centre of Grey, Owen Sound, ON",
-  "city": "Owen Sound",
-  "region": "Rest of Ontario",
-  "description": "New Years, New Cheers is a winter market in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Shoppers can browse local vendors and find a little something for themselves after all the holiday shopping.\nListing type: Vendor call\nHours: Saturday 12:00 PM - 5:00 PM\nTheme: Winter market\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/artsandcraftsvendors/permalink/29416247004709952/\nFee: $50",
-  "fees": "$50",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Something New Saturday Vendor Market",
   "date": "2027-01-02",
   "time": "9 a.m.–4:30 p.m.",
@@ -723,6 +712,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
   "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "New Years, New Cheers",
+  "date": "2027-01-31",
+  "time": "12 p.m.–5 p.m.",
+  "location": "Journey Centre of Grey, 910 2nd Ave. E., Owen Sound, ON",
+  "city": "Owen Sound",
+  "region": "Rest of Ontario",
+  "description": "New Years, New Cheers is a winter market in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Shoppers can browse local vendors and find a little something for themselves after all the holiday shopping.\nListing type: Vendor call\nHours: Sunday 12:00 PM - 5:00 PM\nTheme: Winter market\nSetting: Indoor\nTables: Bring your own 6-ft table\nVendor insurance is not required for this event. Spaces are very limited, assigned first to pay.\nFee: $50 per table space\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/new-years-new-cheers-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/artsandcraftsvendors/permalink/29416247004709952/\n",
+  "fees": "$50 per table space",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2894,8 +2894,8 @@ window.EVENTS_REFRESH = [
   "location": "Bayshore Community Centre, Rutherford Room, Owen Sound, ON",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "Wet Your Plants is a spring expo in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc, held at the Bayshore Community Centre (Rutherford Room). Vendor applications are open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Spring expo\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
-  "fees": "",
+  "description": "Wet Your Plants is a spring expo in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc, held at the Bayshore Community Centre (Rutherford Room). Vendor applications are open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Spring expo\nTables: 6-foot table\nFee: $65 per 6-foot table\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/wet-your-plants-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "$65 per 6-foot table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3060,8 +3060,8 @@ window.EVENTS_REFRESH = [
   "location": "Julie McArthur Regional Recreation Centre, West Ice Pad, Owen Sound, ON",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "Horror North is a horror convention in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc, held at the Julie McArthur Regional Recreation Centre (West Ice Pad). Early vendor sign-up is open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Horror convention\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
-  "fees": "",
+  "description": "Horror North is a horror convention in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc, held at the Julie McArthur Regional Recreation Centre (West Ice Pad). Early vendor sign-up is open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Horror convention\nAll vendors must carry insurance listing the City of Owen Sound as additional insured. Food vendors must complete a Public Health Special Events form.\nFee: $80\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/horror-north-horror-convention-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "$80",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3338,8 +3338,8 @@ window.EVENTS_REFRESH = [
   "location": "Kelso Beach, Owen Sound, ON",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "Friendsapalooza is a summer festival on the waterfront at Kelso Beach in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Vendor spots start at 10x10; food vendors must complete a Public Health Special Events form, and vendors must carry insurance listing the City of Owen Sound as additional insured.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Summer festival\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
-  "fees": "",
+  "description": "Friendsapalooza is a summer festival on the waterfront at Kelso Beach in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Vendor spots start at 10x10; food vendors must complete a Public Health Special Events form, and vendors must carry insurance listing the City of Owen Sound as additional insured.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: Summer festival\nVendor spots start at 10x10.\nFee: $65\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/friendsapalooza-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "$65",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3622,12 +3622,12 @@ window.EVENTS_REFRESH = [
  {
   "title": "Arts, Actually",
   "date": "2027-09-18",
-  "time": "10 a.m.–4 p.m.",
-  "location": "Owen Sound, ON",
+  "time": "10 a.m.–6 p.m.",
+  "location": "Kelso Beach, Owen Sound, ON",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "Arts, Actually is a showcase for local artists in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Vendor applications are open; the venue has not been published yet.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nTheme: A showcase for local artists\nHow-to-apply: Vendor applications on the organizer website (georgiansunseteventsinc.ca) or by email\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
-  "fees": "",
+  "description": "Arts, Actually is an outdoor showcase for local artists at Kelso Beach in Owen Sound, part of the 2027 event series from Georgian Sunset Events Inc. Vendor applications are open.\nListing type: Vendor call\nHours: 10:00 AM - 6:00 PM\nTheme: A showcase for local artists\nSetting: Outdoor\nNo MLM for this event. All vendors must carry or obtain an insurance policy.\nFee: $45 (10x10) / $75 (10x20)\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/arts-actually-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "$45 (10x10) / $75 (10x20)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3770,8 +3770,8 @@ window.EVENTS_REFRESH = [
   "location": "Harrison Park, Owen Sound, ON",
   "city": "Owen Sound",
   "region": "Rest of Ontario",
-  "description": "Haunt at Harrison returns to Harrison Park in Owen Sound for a second year (billed as Haunt at Harrison II - Freakshow), part of the 2027 event series from Georgian Sunset Events Inc. The event runs three days, Friday October 22 to Sunday October 24, 2027. Vendor applications are coming soon.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM daily (hours not yet published by the organizer)\nHow-to-apply: Vendor applications coming soon on the organizer website (georgiansunseteventsinc.ca)\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
-  "fees": "not published - contact organizer",
+  "description": "Haunt at Harrison returns to Harrison Park in Owen Sound for a second year (billed as Haunt at Harrison II - Freakshow), part of the 2027 event series from Georgian Sunset Events Inc. The event runs three days, Friday October 22 to Sunday October 24, 2027. Vendor applications are now open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM daily (hours not yet published by the organizer)\nVendor applications are now open. Vendor fee not published on the organizer event page.\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/haunt-at-harrison-ii-freakshow-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
