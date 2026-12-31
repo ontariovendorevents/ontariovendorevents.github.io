@@ -1024,6 +1024,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Cupid's Vendors Market",
+  "date": "2027-02-13",
+  "time": "Time not listed",
+  "location": "Moose Lodge, 6 Weston St, London, ON",
+  "city": "London",
+  "region": "London & Area",
+  "description": "Cupid's Vendors Market at Moose Lodge in London. Vendor fee was not stated in the organizer's post.\nListing type: Vendor call\nHours: 10:00 AM - 2:00 PM\nTheme: Valentine's\nHow to apply: Email rosa46mariaa@gmail.com\nSource: https://facebook.com/groups/524928052267953/permalink/1658329898927757/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Eastern Ontario Craft & Gift Valentine Market",
   "date": "2027-02-13",
   "time": "Time not listed",
@@ -1523,6 +1534,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "Weekend flea market in Courtice, open every Saturday and Sunday year-round, with indoor barns and an outdoor market opening spring 2027. Vendor booths available for Jan-Feb 2027: buy one month, get the second half price. Food vendors wanted.\nListing type: Vendor call\nTheme: Weekend flea market\nVendor types wanted: Flea market and food vendors\nOrganizer: Courtice Flea Market\nSetting: Indoor\nFee: Booths starting at $210/month\nHow to apply: Text the market using the number in the source post\nSource: https://www.facebook.com/courticefleamarket/posts/pfbid0sDf2BwHH4ikfVXgkcTWGhXJJ1KP4YN1jp94rECY7WyPP8FebiUHw5GsmtQ23cFEvl",
   "fees": "Booths starting at $210/month",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Cupid's Vendors Market",
+  "date": "2027-02-27",
+  "time": "Time not listed",
+  "location": "Moose Lodge, 6 Weston St, London, ON",
+  "city": "London",
+  "region": "London & Area",
+  "description": "Cupid's Vendors Market at Moose Lodge in London. Vendor fee was not stated in the organizer's post.\nListing type: Vendor call\nHours: 10:00 AM - 2:00 PM\nTheme: Valentine's\nHow to apply: Email rosa46mariaa@gmail.com\nSource: https://facebook.com/groups/524928052267953/permalink/1658329898927757/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2545,6 +2567,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Toronto Art Crawl — Spring Pop Up",
+  "date": "2027-04-18",
+  "time": "Time not listed",
+  "location": "The Great Hall, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Toronto Art Crawl 2027 series event. Booths from $265 + HST; $50 off registration if applied by December 31, 2026.\nListing type: Vendor call\nTheme: Art\nOrganizer: Toronto Art Crawl\nFee: Booths from $265 + HST\nHow to apply: https://torontoartcrawl.com\nSource: https://facebook.com/groups/524928052267953/permalink/1657985552295525/",
+  "fees": "Booths from $265 + HST",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "FanCon Niagara",
   "date": "2027-04-24",
   "time": "10 a.m.–4 p.m.",
@@ -2899,6 +2932,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "South Ruscom Gardens Plant Sale & Vendor Market",
+  "date": "2027-05-15",
+  "time": "Time not listed",
+  "location": "South Ruscom Gardens, 2745 South Middle Rd, Ruscom, ON",
+  "city": "",
+  "region": "Rest of Ontario",
+  "description": "Annual plant sale and vendor market at South Ruscom Gardens. Garden-based vendors wanted.\nListing type: Vendor call\nTheme: Plants / garden\nVendor types wanted: Garden-based vendors\nFee: $20\nHow to apply: See source post\nSource: https://facebook.com/groups/548551389577347/permalink/1827870098312130/",
+  "fees": "$20",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "A Glow of Love Vendor Market",
   "date": "2027-05-16",
   "time": "10 a.m.–6 p.m.",
@@ -3062,6 +3106,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Toronto Art Crawl — Liberty Village Art Crawl",
+  "date": "2027-06-12",
+  "time": "Time not listed",
+  "location": "The Bentway, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Toronto Art Crawl 2027 series event. Booths from $265 + HST; $50 off registration if applied by December 31, 2026.\nListing type: Vendor call\nTheme: Art\nOrganizer: Toronto Art Crawl\nFee: Booths from $265 + HST\nHow to apply: https://torontoartcrawl.com\nSource: https://facebook.com/groups/524928052267953/permalink/1657985552295525/",
+  "fees": "Booths from $265 + HST",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3675,6 +3730,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Toronto Art Crawl — The Urban Exhibit",
+  "date": "2027-09-11",
+  "time": "Time not listed",
+  "location": "The Bentway, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Toronto Art Crawl 2027 series event. Booths from $265 + HST; $50 off registration if applied by December 31, 2026.\nListing type: Vendor call\nTheme: Art\nOrganizer: Toronto Art Crawl\nFee: Booths from $265 + HST\nHow to apply: https://torontoartcrawl.com\nSource: https://facebook.com/groups/524928052267953/permalink/1657985552295525/",
+  "fees": "Booths from $265 + HST",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Arts, Actually",
   "date": "2027-09-18",
   "time": "10 a.m.–6 p.m.",
@@ -4015,6 +4081,17 @@ window.EVENTS_REFRESH = [
   "region": "Durham Region",
   "description": "The Whiskey & Walnut Sunday Market has moved to Watson Farms in Bowmanville for 2027, with more space, more dates and a farm setting. The 2027 season at Watson Farms (at Basketful Farms) includes a Sunday Market every other Sunday from June 13 to October 3, Weekend Markets (Sat & Sun) on June 26-27, July 24-25, Aug 21-22 and Sept 18-19, and a Holiday Market on Dec 4-5.\nThe Holiday Market runs Dec 4-5 with indoor and outdoor vendor spaces.\nHours: 10:00 AM - 4:00 PM (hours not yet published by the organizer)\nListing type: Vendor call\nVendor types wanted: Makers, creators and small shops\nSetting: Indoor and outdoor\nHow-to-apply: Apply online at https://whiskeyandwalnutvendors.org\nSource: https://facebook.com/groups/1013767978664673/permalink/40571822955765684/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Toronto Art Crawl — Christmas Pop Up",
+  "date": "2027-12-05",
+  "time": "Time not listed",
+  "location": "The Great Hall, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "Toronto Art Crawl 2027 series event. Booths from $265 + HST; $50 off registration if applied by December 31, 2026.\nListing type: Vendor call\nTheme: Art\nOrganizer: Toronto Art Crawl\nFee: Booths from $265 + HST\nHow to apply: https://torontoartcrawl.com\nSource: https://facebook.com/groups/524928052267953/permalink/1657985552295525/",
+  "fees": "Booths from $265 + HST",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
