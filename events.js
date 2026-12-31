@@ -3460,8 +3460,8 @@ window.EVENTS_REFRESH = [
   "location": "River Mill Park, Huntsville, ON",
   "city": "Huntsville",
   "region": "Rest of Ontario",
-  "description": "Christmas in July vendors market at River Mill Park in Huntsville, with Santa and music. Youth vendors under 13 welcome. Event hours were not published in the organizer's post.\nListing type: Vendor market\nTheme: Christmas in July\nOrganizer: Handmade Haven Group\nFee: Youth 5x5 $35, 10x10 $65, 20x10 $95\nHow to apply: Message the organizer (Handmade Haven Group) to apply",
-  "fees": "Youth 5x5 $35, 10x10 $65, 20x10 $95",
+  "description": "Christmas in July vendors market at River Mill Park in Huntsville, with Santa and music. Youth vendors under 13 welcome. Vendors supply their own tables, chairs and tents. Event hours were not published in the organizer's post.\nListing type: Vendor market\nTheme: Christmas in July\nOrganizer: Handmade Haven Group\nFee: Youth (half size) $35, 10x10 $65, 20x10 $95\nTables: Bring your own\nHow to apply: Message the organizer (Handmade Haven Group) to apply",
+  "fees": "Youth (half size) $35, 10x10 $65, 20x10 $95",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
