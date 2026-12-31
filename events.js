@@ -3432,6 +3432,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Christmas in July Vendors Market",
+  "date": "2027-07-31",
+  "time": "Time not listed",
+  "location": "River Mill Park, Huntsville, ON",
+  "city": "Huntsville",
+  "region": "Rest of Ontario",
+  "description": "Christmas in July vendors market at River Mill Park in Huntsville, with Santa and music. Youth vendors under 13 welcome. Event hours were not published in the organizer's post.\nListing type: Vendor market\nTheme: Christmas in July\nOrganizer: Handmade Haven Group\nFee: Youth 5x5 $35, 10x10 $65, 20x10 $95\nHow to apply: Message the organizer (Handmade Haven Group) to apply",
+  "fees": "Youth 5x5 $35, 10x10 $65, 20x10 $95",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Whiskey & Walnut Courtice Sunday Market",
   "date": "2027-08-01",
   "time": "Time not listed",
