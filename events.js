@@ -2500,6 +2500,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Mother's Day Spring Market",
+  "date": "2027-04-17",
+  "time": "Time not listed",
+  "location": "Royal Canadian Legion Branch 110, 19 Quinte Street, Trenton, ON",
+  "city": "Trenton",
+  "region": "Kingston & Area",
+  "description": "Mother's Day spring market from Mooring Markets at Royal Canadian Legion Branch 110 in Trenton. Vendor applications open, due February 5, 2027, via the organizer's website; no vendor fee was published there when checked.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nTheme: Mother's Day\nApplication deadline: February 5, 2027\nOrganizer: Mooring Markets\nHow to apply: https://www.mooringmarkets.ca\nSource: https://facebook.com/groups/524928052267953/permalink/1658338872260193/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-04-17",
   "time": "9 a.m.–1 p.m.",
@@ -2645,6 +2656,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Mother's Day Spring Market",
+  "date": "2027-05-01",
+  "time": "Time not listed",
+  "location": "Niagara Pen Centre, 221 Glendale Ave, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "Mother's Day market from Events Connected Canada, held inside Niagara Pen Centre by the Shoppers Drug Mart during mall hours. Vendor applications are on the organizer's website; the application form requires sign-in, so the vendor fee could not be verified.\nListing type: Vendor call\nHours: During mall hours\nTheme: Mother's Day\nSetting: Indoor\nOrganizer: Events Connected Canada\nHow to apply: https://eventsconnectedcanada.ca/vendors-apply-here\nSource: https://www.facebook.com/groups/ontariovendorandartisanmarkets/permalink/29413890628282085/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-05-01",
   "time": "9 a.m.–1 p.m.",
@@ -2708,6 +2730,17 @@ window.EVENTS_REFRESH = [
   "region": "Niagara Region",
   "description": "Third annual Craft Stash to Cash Sale in St. Catharines — a destash market where vendors sell their extra craft supplies, like a giant indoor garage sale for crafters. There are 35 table spots; hours were not stated in the post.\nListing type: Vendor call\nTheme: Craft supply destash sale\nVendor types wanted: Vendors selling extra craft supplies and materials\nHow-to-apply: https://forms.gle/WjabALEDbticAuH48\nSource: https://facebook.com/groups/647247322686478/permalink/2377431349668058/\nFee: $40-$45 per table",
   "fees": "$40-$45 per table",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Mother's Day Spring Market",
+  "date": "2027-05-02",
+  "time": "Time not listed",
+  "location": "Niagara Pen Centre, 221 Glendale Ave, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "Mother's Day market from Events Connected Canada, held inside Niagara Pen Centre by the Shoppers Drug Mart during mall hours. Vendor applications are on the organizer's website; the application form requires sign-in, so the vendor fee could not be verified.\nListing type: Vendor call\nHours: During mall hours\nTheme: Mother's Day\nSetting: Indoor\nOrganizer: Events Connected Canada\nHow to apply: https://eventsconnectedcanada.ca/vendors-apply-here\nSource: https://www.facebook.com/groups/ontariovendorandartisanmarkets/permalink/29413890628282085/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3532,6 +3565,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "2nd Annual Niagara Butter Tart Festival",
+  "date": "2027-08-28",
+  "time": "Time not listed",
+  "location": "Niagara Pen Centre, 221 Glendale Ave, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "Second annual Niagara Butter Tart Festival from Events Connected Canada, held inside Niagara Pen Centre by the Shoppers Drug Mart during mall hours. Vendor applications are on the organizer's website; the application form requires sign-in, so the vendor fee could not be verified.\nListing type: Vendor call\nHours: During mall hours\nTheme: Butter tart festival\nSetting: Indoor\nOrganizer: Events Connected Canada\nHow to apply: https://eventsconnectedcanada.ca/vendors-apply-here\nSource: https://eventsconnectedcanada.ca/vendors-apply-here",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Bothwell Country Market",
   "date": "2027-08-28",
   "time": "9 a.m.–3 p.m.",
@@ -3540,6 +3584,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "2nd Annual Niagara Butter Tart Festival",
+  "date": "2027-08-29",
+  "time": "Time not listed",
+  "location": "Niagara Pen Centre, 221 Glendale Ave, St. Catharines, ON",
+  "city": "St. Catharines",
+  "region": "Niagara Region",
+  "description": "Second annual Niagara Butter Tart Festival from Events Connected Canada, held inside Niagara Pen Centre by the Shoppers Drug Mart during mall hours. Vendor applications are on the organizer's website; the application form requires sign-in, so the vendor fee could not be verified.\nListing type: Vendor call\nHours: During mall hours\nTheme: Butter tart festival\nSetting: Indoor\nOrganizer: Events Connected Canada\nHow to apply: https://eventsconnectedcanada.ca/vendors-apply-here\nSource: https://eventsconnectedcanada.ca/vendors-apply-here",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
