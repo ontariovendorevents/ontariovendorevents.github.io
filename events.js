@@ -48,17 +48,6 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
-  "title": "Imagine Cinemas Vendor Market",
-  "date": "2026-12-29",
-  "time": "5 p.m.–10 p.m.",
-  "location": "Imagine Cinemas, London, ON",
-  "city": "London",
-  "region": "London & Area",
-  "description": "Vendor Market at Imagine Cinemas in London — after the success of the Halloween Market, the cinema is hosting a vendor market through December: every Tuesday (Dec 1, 8, 15, 22 and 29) from 5:00 PM to 10:00 PM, plus Saturday December 19 and Sunday December 20 from 5:00 PM to 10:00 PM for the opening weekend of Dune: Part Three and Avengers: Doomsday. There are no vendor fees. Lots of returning vendors, and new creators are welcome to join. This listing is one date in the series — every date in the series is listed separately.\nListing type: Vendor call\nTheme: Christmas / movie opening weekend\nHours: 5:00 PM - 10:00 PM\nVendor types wanted: All vendor types and creators\nHow to apply: see the source post\nSource: https://facebook.com/groups/294630007646067/permalink/2739552403153803/",
-  "fees": "Free",
-  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
- },
- {
   "title": "Ottawa Christmas Market — New Year's Eve",
   "date": "2026-12-31",
   "endDate": "2027-01-01",
@@ -100,7 +89,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -189,7 +178,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -311,7 +300,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -489,7 +478,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -511,7 +500,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -689,7 +678,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -899,7 +888,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1097,7 +1086,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1131,7 +1120,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1219,7 +1208,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1376,7 +1365,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1602,7 +1591,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1850,7 +1839,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2020,7 +2009,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2042,7 +2031,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2097,7 +2086,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 12:00 PM - 4:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2252,7 +2241,7 @@ window.EVENTS_REFRESH = [
   "city": "Hamilton",
   "region": "Hamilton",
   "description": "Weekly Saturday vendor market inside the Something New retail store in Hamilton. Local makers, bakers, jewellery, beauty, crafts, gifts, kids' items, home décor and more are welcome; join for all or part of the day.\nListing type: Vendor call\nTheme: Saturday vendor market\nVendor types wanted: Local makers and small businesses\nOrganizer: Something New\nSetting: Indoor\nFee: $45 per table\nHow to apply: https://forms.gle/2n4QMdztaSnynduk9\nSource: https://somethingnewhamilton.ca/",
-  "fees": "$45 per table",
+  "fees": "$45/table",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2396,7 +2385,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2451,7 +2440,7 @@ window.EVENTS_REFRESH = [
   "city": "Port Perry",
   "region": "Durham Region",
   "description": "Marie Bestie's indoor craft show at the Latcham Centre on the Port Perry waterfront. Artisans and vendors are being accepted. Guide dogs and wheelchair accessible.\nListing type: Vendor call\nOrganizer: Marie Bestie\nTheme: Handmade\nVendor types wanted: Artisans and vendors\nHours: 10:00 AM - 2:00 PM\nAdmission: Free\nHow-to-apply: Email or Facebook DM the organizer\nSource: Organizer flyer\nFee: $50–$80 (range — confirm with organizer)\nSetting: Indoor\nAccessibility: Guide dogs and wheelchair accessible",
-  "fees": "$50–$80 (range — confirm with organizer)",
+  "fees": "8-ft table $50 (limited-time promotion)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2839,7 +2828,7 @@ window.EVENTS_REFRESH = [
   "location": "Union Community Centre, 6068 Bell St, Union, ON",
   "city": "Union",
   "region": "London & Area",
-  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Email braffsevents@hotmail.com or message Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Message Braffs Events on Facebook (or email the organizer — address in the source post)\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
   "fees": "$40 indoor / $35 outdoor / $55 kitchen",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -2983,7 +2972,7 @@ window.EVENTS_REFRESH = [
   "location": "Kingston Shrine Club, 3260 Princess St, Kingston, ON",
   "city": "Kingston",
   "region": "Kingston & Area",
-  "description": "RJ Vendor Events pet expo and education experience at the Kingston Shrine Club in Kingston. An experience and wellness-focused event with shopping, workshops and educational demonstrations; proudly supporting the Kingston Humane Society. Pet-themed event for people — no live animals permitted inside the venue. Vendors, exhibitors, presenters and sponsors wanted.\nListing type: Vendor call\nTheme: Pet expo\nVendor types wanted: Pet products/services, vets, nutrition, trainers, groomers, rescues, aquarium/reptile/bird/small-animal specialists, pet wellness/insurance, pet-themed artisans; workshop/demo presenters\nOrganizer: RJ Vendor Events\nFee: $60/space\nTables: Included — 6 ft table, chairs included\nVendor liability insurance is covered by the organizer.\nOrganizer says a sponsor will likely offer pet CPR training — not guaranteed.\nHow to apply: Message RJ Vendor Events or email rjvendorevents@gmail.com\nSource: https://facebook.com/groups/5890644044305426/permalink/29769146052695224/",
+  "description": "RJ Vendor Events pet expo and education experience at the Kingston Shrine Club in Kingston. An experience and wellness-focused event with shopping, workshops and educational demonstrations; proudly supporting the Kingston Humane Society. Pet-themed event for people — no live animals permitted inside the venue. Vendors, exhibitors, presenters and sponsors wanted.\nListing type: Vendor call\nTheme: Pet expo\nVendor types wanted: Pet products/services, vets, nutrition, trainers, groomers, rescues, aquarium/reptile/bird/small-animal specialists, pet wellness/insurance, pet-themed artisans; workshop/demo presenters\nOrganizer: RJ Vendor Events\nFee: $60/space\nTables: Included — 6 ft table, chairs included\nVendor liability insurance is covered by the organizer.\nOrganizer says a sponsor will likely offer pet CPR training — not guaranteed.\nHow to apply: Message RJ Vendor Events on Facebook (or email the organizer — address in the source post)\nSource: https://facebook.com/groups/5890644044305426/permalink/29769146052695224/",
   "fees": "$60/space",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3393,7 +3382,7 @@ window.EVENTS_REFRESH = [
   "location": "Union Community Centre, 6068 Bell St, Union, ON",
   "city": "Union",
   "region": "London & Area",
-  "description": "Christmas in July vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a Christmas display, special visitors through the day and a face painter. Fun for the whole family.\nListing type: Vendor market\nTheme: Christmas in July\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Email braffsevents@hotmail.com or message Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "description": "Christmas in July vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a Christmas display, special visitors through the day and a face painter. Fun for the whole family.\nListing type: Vendor market\nTheme: Christmas in July\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Message Braffs Events on Facebook (or email the organizer — address in the source post)\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
   "fees": "$40 indoor / $35 outdoor / $55 kitchen",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3560,7 +3549,7 @@ window.EVENTS_REFRESH = [
   "location": "Union Community Centre, 6068 Bell St, Union, ON",
   "city": "Union",
   "region": "London & Area",
-  "description": "Summerween vendors market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a spooky display, trick or treating, music and vendors inside and out.\nListing type: Vendor market\nTheme: Summerween\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor and outdoor\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Email braffsevents@hotmail.com or message Braffs Events on Facebook\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
+  "description": "Summerween vendors market at Union Community Centre, part of the Braffs Events 2027 lineup in Union, with a spooky display, trick or treating, music and vendors inside and out.\nListing type: Vendor market\nTheme: Summerween\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor and outdoor\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Message Braffs Events on Facebook (or email the organizer — address in the source post)\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
   "fees": "$40 indoor / $35 outdoor / $55 kitchen",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
@@ -3782,7 +3771,7 @@ window.EVENTS_REFRESH = [
   "city": "Owen Sound",
   "region": "Rest of Ontario",
   "description": "Haunt at Harrison returns to Harrison Park in Owen Sound for a second year (billed as Haunt at Harrison II - Freakshow), part of the 2027 event series from Georgian Sunset Events Inc. The event runs three days, Friday October 22 to Sunday October 24, 2027. Vendor applications are now open.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM daily (hours not yet published by the organizer)\nVendor applications are now open. Vendor fee not published on the organizer event page.\nHow to apply: https://georgiansunseteventsinc.ca/pages/events/haunt-at-harrison-ii-freakshow-2027\nOrganizer: Georgian Sunset Events Inc\nSource: https://facebook.com/groups/1013767978664673/permalink/40449112458036735/",
-  "fees": "",
+  "fees": "not published - contact organizer",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3848,7 +3837,7 @@ window.EVENTS_REFRESH = [
   "city": "Bowmanville",
   "region": "Durham Region",
   "description": "Whiskey & Walnut Holiday Artisan Market at Garnet B. Rickard Recreation Complex in Bowmanville. Vendor applications for the 2027 season are open through the organizer's vendor portal.\nListing type: Vendor call\nTheme: Christmas\nHours: Not published\nVendor types wanted: Makers, bakers and creators (hand-crafted / handmade products)\nNote: Applications are reviewed by the organizer; applicants hear back within 14 days. A Featured Vendor Seasons Pass is also offered through the portal.\nHow-to-apply: https://whiskeyandwalnutvendors.org/\nSource: https://whiskeyandwalnutvendors.org/\nFee: $95 vendor / $175 food truck",
-  "fees": "$95 vendor / $175 food truck",
+  "fees": "$90 vendor fee",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
