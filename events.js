@@ -282,6 +282,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "New Years Bliss Indoor Market",
+  "date": "2027-01-16",
+  "time": "9 a.m.–3 p.m.",
+  "location": "The Gathering Grove, 41 Dundas Street East, Napanee, ON",
+  "city": "Napanee",
+  "region": "Kingston & Area",
+  "description": "Indoor makers market at The Gathering Grove in Napanee — handmade gifts, jewellery, treats and home décor from local makers, with hot chocolate and apple cider. Early shopping Friday, January 15, 3–7 PM. Part of a series of 4 monthly markets (book all 4 and save: $110 for the Saturdays, or $160 with the Friday evenings too).\nListing type: Vendor call\nTheme: Indoor makers market\nVendor types wanted: Local makers (handmade gifts, jewellery, treats, home décor)\nOrganizer: The Gathering Grove Makers Market\nFee: $30 Saturday / $45 with Friday evening\nHow to apply: Book at https://family-tree-treasures-and-treats.odoo.com/event/new-years-bliss-indoor-market-1/register\nSource: https://facebook.com/groups/294630007646067/permalink/2806856376423405/",
+  "fees": "$30 Saturday / $45 with Friday evening",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-01-16",
   "time": "9 a.m.–1 p.m.",
@@ -933,6 +944,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Atom Econ presents Winter Wonderland, a vendor market in Thunder Bay. Free admission. Venue and hours as published for this date.\nListing type: Vendor call\nOrganizer: Atom Econ\nHours: 8:00 AM - 1:30 PM\nAdmission: Free\nTables: Included — 6 ft table, 2 chairs\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nApply: https://docs.google.com/forms/d/e/1FAIpQLSdp6_MPo2YT3nyH7OmnvVrH9HLa1pYAEaLHJo9JGMJzlpINUw/viewform\nFee: $50 per table + tax",
   "fees": "$50 per table + tax",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Belleville Collectors Showcase",
+  "date": "2027-02-07",
+  "time": "10 a.m.–3 p.m.",
+  "location": "34 Wallbridge Loyalist Road, Belleville, ON",
+  "city": "Belleville",
+  "region": "Kingston & Area",
+  "description": "Collectors showcase presented by Curtis Collectibles in Belleville — Hot Wheels, Marvel Legends, Star Wars, Pokémon, action figures, die cast cars, toys, collectibles, trading cards and more. Admission: $2 donation to the Humane Society of Hastings Prince Edward; kids under 10 free. Vendor tables/space available; vendor fee not stated in the post.\nListing type: Vendor call\nTheme: Collectors showcase\nVendor types wanted: Collectibles vendors (toys, trading cards, die cast, action figures)\nOrganizer: Curtis Collectibles\nHow to apply: Email darryl@curtiscollectibles.com\nSource: https://facebook.com/groups/324696529374001/permalink/1708944400949200/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
