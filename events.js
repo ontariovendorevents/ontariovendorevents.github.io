@@ -2422,6 +2422,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Craftadian Hamilton Spring Market",
+  "date": "2027-04-03",
+  "time": "Time not listed",
+  "location": "McMaster Innovation Park, 175 Longwood Road S, Hamilton, ON",
+  "city": "Hamilton",
+  "region": "Hamilton",
+  "description": "Curated handmade market by Craftadian at McMaster Innovation Park in Hamilton, with 75+ Canadian makers, artisans and designers. Tickets $5 online or $6 at the door, free parking. Juried show: products must be handmade, made in Canada and made by the applicant. Spring application deadline January 30, 2027; applicants notified by February 15, 2027.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Handmade market\nOrganizer: Craftadian\nFee: $172-$215 + HST\nHow to apply: https://www.craftadian.ca/spring-2027-applications/\nSource: https://www.craftadian.ca/spring-2027-applications/",
+  "fees": "$172-$215 + HST",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Eastern Ontario Craft & Gift Market",
   "date": "2027-04-03",
   "time": "Time not listed",
@@ -2719,6 +2730,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Craftadian Burlington Spring Market",
+  "date": "2027-05-01",
+  "time": "Time not listed",
+  "location": "Ron Joyce Centre, 4350 South Service Rd, Burlington, ON",
+  "city": "Burlington",
+  "region": "Halton Region",
+  "description": "Curated handmade market by Craftadian at Ron Joyce Centre in Burlington, with 60+ Canadian makers, artisans and designers. Tickets $5 online or $6 at the door, free parking. Juried show: products must be handmade, made in Canada and made by the applicant. Spring application deadline January 30, 2027; applicants notified by February 15, 2027.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Handmade market\nOrganizer: Craftadian\nFee: $172-$215 + HST\nHow to apply: https://www.craftadian.ca/spring-2027-applications/\nSource: https://www.craftadian.ca/spring-2027-applications/",
+  "fees": "$172-$215 + HST",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3995,6 +4017,18 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Craftadian Burlington Holiday Market",
+  "date": "2027-11-06",
+  "endDate": "2027-11-07",
+  "time": "Time not listed",
+  "location": "Ron Joyce Centre, 4350 South Service Rd, Burlington, ON",
+  "city": "Burlington",
+  "region": "Halton Region",
+  "description": "Curated handmade holiday market by Craftadian at Ron Joyce Centre in Burlington, running Saturday November 6 and Sunday November 7, 2027, 10:00 AM - 4:00 PM each day, with different vendors each day. Holiday vendor applications were not yet open when checked January 1, 2027 (deadline to be posted when applications go live).\nListing type: Shopper event\nHours: 10:00 AM - 4:00 PM\nTheme: Christmas / handmade market\nOrganizer: Craftadian\nSource: https://www.craftadian.ca/general-terms-and-conditions/",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "CURIO Mystic Expo — Peterborough",
   "date": "2027-11-13",
   "time": "Time not listed",
@@ -4158,6 +4192,18 @@ window.EVENTS_REFRESH = [
   "region": "Toronto",
   "description": "Toronto Art Crawl 2027 series event. Booths from $265 + HST; $50 off registration if applied by December 31, 2026.\nListing type: Vendor call\nTheme: Art\nOrganizer: Toronto Art Crawl\nFee: Booths from $265 + HST\nHow to apply: https://torontoartcrawl.com\nSource: https://facebook.com/groups/524928052267953/permalink/1657985552295525/",
   "fees": "Booths from $265 + HST",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Craftadian Hamilton Holiday Market",
+  "date": "2027-12-11",
+  "endDate": "2027-12-12",
+  "time": "Time not listed",
+  "location": "McMaster Innovation Park, 175 Longwood Road S, Hamilton, ON",
+  "city": "Hamilton",
+  "region": "Hamilton",
+  "description": "Curated handmade holiday market by Craftadian at McMaster Innovation Park in Hamilton, running Saturday December 11 and Sunday December 12, 2027, 10:00 AM - 4:00 PM each day, with different vendors each day. Holiday vendor applications were not yet open when checked January 1, 2027 (deadline to be posted when applications go live).\nListing type: Shopper event\nHours: 10:00 AM - 4:00 PM\nTheme: Christmas / handmade market\nOrganizer: Craftadian\nSource: https://www.craftadian.ca/general-terms-and-conditions/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
