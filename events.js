@@ -1447,6 +1447,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Durham Culture Fest & Family Fun Day",
+  "date": "2027-02-21",
+  "time": "Time not listed",
+  "location": "Chestnut Hill Developments Recreation Complex, 1867 Valley Farm Road, Pickering, ON",
+  "city": "Pickering",
+  "region": "Durham Region",
+  "description": "Durham Culture Fest & Family Fun Day presented by Shopping It Local at Chestnut Hill Developments Recreation Complex in Pickering. Doors 11 AM. Vendor package includes a 6ft/8ft table with black tablecloth and 2 chairs. Cooked food vendors $459 including kitchen access (limited, 4 spots).\nListing type: Vendor call\nHours: 11:00 AM - 6:00 PM\nTheme: Culture fest / family fun day\nOrganizer: Shopping It Local\nFee: $175 early bird / $225 regular\nHow to apply: https://tally.so/r/o9oo25\nSource: https://tally.so/r/o9oo25",
+  "fees": "$175 early bird / $225 regular",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "JV Events Retro Expo",
   "date": "2027-02-21",
   "time": "10 a.m.–3 p.m.",
@@ -2397,6 +2408,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Signs of Spring Craft Show at University Centre, University of Guelph. Free admission.\nHours: Friday Apr 2 and Saturday Apr 3, 2027, 10 AM-7 PM both days.\nVendor applications open January 2027; 2027 vendor fee not yet published checked Dec 20, 2026.\nListing type: Vendor market\nOrganizer: University Centre Services\nHow to apply: https://www.signsofspring.ca/\nSource: https://www.signsofspring.ca/",
   "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CURIO Mystic Expo — Newcastle",
+  "date": "2027-04-03",
+  "time": "Time not listed",
+  "location": "Newcastle Village Community Hall, 20 King Avenue West, Newcastle, ON",
+  "city": "Newcastle",
+  "region": "Durham Region",
+  "description": "CURIO Mystic Expo in Newcastle, a curated marketplace of metaphysical retailers, mystical makers, artisans and sellers of magical and unusual treasures, presented by Mystic Avenue (organizers of the Northumberland Witch Walk). Free public admission. Exhibitor applications are reviewed; reader spaces were filled for Newcastle. Venue/hours for Belleville and Peterborough were not published on the organizer site when checked Jan 1, 2027.\nListing type: Vendor call\nTheme: Mystic / metaphysical expo\nVendor types wanted: Metaphysical retailers, mystical makers, artisans, intuitive practitioners\nOrganizer: Mystic Avenue\nFee: $150 6ft table / $200 10x10 booth\nHow to apply: https://www.curiomysticexpo.ca/vendor-application\nSource: https://www.curiomysticexpo.ca/vendor-application",
+  "fees": "$150 6ft table / $200 10x10 booth",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -3353,6 +3375,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "CURIO Mystic Expo — Belleville",
+  "date": "2027-07-10",
+  "time": "Time not listed",
+  "location": "Belleville, ON",
+  "city": "Belleville",
+  "region": "Kingston & Area",
+  "description": "CURIO Mystic Expo in Belleville, a curated marketplace of metaphysical retailers, mystical makers, artisans and sellers of magical and unusual treasures, presented by Mystic Avenue (organizers of the Northumberland Witch Walk). Free public admission. Exhibitor applications are reviewed; reader spaces were filled for Newcastle. Venue/hours for Belleville and Peterborough were not published on the organizer site when checked Jan 1, 2027.\nListing type: Vendor call\nTheme: Mystic / metaphysical expo\nVendor types wanted: Metaphysical retailers, mystical makers, artisans, intuitive practitioners\nOrganizer: Mystic Avenue\nFee: $150 6ft table / $200 10x10 booth\nHow to apply: https://www.curiomysticexpo.ca/vendor-application\nSource: https://www.curiomysticexpo.ca/vendor-application",
+  "fees": "$150 6ft table / $200 10x10 booth",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Christmas In July Market (Atom Econ)",
   "date": "2027-07-10",
   "time": "8 a.m.–1:30 p.m.",
@@ -3959,6 +3992,17 @@ window.EVENTS_REFRESH = [
   "region": "Rest of Ontario",
   "description": "Bothwell Country Market is a weekly Saturday country market in Bothwell, running every Saturday from May through October 2027. Vendors wanted for the 2027 season, and food truck vendors are welcome; Mang Jose Street Food is among the food vendors taking part.\nListing type: Vendor call\nHours: Saturdays 9:00 AM - 3:00 PM\nHow-to-apply: Email or call the organizer (contact details in the source post) to book a spot\nSource: https://facebook.com/groups/524928052267953/permalink/1628842815209799/\nFee: $20 donation; food trucks free",
   "fees": "$20 donation; food trucks free",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "CURIO Mystic Expo — Peterborough",
+  "date": "2027-11-13",
+  "time": "Time not listed",
+  "location": "Peterborough, ON",
+  "city": "Peterborough",
+  "region": "Kawarthas and Peterborough",
+  "description": "CURIO Mystic Expo in Peterborough, a curated marketplace of metaphysical retailers, mystical makers, artisans and sellers of magical and unusual treasures, presented by Mystic Avenue (organizers of the Northumberland Witch Walk). Free public admission. Exhibitor applications are reviewed; reader spaces were filled for Newcastle. Venue/hours for Belleville and Peterborough were not published on the organizer site when checked Jan 1, 2027.\nListing type: Vendor call\nTheme: Mystic / metaphysical expo\nVendor types wanted: Metaphysical retailers, mystical makers, artisans, intuitive practitioners\nOrganizer: Mystic Avenue\nFee: $150 6ft table / $200 10x10 booth\nHow to apply: https://www.curiomysticexpo.ca/vendor-application\nSource: https://www.curiomysticexpo.ca/vendor-application",
+  "fees": "$150 6ft table / $200 10x10 booth",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
