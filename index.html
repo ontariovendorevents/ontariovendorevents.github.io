@@ -1532,7 +1532,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · January 1, 2027<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v77 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · January 1, 2027<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v78 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Questions or corrections? <a href="mailto:hello@ontariovendorevents.ca">hello@ontariovendorevents.ca</a></p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
@@ -1554,6 +1554,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v78 — Jan 1, 2027</h3><ul><li>Shareable search links: add <code>?q=</code> plus a word to the homepage address — for example <a href="https://ontariovendorevents.ca/?q=Willow">ontariovendorevents.ca/?q=Willow</a> — and the page opens with that search already filled in and the listings filtered. Typing in the search box updates the address bar, so any search can be copied and shared.</li></ul></section>
         <section class="changelog-entry"><h3>v77 — Dec 30, 2026</h3><ul><li>Organizer names in a listing&rsquo;s expanded details are now clickable when that organizer is in the Organizer Directory — tapping opens the directory and highlights their card with their links and upcoming markets. Organizers not in the directory stay plain text.</li></ul></section>
         <section class="changelog-entry"><h3>v76 — Dec 29, 2026</h3><ul><li>Ontario Vendor Events has a new home at <a href="https://ontariovendorevents.ca/">ontariovendorevents.ca</a>, and our public contact email is now <a href="mailto:hello@ontariovendorevents.ca">hello@ontariovendorevents.ca</a>. Old links redirect here.</li></ul></section>
         <section class="changelog-entry"><h3>v75 — Dec 28, 2026</h3><ul><li><a href="shelf-space/">Shelf Space for Makers</a> adds a 39th shop: The Local Nook in Grimsby (42A Main St W), recruiting vintage vendors starting January 2027 — rent and commission not published, ask the shop.</li></ul></section>
@@ -2764,7 +2765,22 @@
         details.hidden = !willOpen;
       });
 
-      search.addEventListener('input', function () { applyFilters(true); });
+      // Shareable search deep links (v78; Paul Jan 1, 2027):
+      // ?q=Willow pre-fills the search box and filters on load, so
+      // collabs/Stories can point at exact listings. Typing keeps
+      // the URL in sync (replaceState, no history spam) so the
+      // current search is always copyable. The value is only ever
+      // assigned to the input's value property — never innerHTML.
+      function syncSearchUrl() {
+        try {
+          var url = new URL(window.location.href);
+          var value = search.value.trim();
+          if (value) url.searchParams.set('q', value);
+          else url.searchParams.delete('q');
+          window.history.replaceState(null, '', url.toString());
+        } catch (e) { /* file:// or old browser: search still works */ }
+      }
+      search.addEventListener('input', function () { syncSearchUrl(); applyFilters(true); });
       region.addEventListener('change', function () { applyFilters(true); });
       city.addEventListener('change', function () { applyFilters(true); });
       feeMin.addEventListener('input', function () {
@@ -3017,6 +3033,10 @@
       renderCards();
       buildCollectionChips();
       initializeFeeFilter();
+      try {
+        var deepLinkQuery = new URLSearchParams(window.location.search).get('q');
+        if (deepLinkQuery) search.value = deepLinkQuery.slice(0, 200);
+      } catch (e) { /* no query support: normal unfiltered load */ }
       applyFilters(true);
     })();
   </script>
