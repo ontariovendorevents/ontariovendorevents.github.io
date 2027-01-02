@@ -842,8 +842,8 @@ window.EVENTS_REFRESH = [
   "location": "HQ Sports Bar & Lounge, 1139 Morningside Ave, Toronto, ON",
   "city": "Toronto",
   "region": "Toronto",
-  "description": "5th Annual Lively Up Yuhself celebrating Bob Marley birthday, presented by Shopping It Local at HQ Sports Bar & Lounge, Toronto. Shoppers market with live performances, karaoke and trivia; limited vendor spots. Vendor fee not published — organizer vendor-registration page and Eventbrite checked Jan 2, 2027.\nListing type: Vendor call\nHours: 2:00 PM - 8:00 PM\nTheme: Shoppers market / community celebration\nOrganizer: Shopping It Local\nHow to apply: https://shoppingitlocal.com/pages/vendorregistration\nSource: https://shoppingitlocal.com/pages/events",
-  "fees": "",
+  "description": "5th Annual Lively Up Yuhself celebrating Bob Marley birthday, presented by Shopping It Local at HQ Sports Bar & Lounge, Toronto. Shoppers market with live performances, karaoke and trivia; limited vendor spots. Vendor fee $75; package includes a 6ft table with black tablecloth and 2 chairs.\nListing type: Vendor call\nHours: 2:00 PM - 8:00 PM\nTheme: Shoppers market / community celebration\nOrganizer: Shopping It Local\nFee: $75\nTables: Included\nChairs: Included\nHow to apply: https://tally.so/r/KpLLjD\nSource: https://shoppingitlocal.com/pages/events",
+  "fees": "$75",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -1452,8 +1452,8 @@ window.EVENTS_REFRESH = [
   "location": "Chestnut Hill Developments Recreation Complex, 1867 Valley Farm Road, Pickering, ON",
   "city": "Pickering",
   "region": "Durham Region",
-  "description": "Durham Culture Fest & Family Fun Day presented by Shopping It Local at Chestnut Hill Developments Recreation Complex in Pickering. Doors 11 AM. Vendor package includes a 6ft/8ft table with black tablecloth and 2 chairs. Cooked food vendors $459 including kitchen access (limited, 4 spots).\nListing type: Vendor call\nHours: 11:00 AM - 6:00 PM\nTheme: Culture fest / family fun day\nOrganizer: Shopping It Local\nFee: $175 early bird / $225 regular\nHow to apply: https://tally.so/r/o9oo25\nSource: https://tally.so/r/o9oo25",
-  "fees": "$175 early bird / $225 regular",
+  "description": "Durham Culture Fest & Family Fun Day presented by Shopping It Local at Chestnut Hill Developments Recreation Complex in Pickering. Doors 11 AM. Vendor fees: $125 early bird New Year launch rate until Jan 8, $175 early bird until Jan 31, $225 standard. Vendor package includes a 6ft/8ft table with black tablecloth and 2 chairs. Cooked food vendors $459 including kitchen access (limited, 4 spots).\nListing type: Vendor call\nHours: 11:00 AM - 6:00 PM\nTheme: Culture fest / family fun day\nOrganizer: Shopping It Local\nFee: $125 early bird until Jan 8 / $175 early bird until Jan 31 / $225 standard\nHow to apply: https://tally.so/r/o9oo25\nSource: https://tally.so/r/o9oo25",
+  "fees": "$125 early bird until Jan 8 / $175 early bird until Jan 31 / $225 standard",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
