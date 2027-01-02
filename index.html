@@ -1390,7 +1390,8 @@
           </div>
         </div>
         <form id="rv-form" novalidate>
-          <div class="rv-grid"><div class="rv-field"><label for="rv-market">Market name</label><input id="rv-market" type="text" required /></div><div class="rv-field"><label for="rv-date">Date you attended</label><input id="rv-date" type="date" required /></div><div class="rv-field"><label for="rv-town">Town / city</label><input id="rv-town" type="text" required /></div></div>
+          <div class="rv-past-listing" id="rv-past-tmms"><strong>Past / review-only:</strong> TMMS Christmas Boutique — Sat Nov 21, 2026, Lamplighter Inn, London. Fee: $285.50 (vendor-reported). Not an upcoming vendor call. <button type="button" id="rv-prefill-tmms">Rate this past market</button></div>
+        <div class="rv-grid"><div class="rv-field"><label for="rv-market">Market name</label><input id="rv-market" type="text" list="rv-market-list" required /><datalist id="rv-market-list"><option value="TMMS Christmas Boutique" label="Nov 21, 2026 · Lamplighter Inn, London · Past / review-only"></option></datalist></div><div class="rv-field"><label for="rv-date">Date you attended</label><input id="rv-date" type="date" required /></div><div class="rv-field"><label for="rv-town">Town / city</label><input id="rv-town" type="text" required /></div></div>
           <div id="rv-fields-vendor">
             <div class="rv-grid"><div class="rv-field"><label for="rv-v-overall">Overall experience ★</label><select id="rv-v-overall" required><option value="">Choose…</option><option value="1">1 — Poor</option><option value="2">2 — Weak</option><option value="3">3 — Okay</option><option value="4">4 — Good</option><option value="5">5 — Excellent</option></select></div><div class="rv-field"><label for="rv-v-org">Organization &amp; communication ★</label><select id="rv-v-org" required><option value="">Choose…</option><option value="1">1 — Poor</option><option value="2">2 — Weak</option><option value="3">3 — Okay</option><option value="4">4 — Good</option><option value="5">5 — Excellent</option></select></div><div class="rv-field"><label for="rv-v-load">Set-up / load-in &amp; load-out ★</label><select id="rv-v-load" required><option value="">Choose…</option><option value="1">1 — Poor</option><option value="2">2 — Weak</option><option value="3">3 — Okay</option><option value="4">4 — Good</option><option value="5">5 — Excellent</option></select></div><div class="rv-field"><label for="rv-v-traffic">Foot traffic ★</label><select id="rv-v-traffic" required><option value="">Choose…</option><option value="1">1 — Poor</option><option value="2">2 — Weak</option><option value="3">3 — Okay</option><option value="4">4 — Good</option><option value="5">5 — Excellent</option></select></div><div class="rv-field"><label for="rv-v-trafficwords">Foot traffic in words</label><select id="rv-v-trafficwords"><option value="">Choose…</option><option value="Packed">Packed</option><option value="Steady">Steady</option><option value="Slow">Slow</option><option value="Dead">Dead</option></select></div><div class="rv-field"><label for="rv-v-fee">Value for the table fee ★</label><select id="rv-v-fee" required><option value="">Choose…</option><option value="1">1 — Poor</option><option value="2">2 — Weak</option><option value="3">3 — Okay</option><option value="4">4 — Good</option><option value="5">5 — Excellent</option></select></div><div class="rv-field"><label for="rv-v-feeback">Did you make your table fee back?</label><select id="rv-v-feeback" required><option value="">Choose…</option><option value="Yes, comfortably">Yes, comfortably</option><option value="Just barely">Just barely</option><option value="No">No</option><option value="Prefer not to say">Prefer not to say</option></select></div><div class="rv-field"><label for="rv-v-sells">What do you sell?</label><select id="rv-v-sells"><option value="">Choose…</option><option value="Food / drink">Food / drink</option><option value="Candles / wax / home fragrance">Candles / wax / home fragrance</option><option value="Woodwork">Woodwork</option><option value="Jewelry">Jewelry</option><option value="Art / prints">Art / prints</option><option value="Clothing / textiles">Clothing / textiles</option><option value="Plants / garden">Plants / garden</option><option value="Other">Other</option></select></div><div class="rv-field"><label for="rv-v-again">Would you vend at this market again?</label><select id="rv-v-again" required><option value="">Choose…</option><option value="Yes">Yes</option><option value="Maybe">Maybe</option><option value="No">No</option></select></div><div class="rv-field rv-wide"><label for="rv-v-well">One thing the organizer did well</label><textarea id="rv-v-well"></textarea></div><div class="rv-field rv-wide"><label for="rv-v-better">One thing that could be better <span class="rv-note">(private — never posted; shared with the organizer anonymously)</span></label><textarea id="rv-v-better"></textarea></div><div class="rv-field"><label for="rv-v-biz">Your business name <span class="rv-note">(private — never published)</span></label><input id="rv-v-biz" type="text" required /></div><div class="rv-field"><label for="rv-v-email">Your email <span class="rv-note">(private — never published)</span></label><input id="rv-v-email" type="email" required /></div></div>
             <label class="rv-check"><input id="rv-v-attended" type="checkbox" required /> <span>I actually attended this market on this date as a vendor</span></label>
@@ -1532,7 +1533,7 @@
         <span id="legend-events">0 events</span>
       </div>
       <div class="kofi-button"><a href="https://ko-fi.com/evergreenember" target="_blank" rel="noopener noreferrer" aria-label="Support me on Ko-fi (opens in a new tab)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path fill="#fff" d="M3 6.5h13.5v7A5.5 5.5 0 0 1 11 19H8.5A5.5 5.5 0 0 1 3 13.5v-7Z"/><path stroke="#1c211e" stroke-width="1.8" d="M16.5 8h1.25a3.25 3.25 0 0 1 0 6.5H16"/><path fill="#ff5e5b" d="M9.75 15.1 6.5 12a2.15 2.15 0 0 1 3.25-2.8A2.15 2.15 0 0 1 13 12l-3.25 3.1Z"/></svg><span>Support me on Ko-fi</span></a></div>
-      <div class="snapshot">Calendar snapshot · January 2, 2027<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v78 · Changelog</button></div>
+      <div class="snapshot">Calendar snapshot · January 2, 2027<br />Open the full calendar for changes after this time.<br /><button class="version-link" id="changelog-open" type="button" aria-haspopup="dialog">v79 · Changelog</button></div>
       <p class="disclaimer">We do our best to check all of the events, but it still remains on each individual to do their due diligence.</p>
       <p class="credit">Questions or corrections? <a href="mailto:hello@ontariovendorevents.ca">hello@ontariovendorevents.ca</a></p>
       <p class="credit">Ontario Vendor Events is built and curated by <a href="https://linktr.ee/evergreen.n.ember" target="_blank" rel="noopener noreferrer">Evergreen &amp; Ember</a></p>
@@ -1554,6 +1555,7 @@
       </div>
       <div class="changelog-body">
         <p class="changelog-note">Page features and improvements. New event listings aren't logged here — the page always shows the latest from the calendar.</p>
+        <section class="changelog-entry"><h3>v79 — Jan 2, 2027</h3><ul><li>Rate a Market now supports past / review-only listings with prefilled quick links, starting with TMMS Christmas Boutique (Nov 21, 2026, London; fee shown as vendor-reported). Past listings do not count as upcoming markets.</li></ul></section>
         <section class="changelog-entry"><h3>v78 — Jan 1, 2027</h3><ul><li>Shareable search links: add <code>?q=</code> plus a word to the homepage address — for example <a href="https://ontariovendorevents.ca/?q=Willow">ontariovendorevents.ca/?q=Willow</a> — and the page opens with that search already filled in and the listings filtered. Typing in the search box updates the address bar, so any search can be copied and shared.</li></ul></section>
         <section class="changelog-entry"><h3>v77 — Dec 30, 2026</h3><ul><li>Organizer names in a listing&rsquo;s expanded details are now clickable when that organizer is in the Organizer Directory — tapping opens the directory and highlights their card with their links and upcoming markets. Organizers not in the directory stay plain text.</li></ul></section>
         <section class="changelog-entry"><h3>v76 — Dec 29, 2026</h3><ul><li>Ontario Vendor Events has a new home at <a href="https://ontariovendorevents.ca/">ontariovendorevents.ca</a>, and our public contact email is now <a href="mailto:hello@ontariovendorevents.ca">hello@ontariovendorevents.ca</a>. Old links redirect here.</li></ul></section>
@@ -2875,6 +2877,24 @@
       rvBtnV.addEventListener('click', function () { rvSetRole('vendor'); });
       rvBtnS.addEventListener('click', function () { rvSetRole('shopper'); });
       rvSetRole('vendor');
+      function rvPrefill(market, date, town) {
+        if (market) document.getElementById('rv-market').value = market.slice(0, 200);
+        if (date) document.getElementById('rv-date').value = date.slice(0, 10);
+        if (town) document.getElementById('rv-town').value = town.slice(0, 100);
+        var band = document.getElementById('band-review');
+        if (band) band.hidden = false;
+        if (reviewPanel.hidden) reviewToggle.click();
+      }
+      var rvTmmsBtn = document.getElementById('rv-prefill-tmms');
+      if (rvTmmsBtn) rvTmmsBtn.addEventListener('click', function () {
+        rvPrefill('TMMS Christmas Boutique', '2026-11-21', 'London');
+      });
+      try {
+        var rvParams = new URLSearchParams(window.location.search);
+        if (rvParams.get('rate_market')) {
+          rvPrefill(rvParams.get('rate_market'), rvParams.get('rate_date') || '', rvParams.get('rate_town') || '');
+        }
+      } catch (e) { /* prefill is optional */ }
       var RV_ENDPOINTS = {
         vendor: 'https://docs.google.com/forms/d/e/1FAIpQLSep74oCiRz58QyfuxRtq48s85Phdt8dsXd0oRGGAozdRGo3nA/formResponse',
         shopper: 'https://docs.google.com/forms/d/e/1FAIpQLSfgnjT4SSN0PmsoUnirWgnxslan2J84GYUsZfNowFgF5_gHmg/formResponse'
