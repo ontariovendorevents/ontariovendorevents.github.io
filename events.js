@@ -2262,8 +2262,8 @@ window.EVENTS_REFRESH = [
   "location": "Kingsville Lakeside Park Pavilion, 315 Queen St, Kingsville, ON",
   "city": "Kingsville",
   "region": "Windsor-Essex",
-  "description": "4th Annual Easter Market by Markets by Deanna Inc. at Kingsville Lakeside Park Pavilion (indoor), Kingsville, with an Easter egg hunt starting 10:00 AM. Vendor fee not published — organizer vendor-registration page checked Jan 2, 2027; apply online, approved vendors receive a HoneyBook invoice.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nTheme: Easter market\nOrganizer: Markets by Deanna Inc.\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nSource: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
-  "fees": "",
+  "description": "4th Annual Easter Market by Markets by Deanna Inc. at Kingsville Lakeside Park Pavilion (indoor), Kingsville, with an Easter egg hunt starting 10:00 AM. Vendor spaces $90-$180 + HST by section: A $90, B $110, C $115 (sold out), D $160, E $120, F $130, G $150, H $180, I $100. Apply online; approved vendors receive a HoneyBook invoice.\nFee: $90-$180 + HST (A $90, B $110, C $115 sold out, D $160, E $120, F $130, G $150, H $180, I $100)\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nTheme: Easter market\nOrganizer: Markets by Deanna Inc.\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nSource: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "fees": "$90-$180 + HST (A $90, B $110, C $115 sold out, D $160, E $120, F $130, G $150, H $180, I $100)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2716,8 +2716,8 @@ window.EVENTS_REFRESH = [
   "location": "The Event Centre at LaSalle Landing, 970 Front Rd, LaSalle, ON",
   "city": "LaSalle",
   "region": "Windsor-Essex",
-  "description": "2nd Annual Family Fun Spring Market by Markets by Deanna Inc. at The Event Centre at LaSalle Landing, LaSalle. Vendor fee not published — organizer vendor-registration page checked Jan 2, 2027; apply online, approved vendors receive a HoneyBook invoice.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nTheme: Spring market\nOrganizer: Markets by Deanna Inc.\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nSource: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
-  "fees": "",
+  "description": "2nd Annual Family Fun Spring Market by Markets by Deanna Inc. at The Event Centre at LaSalle Landing, LaSalle. Vendor spaces $65-$120 + HST: centre $65, corner $120, wall $100/$100/$120, outside $100; vendors bring their own table and chairs. Apply online; approved vendors receive a HoneyBook invoice.\nFee: $65-$120 + HST (centre $65, corner $120, wall $100/$100/$120, outside $100; bring your own table/chairs)\nTables: Bring your own\nChairs: Bring your own\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nTheme: Spring market\nOrganizer: Markets by Deanna Inc.\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nSource: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "fees": "$65-$120 + HST (centre $65, corner $120, wall $100/$100/$120, outside $100; bring your own table/chairs)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
@@ -2993,8 +2993,8 @@ window.EVENTS_REFRESH = [
   "location": "Caledonia Fairgrounds, 151 Caithness Street East, Caledonia, ON",
   "city": "Caledonia",
   "region": "Rest of Ontario",
-  "description": "2nd Annual Mother's Day Market by Events by DeMille at Caledonia Fairgrounds, Caledonia. Curated vendors across handmade goods, decor, clothing and jewellery, food and baked goods, florals, wellness and more; applications reviewed for a balanced mix. Vendor fee not published — application form and eventsbydemille.ca vendor page checked Jan 2, 2027.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Mother's Day market\nOrganizer: Events by DeMille\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLScrHcZM4HPukUdmJ-QCD71nimJiv3d5Qx73Tr-DSgbbExxoGw/viewform\nSource: https://eventsbydemille.ca/vendor-applications/",
-  "fees": "",
+  "description": "2nd Annual Mother's Day Market by Events by DeMille at Caledonia Fairgrounds, Caledonia. Curated vendors across handmade goods, decor, clothing and jewellery, food and baked goods, florals, wellness and more; applications reviewed for a balanced mix. Vendor spaces $100-$250 + HST depending on hall/space: Grand Hall $125, Mutual $100, double spaces $250/$200, bar spaces $200/$175; table and chairs included.\nFee: $100-$250 + HST (Grand Hall $125, Mutual $100, doubles $250/$200, bars $200/$175; table + chairs included)\nTables: Included\nChairs: Included\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Mother's Day market\nOrganizer: Events by DeMille\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLScrHcZM4HPukUdmJ-QCD71nimJiv3d5Qx73Tr-DSgbbExxoGw/viewform\nSource: https://eventsbydemille.ca/vendor-applications/",
+  "fees": "$100-$250 + HST (Grand Hall $125, Mutual $100, doubles $250/$200, bars $200/$175; table + chairs included)",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
