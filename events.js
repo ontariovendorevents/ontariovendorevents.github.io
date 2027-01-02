@@ -848,6 +848,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Lively Up Yuhself — Shoppers Market",
+  "date": "2027-02-06",
+  "time": "Time not listed",
+  "location": "HQ Sports Bar & Lounge, 1139 Morningside Ave, Toronto, ON",
+  "city": "Toronto",
+  "region": "Toronto",
+  "description": "5th Annual Lively Up Yuhself celebrating Bob Marley birthday, presented by Shopping It Local at HQ Sports Bar & Lounge, Toronto. Shoppers market with live performances, karaoke and trivia; limited vendor spots. Vendor fee not published — organizer vendor-registration page and Eventbrite checked Jan 2, 2027.\nListing type: Vendor call\nHours: 2:00 PM - 8:00 PM\nTheme: Shoppers market / community celebration\nOrganizer: Shopping It Local\nHow to apply: https://shoppingitlocal.com/pages/vendorregistration\nSource: https://shoppingitlocal.com/pages/events",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Love & Local Market",
   "date": "2027-02-06",
   "time": "12 p.m.–5 p.m.",
@@ -2552,6 +2563,17 @@ window.EVENTS_REFRESH = [
   "region": "Hamilton",
   "description": "First annual pet market from Cogsworth's Events at Binbrook Fairgrounds. Vendor applications are now open for vendors with pet-themed merchandise, treats, photography, pet rescues and more.\nListing type: Vendor call\nHours: 10:30 AM - 3:30 PM\nTheme: Pets\nVendor types wanted: Pet-themed merchandise, treats, photography, pet rescues and more\nHow-to-apply: Email the organizer (address in the source post), send a message via the source post, or apply online at www.cogsworthscorner.ca (under Planned Events)\nSource: https://facebook.com/groups/524928052267953/permalink/1617596713001076/\nFee: $70 (8 ft table) / $85 (8x8 booth)\nBooth: 8x8 ft — 8 ft table option also available",
   "fees": "$70 (8 ft table) / $85 (8x8 booth)",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Spring Shoppers Market — Ajax",
+  "date": "2027-04-11",
+  "time": "Time not listed",
+  "location": "Ajax Community Centre, 75 Centennial Rd, Ajax, ON",
+  "city": "Ajax",
+  "region": "Durham Region",
+  "description": "Spring Shoppers Market by Shopping It Local at Ajax Community Centre, Ajax. Discover local vendors and shop unique products at this spring marketplace. Vendor fee not published — organizer vendor-registration page checked Jan 2, 2027.\nListing type: Vendor call\nHours: 11:00 AM - 6:00 PM\nTheme: Spring market\nOrganizer: Shopping It Local\nHow to apply: https://shoppingitlocal.com/pages/vendorregistration\nSource: https://shoppingitlocal.com/pages/events",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
