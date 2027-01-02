@@ -2256,6 +2256,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Kingsville Easter Market",
+  "date": "2027-03-20",
+  "time": "Time not listed",
+  "location": "Kingsville Lakeside Park Pavilion, 315 Queen St, Kingsville, ON",
+  "city": "Kingsville",
+  "region": "Windsor-Essex",
+  "description": "4th Annual Easter Market by Markets by Deanna Inc. at Kingsville Lakeside Park Pavilion (indoor), Kingsville, with an Easter egg hunt starting 10:00 AM. Vendor fee not published — organizer vendor-registration page checked Jan 2, 2027; apply online, approved vendors receive a HoneyBook invoice.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nSetting: Indoor\nTheme: Easter market\nOrganizer: Markets by Deanna Inc.\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nSource: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Orillia Farmers' Market — Winter Season",
   "date": "2027-03-20",
   "time": "9 a.m.–1 p.m.",
@@ -2699,6 +2710,17 @@ window.EVENTS_REFRESH = [
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
+  "title": "Family Fun Spring Market",
+  "date": "2027-04-25",
+  "time": "Time not listed",
+  "location": "The Event Centre at LaSalle Landing, 970 Front Rd, LaSalle, ON",
+  "city": "LaSalle",
+  "region": "Windsor-Essex",
+  "description": "2nd Annual Family Fun Spring Market by Markets by Deanna Inc. at The Event Centre at LaSalle Landing, LaSalle. Vendor fee not published — organizer vendor-registration page checked Jan 2, 2027; apply online, approved vendors receive a HoneyBook invoice.\nListing type: Vendor call\nHours: 10:00 AM - 3:00 PM\nTheme: Spring market\nOrganizer: Markets by Deanna Inc.\nHow to apply: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration\nSource: https://marketsbydeanna.wixsite.com/markets-by-deanna-in/vendor-registration",
+  "fees": "",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
   "title": "Picks and Giggles Spring Into Our First Market Of 2027",
   "date": "2027-04-25",
   "time": "11 a.m.–3:30 p.m.",
@@ -2962,6 +2984,17 @@ window.EVENTS_REFRESH = [
   "region": "London & Area",
   "description": "Mother's Day vendor market at Union Community Centre, part of the Braffs Events 2027 lineup in Union. Local vendors with gifts and goods for mom.\nListing type: Vendor market\nTheme: Mother's Day\nHours: 10:00 AM - 3:00 PM\nOrganizer: Braffs Events\nSetting: Indoor and outdoor\nFee: $40 indoor / $35 outdoor / $55 kitchen\nKitchen rental $55; food vendors must have a food handler certificate.\nProceeds go to Lidup4branden and the Lidup Teen toy drive.\nHow to apply: Message Braffs Events on Facebook (or email the organizer — address in the source post)\nSource: https://www.facebook.com/permalink.php?story_fbid=pfbid027aGHgffieLy7aYyx5hUhrde65hxjyaGzpA3Dgc5R1MDbjDQ2BzMp3V8xx3umsWkSl&id=100094297324826",
   "fees": "$40 indoor / $35 outdoor / $55 kitchen",
+  "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
+ },
+ {
+  "title": "Our Favourite Things Mother's Day Market",
+  "date": "2027-05-09",
+  "time": "Time not listed",
+  "location": "Caledonia Fairgrounds, 151 Caithness Street East, Caledonia, ON",
+  "city": "Caledonia",
+  "region": "Rest of Ontario",
+  "description": "2nd Annual Mother's Day Market by Events by DeMille at Caledonia Fairgrounds, Caledonia. Curated vendors across handmade goods, decor, clothing and jewellery, food and baked goods, florals, wellness and more; applications reviewed for a balanced mix. Vendor fee not published — application form and eventsbydemille.ca vendor page checked Jan 2, 2027.\nListing type: Vendor call\nHours: 10:00 AM - 4:00 PM\nTheme: Mother's Day market\nOrganizer: Events by DeMille\nHow to apply: https://docs.google.com/forms/d/e/1FAIpQLScrHcZM4HPukUdmJ-QCD71nimJiv3d5Qx73Tr-DSgbbExxoGw/viewform\nSource: https://eventsbydemille.ca/vendor-applications/",
+  "fees": "",
   "url": "https://calendar.google.com/calendar/embed?src=d6365de3f28fa89dd6015eeb631e49149eabcd5dae8bd1007a9d8991861502d2%40group.calendar.google.com"
  },
  {
